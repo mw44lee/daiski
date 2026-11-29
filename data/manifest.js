@@ -2,7 +2,9 @@
 window.AUDIO_SOURCES = {
   "3": "audio/s03_1.m4a",
   "4": "audio/s04.m4a",
+  "6": "audio/s06.mp3",
   "7": "audio/s07.m4a",
+  "9": "audio/s09.mp3",
   "10": "audio/s10.m4a",
   "11": "audio/s11.m4a",
   "12": "audio/s12.mp3",
