@@ -221,12 +221,21 @@
       if (audioTimer) clearTimeout(audioTimer);
       const s = sentences[index];
       if (!s) return;
-      if (!s.audio || !AUDIO_SOURCES[currentLesson]) {
+      const src = s.audioSrc || AUDIO_SOURCES[currentLesson];
+      if (!s.audio || !src) {
         speakTTS(s.ja);
         return;
       }
 
       const [start, end] = s.audio;
+      // 문장마다 음성 파일이 다를 수 있음 (s.audioSrc): 파일이 바뀌면 메타데이터를 읽은 뒤 구간 재생
+      const absSrc = new URL(src, location.href).href;
+      if (nativeAudio.src !== absSrc) {
+        nativeAudio.src = absSrc;
+        nativeAudio.addEventListener('loadedmetadata', () => playSentenceAudio(index), { once: true });
+        nativeAudio.load();
+        return;
+      }
       try {
         nativeAudio.playbackRate = audioPlaybackRate;
         nativeAudio.currentTime = start;
@@ -571,24 +580,24 @@
       const list = [];
       const ja = s.ja;
 
-      if (currentLesson === 12) {
+      if (String(currentLesson) === '12') {
         if (ja.includes('買います')) list.push({ text: ja.replace('買います', '買きます'), isCorrect: false, exp: '동사 활용 오류: 買う는 1그룹이므로 い단 買います입니다.' });
         if (ja.includes('行きます')) list.push({ text: ja.replace('行きます', '行ちます'), isCorrect: false, exp: '동사 활용 오류: 行く는 き단 行きます입니다.' });
         if (ja.includes('へ')) list.push({ text: ja.replace('へ', 'で'), isCorrect: false, exp: '조사 오류: 방향/목적지에는 조사 へ를 씁니다.' });
         if (ja.includes('で')) list.push({ text: ja.replace('で', 'に'), isCorrect: false, exp: '조사 오류: 수단/방법에는 조사 で를 씁니다.' });
-      } else if (currentLesson === 13) {
+      } else if (String(currentLesson) === '13') {
         if (ja.includes('有名に なりました')) list.push({ text: ja.replace('有名に なりました', '有名く なりました'), isCorrect: false, exp: '함정! 有名だ는 な형용사이므로 有名に なりました입니다.' });
         if (ja.includes('上手に なりました')) list.push({ text: ja.replace('上手に なりました', '上手く なりました'), isCorrect: false, exp: '함정! 上手だ는 な형용사이므로 上手に なりました입니다.' });
         if (ja.includes('難しく なりました')) list.push({ text: ja.replace('難しく なりました', '難しに なりました'), isCorrect: false, exp: '함정! 難しい는 い형용사이므로 難しく なりました입니다.' });
         if (ja.includes('よく なりました')) list.push({ text: ja.replace('よく なりました', 'いいに なりました'), isCorrect: false, exp: '함정! いい의 활용형은 よい이므로 よく なりました입니다.' });
         if (ja.includes('何か ありますか')) list.push({ text: ja.replace('何か ありますか', '何が ありますか'), isCorrect: false, exp: '함정! "무언가 있습니까?"는 조사 없이 何か ありますか입니다.' });
         if (ja.includes('誰か いますか')) list.push({ text: ja.replace('誰か いますか', '誰が いますか'), isCorrect: false, exp: '함정! "누군가 있습니까?"는 誰か いますか입니다.' });
-      } else if (currentLesson === 14) {
+      } else if (String(currentLesson) === '14') {
         if (ja.includes('行きたいです')) list.push({ text: ja.replace('行きたいです', '行くたいです'), isCorrect: false, exp: '함정! 〜たい입니다 앞에는 ます형 어간(行き)이 와야 합니다.' });
         if (ja.includes('飲みませんか')) list.push({ text: ja.replace('飲みませんか', '飲むませんか'), isCorrect: false, exp: '함정! 권유형 〜ませんか 앞에는 ます형 어간(飲み)이 옵니다.' });
         if (ja.includes('食べましょう')) list.push({ text: ja.replace('食べましょう', '食べるましょう'), isCorrect: false, exp: '함정! 제안형 〜ましょう 앞에는 ます형 어간(食べ)이 옵니다.' });
         if (ja.includes('コーヒーに します')) list.push({ text: ja.replace('コーヒーに します', 'コーヒーを します'), isCorrect: false, exp: '함정! 선택·결정에는 조사 に します를 씁니다.' });
-      } else if (currentLesson === 15) {
+      } else if (String(currentLesson) === '15') {
         if (ja.includes('やすい')) list.push({ text: ja.replace('やすい', 'にくい'), isCorrect: false, exp: '함정! 〜やすい는 "하기 쉽다", 〜にくい는 "하기 어렵다"입니다.' });
         if (ja.includes('にくい')) list.push({ text: ja.replace('にくい', 'やすい'), isCorrect: false, exp: '함정! 〜にくい는 "하기 어렵다", 〜やすい는 "하기 쉽다"입니다.' });
         if (ja.includes('ながら')) list.push({ text: ja.replace('ながら', 'すぎて'), isCorrect: false, exp: '함정! 동시동작 "~하면서"는 ます형 어간 + ながら입니다.' });
@@ -2243,45 +2252,137 @@
       return d.label || `${key}과`;
     }
 
-    // --- 하권 단원 카드: data/lessons/h*.js 에 book: "하" 와 card 정보만 넣으면 자동 생성 ---
+    // --- 단원 카드 (상·하): data/lessons/*.js 의 book / card 정보로 자동 생성 ---
+    function bookLessons(book) {
+      return Object.entries(LESSONS_DB).filter(([, d]) => d.book === book)
+        .sort((a, b) => (a[1].lessonNo || 0) - (b[1].lessonNo || 0));
+    }
     function renderBookCards() {
-      const box = document.getElementById('bookHaCards');
-      if (!box) return;
-      box.innerHTML = '';
-      Object.entries(LESSONS_DB).filter(([, d]) => d.book === '하').forEach(([key, d]) => {
-        const c = d.card || {};
-        const accent = d.accent || 'orange';
+      [['상', 'bookSangCards'], ['하', 'bookHaCards']].forEach(([book, boxId]) => {
+        const box = document.getElementById(boxId);
+        if (!box) return;
+        box.innerHTML = '';
+        bookLessons(book).forEach(([key, d]) => {
+          const c = d.card || {};
+          const accent = d.accent || 'orange';
+          const el = document.createElement('div');
+          el.className = `bg-white rounded-3xl p-6 border-2 ${isNewSince(d.since) ? 'border-rose-300 ring-4 ring-rose-100' : 'border-slate-200'} hover:border-${accent}-500 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group`;
+          const points = (c.points || []).map(p => `<li>• ${p}</li>`).join('');
+          const audioTag = d.sentences.some(s => s.audio) ? '🔊 원어민 음성' : '🔈 TTS 음성';
+          el.innerHTML = `
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="w-12 h-12 rounded-2xl bg-gradient-to-tr ${d.theme} text-white font-extrabold text-xl flex items-center justify-center shadow-md group-hover:scale-105 transition">${d.lessonNo}</span>
+                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-${accent}-50 text-${accent}-700 border border-${accent}-200">${d.badge}</span>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-${accent}-600 transition">제 ${d.lessonNo} 과 <span class="text-sm font-bold text-slate-400">(${book})</span>${isNewSince(d.since) ? ' ' + newBadgeHtml('NEW') : ''}</h3>
+                <p class="text-xs text-slate-500 mt-1 line-clamp-2 font-jp">${c.summary || d.sample || ''}</p>
+              </div>
+              <div class="p-3 bg-${accent}-50/50 rounded-2xl border border-${accent}-100 text-xs text-slate-700 space-y-1.5">
+                <div class="font-bold text-${accent}-900">💡 핵심 문법 족집게:</div>
+                <ul class="space-y-1 text-slate-600 font-jp">${points}</ul>
+              </div>
+              <div class="flex flex-wrap gap-1.5 text-xs text-slate-500 font-medium">
+                <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📖 단문 ${d.sentences.length}문장</span>
+                <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📝 단어 ${d.words.length}개</span>
+                <span class="bg-slate-100 px-2.5 py-1 rounded-lg">${audioTag}</span>
+              </div>
+            </div>
+            <button class="w-full mt-6 py-3 px-4 rounded-2xl bg-${accent}-600 hover:bg-${accent}-700 text-white font-bold text-sm shadow-md transition-all active:scale-95 flex items-center justify-center space-x-1.5">
+              <span>${d.label} 마스터하기 입장</span><span>→</span>
+            </button>`;
+          el.querySelector('button').onclick = () => openLesson(key);
+          box.appendChild(el);
+        });
+      });
+      renderSpecialExtraCards();
+    }
+
+    // 특강 중 HTML에 손으로 만든 카드가 없는 것(예: こそあど)은 card 데이터로 카드 생성
+    function renderSpecialExtraCards() {
+      const grid = document.getElementById('specialCardsGrid');
+      if (!grid) return;
+      grid.querySelectorAll('.special-extra-card').forEach(el => el.remove());
+      Object.entries(LESSONS_DB).filter(([, d]) => d.isSpecial && d.card).forEach(([key, d]) => {
+        if (grid.querySelector(`button[onclick^="openLesson('${key}'"]`)) return;
+        const c = d.card, accent = d.accent || 'indigo';
         const el = document.createElement('div');
-        el.className = `bg-white rounded-3xl p-6 border-2 ${isNewSince(d.since) ? 'border-rose-300 ring-4 ring-rose-100' : 'border-slate-200'} hover:border-${accent}-500 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group`;
-        const points = (c.points || []).map(p => `<li>• ${p}</li>`).join('');
-        const audioTag = d.sentences.some(s => s.audio) ? '🔊 원어민 음성' : '🔈 TTS 음성';
+        el.className = `special-extra-card bg-white rounded-3xl p-5 border-2 border-${accent}-200 hover:border-${accent}-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group`;
         el.innerHTML = `
-          <div class="space-y-4">
+          <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="w-12 h-12 rounded-2xl bg-gradient-to-tr ${d.theme} text-white font-extrabold text-xl flex items-center justify-center shadow-md group-hover:scale-105 transition">${d.lessonNo}</span>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-${accent}-50 text-${accent}-700 border border-${accent}-200">${d.badge}</span>
+              <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr ${d.theme} text-white font-extrabold text-xl flex items-center justify-center shadow-md">${d.icon}</span>
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-${accent}-50 text-${accent}-800 border border-${accent}-200">${d.badge}</span>
             </div>
-            <div>
-              <h3 class="text-xl font-bold text-slate-900 group-hover:text-${accent}-600 transition">제 ${d.lessonNo} 과 <span class="text-sm font-bold text-slate-400">(하)</span>${isNewSince(d.since) ? ' ' + newBadgeHtml('NEW') : ''}</h3>
-              <p class="text-xs text-slate-500 mt-1 line-clamp-2 font-jp">${c.summary || d.sample || ''}</p>
-            </div>
-            <div class="p-3 bg-${accent}-50/50 rounded-2xl border border-${accent}-100 text-xs text-slate-700 space-y-1.5">
-              <div class="font-bold text-${accent}-900">💡 핵심 문법 족집게:</div>
-              <ul class="space-y-1 text-slate-600 font-jp">${points}</ul>
-            </div>
-            <div class="flex flex-wrap gap-1.5 text-xs text-slate-500 font-medium">
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📖 단문 ${d.sentences.length}문장</span>
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📝 단어 ${d.words.length}개</span>
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">${audioTag}</span>
+            <div><h3 class="text-lg font-extrabold text-slate-900 group-hover:text-${accent}-600 transition">${d.shortLabel} 익히기</h3>
+              <p class="text-xs text-slate-500 mt-0.5">${d.subtitle}</p></div>
+            <div class="p-3 bg-${accent}-50/60 rounded-2xl border border-${accent}-100 text-xs text-slate-700 space-y-1 font-jp">
+              ${(c.points || []).map(p => `<div>• ${p}</div>`).join('')}
             </div>
           </div>
-          <button class="w-full mt-6 py-3 px-4 rounded-2xl bg-${accent}-600 hover:bg-${accent}-700 text-white font-bold text-sm shadow-md transition-all active:scale-95 flex items-center justify-center space-x-1.5">
-            <span>${d.label} 마스터하기 입장</span><span>→</span>
-          </button>`;
-        el.querySelector('button').onclick = () => openLesson(key);
-        box.appendChild(el);
+          <div class="grid grid-cols-2 gap-2 mt-4">
+            <button onclick="openLesson('${key}', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-${accent}-600 hover:bg-${accent}-700 text-white font-bold text-xs shadow-sm transition active:scale-95">🔄 활용 집중 연습</button>
+            <button onclick="openLesson('${key}', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">📖 문장·단어 학습</button>
+          </div>`;
+        const last = grid.lastElementChild;
+        grid.insertBefore(el, last && last.className.includes('lg:col-span') ? last : null);
       });
     }
+
+    // --- 포털 최상단 3개 카테고리: 다이스키(상) · 다이스키(하) · 단원별 특강 ---
+    const PORTAL_CATS = [
+      { id: 'sang', icon: '📗', title: '다이스키 (상)', test: d => d.book === '상', grad: 'from-sky-500 to-indigo-600' },
+      { id: 'ha', icon: '📙', title: '다이스키 (하)', test: d => d.book === '하', grad: 'from-orange-500 to-rose-600' },
+      { id: 'special', icon: '🌟', title: '단원별 특강', test: d => !!d.isSpecial, grad: 'from-amber-500 to-emerald-600' },
+    ];
+    function currentPortalCat() {
+      try { const v = localStorage.getItem('daisuki_portal_cat'); if (PORTAL_CATS.some(c => c.id === v)) return v; } catch (e) {}
+      return 'sang';
+    }
+    function renderPortalCategories() {
+      const box = document.getElementById('categoryTiles');
+      if (!box) return;
+      const cur = currentPortalCat();
+      box.innerHTML = '';
+      PORTAL_CATS.forEach(cat => {
+        const list = Object.values(LESSONS_DB).filter(cat.test);
+        const nums = list.filter(d => d.lessonNo).map(d => d.lessonNo).sort((a, b) => a - b);
+        const sub = cat.id === 'special' ? `${list.length}개 특강` : `${nums[0]}~${nums[nums.length - 1]}과 · ${list.length}개 단원`;
+        const upd = list.some(lessonIsUpdated);
+        const on = cur === cat.id;
+        const btn = document.createElement('button');
+        btn.className = `relative text-left rounded-3xl p-5 border-2 transition-all active:scale-[0.98] ${on ? 'border-transparent text-white shadow-lg bg-gradient-to-br ' + cat.grad : 'bg-white border-slate-200 hover:border-slate-400 text-slate-900 shadow-sm'}`;
+        btn.innerHTML = `
+          <div class="text-3xl">${cat.icon}</div>
+          <div class="text-lg font-extrabold mt-1">${cat.title}</div>
+          <div class="text-xs ${on ? 'text-white/85' : 'text-slate-500'} font-semibold">${sub}</div>
+          ${upd ? `<span class="absolute top-3 right-3">${newBadgeHtml(list.some(d => isNewSince(d.since)) ? 'NEW' : 'UPDATE')}</span>` : ''}`;
+        btn.onclick = () => {
+          try { localStorage.setItem('daisuki_portal_cat', cat.id); } catch (e) {}
+          renderPortalCategories();
+        };
+        box.appendChild(btn);
+      });
+      document.querySelectorAll('#lessonPortal [data-cat]').forEach(sec => sec.classList.toggle('hidden', sec.dataset.cat !== cur));
+    }
+
+    // --- 학습 화면 바로가기 줄: 상 / 하 / 특강 (데이터 기반) ---
+    function renderQuickSwitcher() {
+      const box = document.getElementById('quickSwitcher');
+      if (!box) return;
+      const btn = (key, text, special) =>
+        `<button onclick="openLesson('${key}'${special ? ", 'tab-conjugation'" : ''})" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition whitespace-nowrap text-slate-600 hover:text-indigo-700" data-lesson="${key}">${text}</button>`;
+      const group = (label, html) => `<span class="text-slate-400 font-bold shrink-0 pl-1">${label}</span>${html}`;
+      box.innerHTML =
+        group('상', bookLessons('상').map(([k, d]) => btn(k, d.lessonNo)).join('')) +
+        '<span class="text-slate-300 px-1">|</span>' +
+        group('하', bookLessons('하').map(([k, d]) => btn(k, d.lessonNo)).join('')) +
+        '<span class="text-slate-300 px-1">|</span>' +
+        group('특강', Object.entries(LESSONS_DB).filter(([, d]) => d.isSpecial).map(([k, d]) => btn(k, d.icon + d.shortLabel, true)).join(''));
+    }
+    renderQuickSwitcher();
+
     // --- 업데이트 표시 (data/changelog.js) ---
     // since / updatedIn 이 "마지막으로 확인한 버전"보다 크면 NEW·UPDATE 표시. 처음 방문이면 직전 버전 기준(최신 업데이트만 표시).
     function latestVersion() {
@@ -2345,6 +2446,7 @@
     function refreshUpdateMarks() {
       renderUpdateBanner();
       renderBookCards();
+      renderPortalCategories();
       markUpdatedButtons();
       if (document.getElementById('conjItemsGrid') && APP_DATA && APP_DATA.conjugationItems) renderConjugationTable();
     }

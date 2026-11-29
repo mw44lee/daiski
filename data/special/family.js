@@ -155,6 +155,24 @@ window.LESSONS_DB["family"] = {
    "hira": "ひとりっこ",
    "kanji": "一人っ子",
    "category": "기타 가족 어휘"
+  },
+  {
+   "kr": "가족",
+   "hira": "かぞく",
+   "kanji": "家族",
+   "category": "가족 관련 (상 11과)"
+  },
+  {
+   "kr": "몇 인 가족",
+   "hira": "なんにんかぞく",
+   "kanji": "何人家族",
+   "category": "가족 관련 (상 11과)"
+  },
+  {
+   "kr": "남의 가족",
+   "hira": "ごかぞく",
+   "kanji": "ご家族",
+   "category": "가족 관련 (상 11과)"
   }
  ],
  "sentences": [
@@ -655,5 +673,6 @@ window.LESSONS_DB["family"] = {
     }
    ]
   }
- ]
+ ],
+ "updatedIn": 7
 };

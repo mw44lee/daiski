@@ -24,6 +24,12 @@ from content_h3 import build_h3, FURIGANA as H3_FURIGANA, PART1 as H3_P1, PART2 
 from te2 import te2_forms, TE2_LABELS  # noqa: E402
 from ta import ta_forms, TA_LABELS  # noqa: E402
 from tari import tari_forms, TARI_LABELS  # noqa: E402
+from content_kana import build_kana, FURIGANA as KANA_FURIGANA  # noqa: E402
+from content_sang import build_sang, FURIGANA as SANG_FURIGANA  # noqa: E402
+import content_sang_special as SS  # noqa: E402
+import copy  # noqa: E402
+
+V7 = 7  # 상권 1~11과 + 문자 + 특강 보강
 from content_h5 import build_h5, FURIGANA as H5_FURIGANA, PART1 as H5_P1, PART2 as H5_P2, GRAMMAR_HTML as H5_GRAMMAR  # noqa: E402
 from content_h4 import build_h4, FURIGANA as H4_FURIGANA, PART1 as H4_P1, PART2 as H4_P2, GRAMMAR_HTML as H4_GRAMMAR  # noqa: E402
 
@@ -373,6 +379,20 @@ for dict_, hira, kr, (noun, noun_h, noun_kr) in NEW_IADJ_H3:
         'rule': '어미 い를 활용 / 3인칭 감정은 어간 + がる', 'forms': [{'label': a, 'ja': b, 'hira': c, 'kr': d} for a, b, c, d in forms]})
     iadj['words'].append({'kr': kr, 'hira': hira, 'kanji': '-', 'category': '③ 감정·성상 어휘 (하 3과)'})
 IADJ_PRIMARY['ほしい'] = '갖고 싶다'
+have_adj = {i['dict'] for i in iadj['conjugationItems']}
+for dict_, hira, kr, (noun, noun_h, noun_kr) in SS.IADJ_NEW:
+    if dict_ in have_adj:
+        continue
+    st, sth = dict_[:-1], hira[:-1]
+    forms = [('명사 수식 (~い + 명사)', f'{dict_} {noun}', f'{hira} {noun_h}', f'{ko.adnominal_adj(kr)} {noun_kr}')]
+    forms += [(lab, st + suf, sth + suf, '') for lab, suf in [
+        ('현재 긍정 (~いです)', 'いです'), ('현재 부정 1 (~くないです)', 'くないです'), ('현재 부정 2 (~くありません)', 'くありません'),
+        ('과거 긍정 (~かったです)', 'かったです'), ('과거 부정 (~くなかったです)', 'くなかったです'), ('상태 변화 (~くなります)', 'くなります')]]
+    iadj['conjugationItems'].append({'cat': '④ 색깔·맛 어휘 (상 8과)', 'dict': dict_, 'dictHira': hira, 'kr': kr, 'since': V7,
+        'rule': '어미 い를 활용: 명사 수식은 그대로 ~い + 명사', 'forms': [{'label': a, 'ja': b, 'hira': c, 'kr': d} for a, b, c, d in forms]})
+    iadj['words'].append({'kr': kr, 'hira': hira, 'kanji': dict_, 'category': '④ 색깔·맛 어휘 (상 8과)'})
+if 'data-compare-section' not in iadj['grammarHtml']:
+    iadj['grammarHtml'] = iadj['grammarHtml'].rstrip() + SS.COMPARE_HTML
 EMOTION = {'ほしい', 'こわい', '難しい', 'うらやましい', 'うれしい', 'かなしい', '痛い'}
 for item in iadj['conjugationItems']:
     d = regen_adj(item, IADJ_PRIMARY.get(item['dict'], ko_primary(item['kr'])), 'i')
@@ -402,11 +422,26 @@ for item in iadj['conjugationItems']:
     if 'くて' not in item['rule']:
         item['rule'] += ' | て형: 어미 い ➔ くて' + (' (⚠️ いい ➔ よくて)' if item['dict'] == 'いい' else '')
 iadj['subtitle'] = '반의어 • 계절·날씨 • 감정·색깔 어휘 및 명사수식・부정・과거・변화・て형(~くて)・~くても・3인칭 감정(~がる)'
-iadj['updatedIn'] = VERSION
+iadj['updatedIn'] = V7
 save_data(iadj_p, 'LESSONS_DB', 'iadj', iadj)
 
 naadj_p = D / 'special' / 'naadj.js'
 naadj = load_data(naadj_p)
+have_na = {i['dict'] for i in naadj['conjugationItems']}
+for dict_, hira, kr, (noun, noun_h, noun_kr) in SS.NAADJ_NEW:
+    if dict_ in have_na:
+        continue
+    st, sth = dict_[:-1], hira[:-1]
+    adn = ko.stem_of(kr)[:-1] + ko.set_final(ko.stem_of(kr)[-1], 'ㄴ')[-1] if kr.endswith('하다') else ko.adnominal_adj(kr)
+    forms = [('명사 수식 (~な + 명사)', f'{st}な {noun}', f'{sth}な {noun_h}', f'{adn} {noun_kr}')]
+    forms += [(lab, st + suf, sth + suf, '') for lab, suf in [
+        ('현재 긍정 (~です)', 'です'), ('현재 부정 (~ではありません)', 'ではありません'), ('과거 긍정 (~でした)', 'でした'),
+        ('과거 부정 (~ではありませんでした)', 'ではありませんでした'), ('상태 변화 (~になります)', 'になります')]]
+    naadj['conjugationItems'].append({'cat': '③ 상 9과 추가 어휘', 'dict': dict_, 'dictHira': hira, 'kr': kr, 'since': V7,
+        'rule': '기본형 「~だ」를 떼고 명사 앞에서는 「~な + 명사」', 'forms': [{'label': a, 'ja': b, 'hira': c, 'kr': d} for a, b, c, d in forms]})
+    naadj['words'].append({'kr': kr, 'hira': hira, 'kanji': dict_, 'category': '③ 상 9과 추가 어휘'})
+if 'data-compare-section' not in naadj['grammarHtml']:
+    naadj['grammarHtml'] = naadj['grammarHtml'].rstrip() + SS.COMPARE_HTML
 for item in naadj['conjugationItems']:
     d = regen_adj(item, NAADJ_PRIMARY.get(item['dict'], ko_primary(item['kr'])), 'na')
     lab = 'て형 연결 (~で: 나열·이유)'
@@ -427,7 +462,7 @@ for item in naadj['conjugationItems']:
     item['forms'].append({'label': '~かもしれません (~할지도 모릅니다)', 'ja': item['dict'][:-1] + 'かも しれません',
                           'hira': item['dictHira'][:-1] + 'かも しれません', 'kr': ko.fut_adn(d) + '지도 모릅니다', 'since': VERSION})
 naadj['subtitle'] = '상태·성품 • 취향·능력(好き/上手/得意) 어휘 및 ~な 명사수식 • ~ではありません • ~になります • て형(~で) • ~でも'
-naadj['updatedIn'] = VERSION
+naadj['updatedIn'] = V7
 save_data(naadj_p, 'LESSONS_DB', 'naadj', naadj)
 
 # ------------------------------------------------------------------ 상권 단원 안의 형용사 해석도 같은 방식으로 재생성 (13과)
@@ -448,12 +483,93 @@ for n in (12, 13, 14, 15):
 
 # ------------------------------------------------------------------ new modules & 하 1과
 save_data(D / 'special' / 'noun.js', 'LESSONS_DB', 'noun', build_noun())
-save_data(D / 'special' / 'date.js', 'LESSONS_DB', 'date', build_date())
+_date = build_date()
+_date['conjugationItems'] += copy.deepcopy(SS.DATE_EXTRA)
+_date['words'] += [{'kr': f['kr'], 'hira': f['hira'], 'kanji': f['ja'], 'category': it['cat'][2:]}
+                   for it in SS.DATE_EXTRA for f in it['forms']]
+_date['updatedIn'] = V7
+save_data(D / 'special' / 'date.js', 'LESSONS_DB', 'date', _date)
+save_data(D / 'special' / 'kosoado.js', 'LESSONS_DB', 'kosoado', SS.build_kosoado())
+# 숫자 특강: 가격·시각 표현
+_num = load_data(D / 'special' / 'number.js')
+_num['conjugationItems'] = [i for i in _num['conjugationItems'] if i['cat'] not in {x['cat'] for x in SS.NUMBER_EXTRA}]
+_num['conjugationItems'] += copy.deepcopy(SS.NUMBER_EXTRA)
+_wk = {w['kanji'] for w in _num['words']}
+_num['words'] += [{'kr': f['kr'], 'hira': f['hira'], 'kanji': f['ja'], 'category': it['cat'][2:]}
+                  for it in SS.NUMBER_EXTRA for f in it['forms'] if f['ja'] not in _wk]
+_num['updatedIn'] = V7
+save_data(D / 'special' / 'number.js', 'LESSONS_DB', 'number', _num)
+# 가족 특강: 11과 어휘
+_fam = load_data(D / 'special' / 'family.js')
+_fk = {w['hira'] for w in _fam['words']}
+_fam['words'] += [{'kr': kr, 'hira': h, 'kanji': k, 'category': '가족 관련 (상 11과)'} for kr, h, k in SS.FAMILY_WORDS if h not in _fk]
+_fam['updatedIn'] = V7
+save_data(D / 'special' / 'family.js', 'LESSONS_DB', 'family', _fam)
 save_data(D / 'lessons' / 'h01.js', 'LESSONS_DB', 'h1', build_h1())
 save_data(D / 'lessons' / 'h02.js', 'LESSONS_DB', 'h2', build_h2())
 save_data(D / 'lessons' / 'h03.js', 'LESSONS_DB', 'h3', build_h3())
 save_data(D / 'lessons' / 'h04.js', 'LESSONS_DB', 'h4', build_h4())
 save_data(D / 'lessons' / 'h05.js', 'LESSONS_DB', 'h5', build_h5())
+
+# ------------------------------------------------------------------ 다이스키 (상) 1~11과
+SPEC = {m: load_data(D / 'special' / f'{m}.js') for m in ('noun', 'kosoado', 'number', 'date', 'iadj', 'naadj', 'location', 'family', 'counter')}
+
+
+def pick(mod, dicts=None, cats=None, prefixes=None):
+    out = []
+    for it in SPEC[mod]['conjugationItems']:
+        if dicts is not None and it['dict'] not in dicts:
+            continue
+        if cats is not None and not any(it['cat'].startswith(c) for c in cats):
+            continue
+        it = copy.deepcopy(it)
+        it.pop('since', None)
+        for f in it['forms']:
+            f.pop('since', None)
+        if prefixes:
+            it['forms'] = [f for f in it['forms'] if f['label'].startswith(prefixes)]
+        out.append(it)
+    return out
+
+
+BASIC_ADJ = ('명사 수식', '현재 긍정', '현재 부정', '과거 긍정', '과거 부정', 'て형')
+EXIST = {'cat': '존재문 あります / います', 'dict': 'ある / いる', 'dictHira': 'ある いる', 'kr': '있다 (사물 / 사람·동물)',
+         'rule': '사물·식물 ➔ あります / 사람·동물 ➔ います',
+         'forms': [{'label': l, 'ja': j, 'hira': j, 'kr': k} for l, j, k in [
+             ('사물 · 있습니다', 'あります', '있습니다 (사물)'), ('사물 · 없습니다', 'ありません', '없습니다 (사물)'),
+             ('사물 · 있었습니다', 'ありました', '있었습니다 (사물)'), ('사람 · 있습니다', 'います', '있습니다 (사람·동물)'),
+             ('사람 · 없습니다', 'いません', '없습니다 (사람·동물)'), ('사람 · 있었습니다', 'いました', '있었습니다 (사람·동물)')]]}
+SANG_ITEMS = {
+    3: pick('noun', prefixes=('현재 긍정', '현재 부정', '과거 긍정', '과거 부정', 'て형')),
+    4: pick('kosoado'),
+    5: pick('number', cats=['①', '③', '④']) + pick('number', cats=['⑥']),
+    6: pick('date'),
+    7: pick('number', cats=['②', '⑤']) + pick('counter', cats=['물건 개수']),
+    8: pick('iadj', dicts={'高い', '安い', '大きい', '小さい', '広い', '長い', '新しい', '古い', '難しい', '易しい', 'おいしい', 'まずい',
+                           'おもしろい', '楽しい', 'いい', '暑い', '寒い', '涼しい', '温かい', 'かわいい', '優しい', '赤い', '白い', '黒い',
+                           '甘い', '辛い'}, prefixes=BASIC_ADJ),
+    9: pick('naadj', dicts={'静かだ', '賑やかだ', '真面目だ', '親切だ', '便利だ', '不便だ', '簡単だ', '有名だ', '綺麗だ', '元気だ', '立派だ',
+                            '好きだ', '嫌いだ', '上手だ', '下手だ', '得意だ', '苦手だ', '新鮮だ', '楽だ'}, prefixes=BASIC_ADJ + ('대상 조사',)),
+    10: [copy.deepcopy(EXIST)] + pick('location'),
+    11: pick('family') + pick('counter', cats=['사람', '물건 개수', '차·기계']),
+}
+save_data(D / 'lessons' / 's01.js', 'LESSONS_DB', '1', build_kana(False))
+save_data(D / 'lessons' / 's02.js', 'LESSONS_DB', '2', build_kana(True))
+for n in range(3, 12):
+    save_data(D / 'lessons' / f's{n:02d}.js', 'LESSONS_DB', str(n), build_sang(n, SANG_ITEMS[n]))
+
+# 12~15과 포털 카드 (예전 HTML에 있던 내용을 데이터로)
+CARDS_12_15 = {
+    12: ('오늘은 여동생의 생일이기 때문에 가족과 파티를 합니다...', ['동사 1·2·3그룹 ます형 변환 공식', 'ます형 4대 시제 & 긍정/부정 표현', '단골 함정 조사 (へ, で, を, に, と)']),
+    13: ('이 가게는 지난달에 잡지에 실렸습니다. 그래서 전보다 유명해졌습니다...', ['〜くなる(い형용사) / 〜になる(명사·な형용사)', '동작성 명사 + に 行く/来る', '의문사 함정 (何か/誰か vs 何が/誰が)']),
+    14: ('주말에 나는 야마다 씨와 바다에 놀러 갈 생각입니다. 온천에도 가고 싶습니다...', ['〜たい · 〜ませんか · 〜ましょう', '〜ながら (동시동작)', '선택·결정: 명사 + に する']),
+    15: ('형과 저는 건물 안을 걸으면서 디지털 카메라를 찾아보았습니다...', ['ます형 6문형 (~方/ながら/すぎる/やすい/にくい/なさい)', '수단 〜で & 이유 〜くて', '〜も 〜し · 〜から/だから']),
+}
+for n, (summary, points) in CARDS_12_15.items():
+    p = D / 'lessons' / f's{n}.js'
+    d = load_data(p)
+    d['card'] = {'summary': summary, 'points': points}
+    save_data(p, 'LESSONS_DB', str(n), d)
 
 # ------------------------------------------------------------------ furigana map
 fp = D / 'furigana.js'
@@ -464,7 +580,7 @@ FURIGANA_FIXES = [  # 기존 맵이 잘못 읽던 경우를 더 긴 키로 바�
     ('何歳', 'なんさい'), ('後は', 'あとは'), ('後に', 'あとに'), ('一日です', 'ついたちです'), ('一日、', 'ついたち、'),
     ('日本', 'にほん'), ('今度', 'こんど'), ('場所', 'ばしょ'),
 ]
-for k, r in FURIGANA_FIXES + H1_FURIGANA + H2_FURIGANA + H3_FURIGANA + H4_FURIGANA + H5_FURIGANA + SPECIAL_FURIGANA:
+for k, r in FURIGANA_FIXES + KANA_FURIGANA + SANG_FURIGANA + H1_FURIGANA + H2_FURIGANA + H3_FURIGANA + H4_FURIGANA + H5_FURIGANA + SPECIAL_FURIGANA:
     if k not in keys:
         furi.append([k, r])
         keys.add(k)

@@ -155,6 +155,24 @@ window.LESSONS_DB["naadj"] = {
    "hira": "にがてだ",
    "kanji": "苦手だ",
    "category": "② 취향·능력 어휘"
+  },
+  {
+   "kr": "신선하다",
+   "hira": "しんせんだ",
+   "kanji": "新鮮だ",
+   "category": "③ 상 9과 추가 어휘"
+  },
+  {
+   "kr": "편하다",
+   "hira": "らくだ",
+   "kanji": "楽だ",
+   "category": "③ 상 9과 추가 어휘"
+  },
+  {
+   "kr": "걱정스럽다",
+   "hira": "しんぱいだ",
+   "kanji": "心配だ",
+   "category": "③ 상 9과 추가 어휘"
   }
  ],
  "sentences": [
@@ -384,7 +402,7 @@ window.LESSONS_DB["naadj"] = {
    }
   ]
  },
- "grammarHtml": "\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-6\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-pink-600 bg-pink-50 px-3 py-1 rounded-full\">な형용사 (나형용사 / 형용동사) 완벽 마스터 노트</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">1. な형용사의 특징 및 6대 활용 공식</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">기본형 어미가 <b>「～だ」</b>로 끝나며, 명사를 수식할 때는 어미 だ가 <b>「～な + 명사」</b>로 바뀝니다.</p>\n  </div>\n\n  <div class=\"overflow-x-auto rounded-2xl border border-slate-200\">\n    <table class=\"w-full text-left text-xs\">\n      <thead class=\"bg-pink-50 text-pink-900 font-bold\">\n        <tr>\n          <th class=\"p-3\">활용 형태</th>\n          <th class=\"p-3\">변형 공식</th>\n          <th class=\"p-3\">일반 예시 (静かだ - 조용하다)</th>\n          <th class=\"p-3 text-rose-700\">⚠️ 시험 단골 예외 (綺麗だ / 嫌いだ)</th>\n          <th class=\"p-3\">의미</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-slate-200 font-jp\">\n        <tr><td class=\"p-3 font-sans font-bold\">명사 수식</td><td class=\"p-3 text-pink-700 font-bold\">だ ➔ な + 명사</td><td class=\"p-3\">静かな 町</td><td class=\"p-3 font-bold text-rose-700\">綺麗な 花 / 嫌いな 食べ物</td><td class=\"p-3 font-sans\">조용한 마을 / 예쁜 꽃</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">현재 긍정</td><td class=\"p-3 text-pink-700 font-bold\">だ ➔ です</td><td class=\"p-3\">静かです</td><td class=\"p-3 font-bold text-rose-700\">綺麗です / 嫌いです</td><td class=\"p-3 font-sans\">조용합니다 / 예쁩니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">현재 부정</td><td class=\"p-3 text-rose-600 font-bold\">だ ➔ ではありません<br>(じゃないです)</td><td class=\"p-3\">静かではありません</td><td class=\"p-3 font-bold text-rose-700\">綺麗ではありません<br>(❌綺麗くないです 오답!)</td><td class=\"p-3 font-sans\">조용하지 않습니다 / 깨끗하지 않습니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">과거 긍정</td><td class=\"p-3 text-indigo-600 font-bold\">だ ➔ でした</td><td class=\"p-3\">静かでした</td><td class=\"p-3 font-bold text-rose-700\">綺麗でした / 嫌いでした</td><td class=\"p-3 font-sans\">조용했습니다 / 예뻤습니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">과거 부정</td><td class=\"p-3 text-rose-600 font-bold\">だ ➔ ではありませんでした</td><td class=\"p-3\">静かではありませんでした</td><td class=\"p-3 font-bold text-rose-700\">綺麗ではありませんでした</td><td class=\"p-3 font-sans\">조용하지 않았습니다</td></tr>\n        <tr class=\"bg-amber-50/40\"><td class=\"p-3 font-sans font-bold\">상태 변화 (13과)</td><td class=\"p-3 text-amber-700 font-bold\">だ ➔ になります</td><td class=\"p-3\">静かになります</td><td class=\"p-3 font-bold text-rose-700\">綺麗になります / 有名になります</td><td class=\"p-3 font-sans\">조용해집니다 / 예뻐집니다</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 pt-2\">\n    <div class=\"p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5\">\n      <div class=\"text-xs font-extrabold text-pink-700\">① 상태 및 성품 어휘 (18선)</div>\n      <div class=\"text-xs text-slate-700 font-jp space-y-1\">\n        <div>• 静(しず)かだ(조용하다) ↔ 賑(にぎ)やかだ(번화하다)</div>\n        <div>• 真面目(まじめ)だ(성실하다) / 親切(しんせつ)だ(친절하다)</div>\n        <div>• 便利(べんり)だ(편리하다) ↔ 不便(ふべん)だ(불편하다)</div>\n        <div>• 簡単(かんたん)だ(간단하다) / 有名(ゆうめい)だ(유명하다)</div>\n        <div>• <b class=\"text-rose-600\">綺麗(きれい)だ</b>(예쁘다/깨끗하다) / 暇(ひま)だ(한가하다)</div>\n        <div>• 元気(げんき)だ(건강하다) / 立派(りっぱ)だ(훌륭하다)</div>\n        <div>• 素敵(すてき)だ(근사하다) / ハンサムだ(잘생기다)</div>\n        <div>• 大事(だいじ)だ・重要(じゅうよう)だ(중요하다)</div>\n        <div>• 大丈夫(だいじょうぶ)だ(괜찮다) / 丈夫(じょうぶ)だ(튼튼하다)</div>\n      </div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5\">\n      <div class=\"text-xs font-extrabold text-indigo-700\">② 취향 및 능력 어휘 (대상 조사 「が」 필수!)</div>\n      <div class=\"text-xs text-slate-700 font-jp space-y-1.5\">\n        <div>• <b>好(す)きだ</b> (좋아하다) ↔ <b class=\"text-rose-600\">嫌(きら)いだ</b> (싫어하다)</div>\n        <div>• <b>上手(じょうず)だ</b> (잘하다/능숙하다) ↔ <b>下手(へた)だ</b> (못하다/서투르다)</div>\n        <div>• <b>得意(とくい)だ</b> (자신있다/잘하다) ↔ <b>苦手(にがて)だ</b> (서투르다/질색이다)</div>\n        <div class=\"p-2.5 bg-indigo-50 rounded-xl text-indigo-900 font-sans text-xs mt-2\">\n          💡 <b>핵심 구문 공식:</b> 한국어로는 \"~을/를 좋아하다·잘하다\"이지만 일본어에서는 목적격 조사 を가 아니라 반드시 <b>조사 「が」</b>를 씁니다!<br>\n          예: 日本語<b>が</b> 好きです / 料理<b>が</b> 上手です\n        </div>\n      </div>\n    </div>\n  </div>\n</div>\n",
+ "grammarHtml": "\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-6\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-pink-600 bg-pink-50 px-3 py-1 rounded-full\">な형용사 (나형용사 / 형용동사) 완벽 마스터 노트</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">1. な형용사의 특징 및 6대 활용 공식</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">기본형 어미가 <b>「～だ」</b>로 끝나며, 명사를 수식할 때는 어미 だ가 <b>「～な + 명사」</b>로 바뀝니다.</p>\n  </div>\n\n  <div class=\"overflow-x-auto rounded-2xl border border-slate-200\">\n    <table class=\"w-full text-left text-xs\">\n      <thead class=\"bg-pink-50 text-pink-900 font-bold\">\n        <tr>\n          <th class=\"p-3\">활용 형태</th>\n          <th class=\"p-3\">변형 공식</th>\n          <th class=\"p-3\">일반 예시 (静かだ - 조용하다)</th>\n          <th class=\"p-3 text-rose-700\">⚠️ 시험 단골 예외 (綺麗だ / 嫌いだ)</th>\n          <th class=\"p-3\">의미</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-slate-200 font-jp\">\n        <tr><td class=\"p-3 font-sans font-bold\">명사 수식</td><td class=\"p-3 text-pink-700 font-bold\">だ ➔ な + 명사</td><td class=\"p-3\">静かな 町</td><td class=\"p-3 font-bold text-rose-700\">綺麗な 花 / 嫌いな 食べ物</td><td class=\"p-3 font-sans\">조용한 마을 / 예쁜 꽃</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">현재 긍정</td><td class=\"p-3 text-pink-700 font-bold\">だ ➔ です</td><td class=\"p-3\">静かです</td><td class=\"p-3 font-bold text-rose-700\">綺麗です / 嫌いです</td><td class=\"p-3 font-sans\">조용합니다 / 예쁩니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">현재 부정</td><td class=\"p-3 text-rose-600 font-bold\">だ ➔ ではありません<br>(じゃないです)</td><td class=\"p-3\">静かではありません</td><td class=\"p-3 font-bold text-rose-700\">綺麗ではありません<br>(❌綺麗くないです 오답!)</td><td class=\"p-3 font-sans\">조용하지 않습니다 / 깨끗하지 않습니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">과거 긍정</td><td class=\"p-3 text-indigo-600 font-bold\">だ ➔ でした</td><td class=\"p-3\">静かでした</td><td class=\"p-3 font-bold text-rose-700\">綺麗でした / 嫌いでした</td><td class=\"p-3 font-sans\">조용했습니다 / 예뻤습니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">과거 부정</td><td class=\"p-3 text-rose-600 font-bold\">だ ➔ ではありませんでした</td><td class=\"p-3\">静かではありませんでした</td><td class=\"p-3 font-bold text-rose-700\">綺麗ではありませんでした</td><td class=\"p-3 font-sans\">조용하지 않았습니다</td></tr>\n        <tr class=\"bg-amber-50/40\"><td class=\"p-3 font-sans font-bold\">상태 변화 (13과)</td><td class=\"p-3 text-amber-700 font-bold\">だ ➔ になります</td><td class=\"p-3\">静かになります</td><td class=\"p-3 font-bold text-rose-700\">綺麗になります / 有名になります</td><td class=\"p-3 font-sans\">조용해집니다 / 예뻐집니다</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 pt-2\">\n    <div class=\"p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5\">\n      <div class=\"text-xs font-extrabold text-pink-700\">① 상태 및 성품 어휘 (18선)</div>\n      <div class=\"text-xs text-slate-700 font-jp space-y-1\">\n        <div>• 静(しず)かだ(조용하다) ↔ 賑(にぎ)やかだ(번화하다)</div>\n        <div>• 真面目(まじめ)だ(성실하다) / 親切(しんせつ)だ(친절하다)</div>\n        <div>• 便利(べんり)だ(편리하다) ↔ 不便(ふべん)だ(불편하다)</div>\n        <div>• 簡単(かんたん)だ(간단하다) / 有名(ゆうめい)だ(유명하다)</div>\n        <div>• <b class=\"text-rose-600\">綺麗(きれい)だ</b>(예쁘다/깨끗하다) / 暇(ひま)だ(한가하다)</div>\n        <div>• 元気(げんき)だ(건강하다) / 立派(りっぱ)だ(훌륭하다)</div>\n        <div>• 素敵(すてき)だ(근사하다) / ハンサムだ(잘생기다)</div>\n        <div>• 大事(だいじ)だ・重要(じゅうよう)だ(중요하다)</div>\n        <div>• 大丈夫(だいじょうぶ)だ(괜찮다) / 丈夫(じょうぶ)だ(튼튼하다)</div>\n      </div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5\">\n      <div class=\"text-xs font-extrabold text-indigo-700\">② 취향 및 능력 어휘 (대상 조사 「が」 필수!)</div>\n      <div class=\"text-xs text-slate-700 font-jp space-y-1.5\">\n        <div>• <b>好(す)きだ</b> (좋아하다) ↔ <b class=\"text-rose-600\">嫌(きら)いだ</b> (싫어하다)</div>\n        <div>• <b>上手(じょうず)だ</b> (잘하다/능숙하다) ↔ <b>下手(へた)だ</b> (못하다/서투르다)</div>\n        <div>• <b>得意(とくい)だ</b> (자신있다/잘하다) ↔ <b>苦手(にがて)だ</b> (서투르다/질색이다)</div>\n        <div class=\"p-2.5 bg-indigo-50 rounded-xl text-indigo-900 font-sans text-xs mt-2\">\n          💡 <b>핵심 구문 공식:</b> 한국어로는 \"~을/를 좋아하다·잘하다\"이지만 일본어에서는 목적격 조사 を가 아니라 반드시 <b>조사 「が」</b>를 씁니다!<br>\n          예: 日本語<b>が</b> 好きです / 料理<b>が</b> 上手です\n        </div>\n      </div>\n    </div>\n  </div>\n</div>\n<div data-compare-section class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-indigo-200 space-y-4 mt-6\">\n  <span class=\"text-xs font-bold text-indigo-700 bg-indigo-50 px-3 py-1 rounded-full\">상 8·9과 · 비교와 최상급</span>\n  <table class=\"w-full text-sm font-jp border border-slate-200\">\n    <tbody class=\"divide-y divide-slate-100\">\n      <tr><td class=\"p-3 font-bold text-indigo-700\">A は B より ~</td><td class=\"p-3 font-sans\">A는 B보다 ~</td><td class=\"p-3\">みかんは りんごより 安いです。</td></tr>\n      <tr><td class=\"p-3 font-bold text-indigo-700\">A と B と どちらが ~ですか</td><td class=\"p-3 font-sans\">A와 B 중 어느 쪽이 ~?</td><td class=\"p-3\">猫と 犬と どちらが かわいいですか。</td></tr>\n      <tr><td class=\"p-3 font-bold text-indigo-700\">A より B の 方が ~</td><td class=\"p-3 font-sans\">A보다 B가 더 ~</td><td class=\"p-3\">犬より 猫の 方が かわいいです。</td></tr>\n      <tr><td class=\"p-3 font-bold text-indigo-700\">~の 中で 何が 一番 ~ですか</td><td class=\"p-3 font-sans\">~중에서 무엇이 가장 ~?</td><td class=\"p-3\">くだものの 中で 何が 一番 おいしいですか。</td></tr>\n    </tbody>\n  </table>\n</div>\n",
  "conjugationItems": [
   {
    "cat": "① 상태·성품 어휘",
@@ -2317,7 +2335,247 @@ window.LESSONS_DB["naadj"] = {
      "since": 6
     }
    ]
+  },
+  {
+   "cat": "③ 상 9과 추가 어휘",
+   "dict": "新鮮だ",
+   "dictHira": "しんせんだ",
+   "kr": "신선하다",
+   "since": 7,
+   "rule": "기본형 「~だ」를 떼고 명사 앞에서는 「~な + 명사」 | て형: 어미 だ ➔ で",
+   "forms": [
+    {
+     "label": "명사 수식 (~な + 명사)",
+     "ja": "新鮮な 野菜",
+     "hira": "しんせんな やさい",
+     "kr": "신선한 야채"
+    },
+    {
+     "label": "현재 긍정 (~です)",
+     "ja": "新鮮です",
+     "hira": "しんせんです",
+     "kr": "신선합니다"
+    },
+    {
+     "label": "현재 부정 (~ではありません)",
+     "ja": "新鮮ではありません",
+     "hira": "しんせんではありません",
+     "kr": "신선하지 않습니다"
+    },
+    {
+     "label": "과거 긍정 (~でした)",
+     "ja": "新鮮でした",
+     "hira": "しんせんでした",
+     "kr": "신선했습니다"
+    },
+    {
+     "label": "과거 부정 (~ではありませんでした)",
+     "ja": "新鮮ではありませんでした",
+     "hira": "しんせんではありませんでした",
+     "kr": "신선하지 않았습니다"
+    },
+    {
+     "label": "상태 변화 (~になります)",
+     "ja": "新鮮になります",
+     "hira": "しんせんになります",
+     "kr": "신선해집니다"
+    },
+    {
+     "label": "て형 연결 (~で: 나열·이유)",
+     "ja": "新鮮で",
+     "hira": "しんせんで",
+     "kr": "신선하고 / 신선해서"
+    },
+    {
+     "label": "~でも (~해도)",
+     "ja": "新鮮でも",
+     "hira": "しんせんでも",
+     "kr": "신선해도",
+     "since": 4
+    },
+    {
+     "label": "보통형 과거 (~だった: 일기체)",
+     "ja": "新鮮だった",
+     "hira": "しんせんだった",
+     "kr": "신선했다",
+     "since": 5
+    },
+    {
+     "label": "たり형 (~だったり: ~하기도 하고)",
+     "ja": "新鮮だったり",
+     "hira": "しんせんだったり",
+     "kr": "신선하기도 하고",
+     "since": 6
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "新鮮かも しれません",
+     "hira": "しんせんかも しれません",
+     "kr": "신선할지도 모릅니다",
+     "since": 6
+    }
+   ]
+  },
+  {
+   "cat": "③ 상 9과 추가 어휘",
+   "dict": "楽だ",
+   "dictHira": "らくだ",
+   "kr": "편하다",
+   "since": 7,
+   "rule": "기본형 「~だ」를 떼고 명사 앞에서는 「~な + 명사」 | て형: 어미 だ ➔ で",
+   "forms": [
+    {
+     "label": "명사 수식 (~な + 명사)",
+     "ja": "楽な 仕事",
+     "hira": "らくな しごと",
+     "kr": "편한 일"
+    },
+    {
+     "label": "현재 긍정 (~です)",
+     "ja": "楽です",
+     "hira": "らくです",
+     "kr": "편합니다"
+    },
+    {
+     "label": "현재 부정 (~ではありません)",
+     "ja": "楽ではありません",
+     "hira": "らくではありません",
+     "kr": "편하지 않습니다"
+    },
+    {
+     "label": "과거 긍정 (~でした)",
+     "ja": "楽でした",
+     "hira": "らくでした",
+     "kr": "편했습니다"
+    },
+    {
+     "label": "과거 부정 (~ではありませんでした)",
+     "ja": "楽ではありませんでした",
+     "hira": "らくではありませんでした",
+     "kr": "편하지 않았습니다"
+    },
+    {
+     "label": "상태 변화 (~になります)",
+     "ja": "楽になります",
+     "hira": "らくになります",
+     "kr": "편해집니다"
+    },
+    {
+     "label": "て형 연결 (~で: 나열·이유)",
+     "ja": "楽で",
+     "hira": "らくで",
+     "kr": "편하고 / 편해서"
+    },
+    {
+     "label": "~でも (~해도)",
+     "ja": "楽でも",
+     "hira": "らくでも",
+     "kr": "편해도",
+     "since": 4
+    },
+    {
+     "label": "보통형 과거 (~だった: 일기체)",
+     "ja": "楽だった",
+     "hira": "らくだった",
+     "kr": "편했다",
+     "since": 5
+    },
+    {
+     "label": "たり형 (~だったり: ~하기도 하고)",
+     "ja": "楽だったり",
+     "hira": "らくだったり",
+     "kr": "편하기도 하고",
+     "since": 6
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "楽かも しれません",
+     "hira": "らくかも しれません",
+     "kr": "편할지도 모릅니다",
+     "since": 6
+    }
+   ]
+  },
+  {
+   "cat": "③ 상 9과 추가 어휘",
+   "dict": "心配だ",
+   "dictHira": "しんぱいだ",
+   "kr": "걱정스럽다",
+   "since": 7,
+   "rule": "기본형 「~だ」를 떼고 명사 앞에서는 「~な + 명사」 | て형: 어미 だ ➔ で",
+   "forms": [
+    {
+     "label": "명사 수식 (~な + 명사)",
+     "ja": "心配な こと",
+     "hira": "しんぱいな こと",
+     "kr": "걱정스러운 일"
+    },
+    {
+     "label": "현재 긍정 (~です)",
+     "ja": "心配です",
+     "hira": "しんぱいです",
+     "kr": "걱정스럽습니다"
+    },
+    {
+     "label": "현재 부정 (~ではありません)",
+     "ja": "心配ではありません",
+     "hira": "しんぱいではありません",
+     "kr": "걱정스럽지 않습니다"
+    },
+    {
+     "label": "과거 긍정 (~でした)",
+     "ja": "心配でした",
+     "hira": "しんぱいでした",
+     "kr": "걱정스러웠습니다"
+    },
+    {
+     "label": "과거 부정 (~ではありませんでした)",
+     "ja": "心配ではありませんでした",
+     "hira": "しんぱいではありませんでした",
+     "kr": "걱정스럽지 않았습니다"
+    },
+    {
+     "label": "상태 변화 (~になります)",
+     "ja": "心配になります",
+     "hira": "しんぱいになります",
+     "kr": "걱정스러워집니다"
+    },
+    {
+     "label": "て형 연결 (~で: 나열·이유)",
+     "ja": "心配で",
+     "hira": "しんぱいで",
+     "kr": "걱정스럽고 / 걱정스러워서"
+    },
+    {
+     "label": "~でも (~해도)",
+     "ja": "心配でも",
+     "hira": "しんぱいでも",
+     "kr": "걱정스러워도",
+     "since": 4
+    },
+    {
+     "label": "보통형 과거 (~だった: 일기체)",
+     "ja": "心配だった",
+     "hira": "しんぱいだった",
+     "kr": "걱정스러웠다",
+     "since": 5
+    },
+    {
+     "label": "たり형 (~だったり: ~하기도 하고)",
+     "ja": "心配だったり",
+     "hira": "しんぱいだったり",
+     "kr": "걱정스럽기도 하고",
+     "since": 6
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "心配かも しれません",
+     "hira": "しんぱいかも しれません",
+     "kr": "걱정스러울지도 모릅니다",
+     "since": 6
+    }
+   ]
   }
  ],
- "updatedIn": 6
+ "updatedIn": 7
 };

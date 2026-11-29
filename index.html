@@ -113,13 +113,13 @@
     <!-- Portal Hero Header -->
     <div class="text-center space-y-3 pt-2">
       <div class="inline-flex items-center space-x-2 bg-gradient-to-r from-indigo-50 to-emerald-50 border border-indigo-200/80 px-4 py-1.5 rounded-full shadow-xs">
-        <span class="text-xs font-bold text-indigo-950">12(상) • 13(상) • 14(상) • 15(상) • 1(하) • 2(하) • 3(하) • 4(하) • 5(하) 통합 마스터 시스템</span>
+        <span class="text-xs font-bold text-indigo-950">다이스키 (상) 1~15과 • (하) 1~5과 • 단원별 특강</span>
       </div>
       <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
         학습하실 <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-emerald-600">일본어 단원</span>을 선택하세요
       </h1>
       <p class="text-sm md:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
-        다이스키 (상) 12~15과와 (하) 1~5과의 단문, 단어, 문법 해설 및 카나우 공식 원어민 음성을 하나로 통합했습니다. 원하시는 단원을 클릭하면 즉시 모든 맞춤 기능이 로드됩니다.
+        다이스키 (상) 1~15과와 (하) 1~5과의 단문, 단어, 문법 해설 및 카나우 공식 원어민 음성을 하나로 통합했습니다. 원하시는 단원을 클릭하면 즉시 모든 맞춤 기능이 로드됩니다.
       </p>
 
       <div class="flex flex-wrap items-center justify-center gap-2 pt-2 text-xs font-semibold text-slate-600">
@@ -143,195 +143,25 @@
     <!-- 삼성 인터넷 안내 (js/app.js renderBrowserNotice) -->
     <div id="browserNotice" class="hidden"></div>
 
-    <!-- 다이스키 (상) -->
-    <h2 class="text-lg md:text-xl font-extrabold text-slate-900 flex items-center gap-2"><span class="px-2.5 py-0.5 rounded-lg bg-sky-100 text-sky-800 text-sm">📗 (상)</span> 다이스키 일본어 상권</h2>
-    <!-- 4 Lesson Selection Cards -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+    <!-- 최상단 카테고리 (js/app.js renderPortalCategories): 누르면 아래에서 해당 섹션만 보임 -->
+    <div id="categoryTiles" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
 
-      <!-- CARD 12 -->
-      <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-sky-500 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-        <div class="space-y-4">
-          <div class="flex items-center justify-between">
-            <span class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-sky-500 to-indigo-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md shadow-sky-200 group-hover:scale-105 transition">
-              12
-            </span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-50 text-sky-700 border border-sky-200">
-              동사의 ます형 마스터
-            </span>
-          </div>
+    <!-- 다이스키 (상): data/lessons/s*.js 로 카드 자동 생성 -->
+    <section data-cat="sang" class="space-y-5">
+      <h2 class="text-lg md:text-xl font-extrabold text-slate-900 flex items-center gap-2"><span class="px-2.5 py-0.5 rounded-lg bg-sky-100 text-sky-800 text-sm">📗 (상)</span> 다이스키 일본어 상권 <span class="text-xs font-semibold text-slate-400">1·2과 = 히라가나·가타카나</span></h2>
+      <div id="bookSangCards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </section>
 
-          <div>
-            <h3 class="text-xl font-bold text-slate-900 group-hover:text-sky-600 transition">제 12 과 <span class="text-sm font-bold text-slate-400">(상)</span></h3>
-            <p class="text-xs text-slate-500 mt-1 line-clamp-2">
-              오늘은 여동생의 생일이기 때문에 가족과 파티를 합니다...
-            </p>
-          </div>
-
-          <div class="p-3 bg-sky-50/50 rounded-2xl border border-sky-100 text-xs text-slate-700 space-y-1.5">
-            <div class="font-bold text-sky-900 flex items-center space-x-1">
-              <span>💡 핵심 문법 족집게:</span>
-            </div>
-            <ul class="space-y-1 text-slate-600">
-              <li>• 동사 1·2·3그룹 ます형 변환 공식</li>
-              <li>• ます형 4대 시제 & 긍정/부정 표현</li>
-              <li>• 단골 함정 조사 (へ, で, を, に, と)</li>
-            </ul>
-          </div>
-
-          <div class="flex flex-wrap gap-1.5 text-xs text-slate-500 font-medium">
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📖 단문 36문장</span>
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📝 단어 48개</span>
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🔊 Track 68 음성</span>
-          </div>
-        </div>
-
-        <button onclick="openLesson(12)" class="w-full mt-6 py-3 px-4 rounded-2xl bg-slate-900 hover:bg-sky-600 text-white font-bold text-sm shadow-md transition-all active:scale-95 flex items-center justify-center space-x-1.5">
-          <span>12(상) 마스터하기 입장</span>
-          <span>→</span>
-        </button>
-      </div>
-
-      <!-- CARD 13 -->
-      <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-indigo-600 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-        <div class="space-y-4">
-          <div class="flex items-center justify-between">
-            <span class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-indigo-600 to-purple-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md shadow-indigo-200 group-hover:scale-105 transition">
-              13
-            </span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
-              상태 변화 & 목적 표현
-            </span>
-          </div>
-
-          <div>
-            <h3 class="text-xl font-bold text-slate-900 group-hover:text-indigo-600 transition">제 13 과 <span class="text-sm font-bold text-slate-400">(상)</span></h3>
-            <p class="text-xs text-slate-500 mt-1 line-clamp-2">
-              이 가게는 지난달에 잡지에 실렸습니다. 그래서 전보다 유명해졌습니다...
-            </p>
-          </div>
-
-          <div class="p-3 bg-indigo-50/50 rounded-2xl border border-indigo-100 text-xs text-slate-700 space-y-1.5">
-            <div class="font-bold text-indigo-900 flex items-center space-x-1">
-              <span>💡 핵심 문법 족집게:</span>
-            </div>
-            <ul class="space-y-1 text-slate-600">
-              <li>• 〜くなる(い형용사) / 〜になる(명사·な형용사)</li>
-              <li>• 동작성 명사 + に 行く/来る (~하러 가다/오다)</li>
-              <li>• 의문사 함정 (何か/誰か vs 何が/誰が)</li>
-            </ul>
-          </div>
-
-          <div class="flex flex-wrap gap-1.5 text-xs text-slate-500 font-medium">
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📖 단문 32문장</span>
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📝 단어 51개</span>
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🎒 읽어봅시다 쓰기/녹음</span>
-          </div>
-        </div>
-
-        <button onclick="openLesson(13)" class="w-full mt-6 py-3 px-4 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-md shadow-indigo-200 transition-all active:scale-95 flex items-center justify-center space-x-1.5">
-          <span>13(상) 마스터하기 입장</span>
-          <span>→</span>
-        </button>
-      </div>
-
-      <!-- CARD 14 -->
-      <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-emerald-500 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-        <div class="space-y-4">
-          <div class="flex items-center justify-between">
-            <span class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md shadow-emerald-200 group-hover:scale-105 transition">
-              14
-            </span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
-              ます형 4문형 & 선택·결정
-            </span>
-          </div>
-
-          <div>
-            <h3 class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition">제 14 과 <span class="text-sm font-bold text-slate-400">(상)</span></h3>
-            <p class="text-xs text-slate-500 mt-1 line-clamp-2">
-              주말에 나는 야마다 씨와 바다에 놀러 갈 생각입니다. 온천에도 가고 싶습니다...
-            </p>
-          </div>
-
-          <div class="p-3 bg-emerald-50/50 rounded-2xl border border-emerald-100 text-xs text-slate-700 space-y-1.5">
-            <div class="font-bold text-emerald-900 flex items-center space-x-1">
-              <span>💡 핵심 문법 족집게:</span>
-            </div>
-            <ul class="space-y-1 text-slate-600">
-              <li>• 〜たい(희망), 〜ませんか(권유), 〜ましょう(제안)</li>
-              <li>• 〜ながら(동시동작 두 가지 행동)</li>
-              <li>• 선택 및 결정: 명사 + に する (~로 하다)</li>
-            </ul>
-          </div>
-
-          <div class="flex flex-wrap gap-1.5 text-xs text-slate-500 font-medium">
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📖 단문 36문장</span>
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📝 단어 51개</span>
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🎒 읽어봅시다 쓰기/녹음</span>
-          </div>
-        </div>
-
-        <button onclick="openLesson(14)" class="w-full mt-6 py-3 px-4 rounded-2xl bg-slate-900 hover:bg-emerald-600 text-white font-bold text-sm shadow-md transition-all active:scale-95 flex items-center justify-center space-x-1.5">
-          <span>14(상) 마스터하기 입장</span>
-          <span>→</span>
-        </button>
-      </div>
-
-      <!-- CARD 15 -->
-      <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-violet-600 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-        <div class="space-y-4">
-          <div class="flex items-center justify-between">
-            <span class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-violet-600 to-fuchsia-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md shadow-violet-200 group-hover:scale-105 transition">
-              15
-            </span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-violet-50 text-violet-700 border border-violet-200">
-              ます형 활용Ⅱ &amp; 이유·나열
-            </span>
-          </div>
-
-          <div>
-            <h3 class="text-xl font-bold text-slate-900 group-hover:text-violet-600 transition">제 15 과 <span class="text-sm font-bold text-slate-400">(상)</span></h3>
-            <p class="text-xs text-slate-500 mt-1 line-clamp-2">
-              형과 저는 건물 안을 걸으면서 디지털 카메라를 찾아보았습니다...
-            </p>
-          </div>
-
-          <div class="p-3 bg-violet-50/50 rounded-2xl border border-violet-100 text-xs text-slate-700 space-y-1.5">
-            <div class="font-bold text-violet-900 flex items-center space-x-1">
-              <span>💡 핵심 문법 족집게:</span>
-            </div>
-            <ul class="space-y-1 text-slate-600">
-              <li>• ます형 6문형 (~方/ながら/すぎる/やすい/にくい/なさい)</li>
-              <li>• 방법·도구·수단 조사 〜で &amp; 이유 연결 〜くて</li>
-              <li>• 이유·나열 〜も 〜し &amp; 원인의 〜から/だから</li>
-            </ul>
-          </div>
-
-          <div class="flex flex-wrap gap-1.5 text-xs text-slate-500 font-medium">
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📖 단문 36문장</span>
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📝 단어 52개</span>
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🔊 카나우 원어민 음성</span>
-            <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🎒 읽어봅시다 쓰기/녹음</span>
-          </div>
-        </div>
-
-        <button onclick="openLesson(15)" class="w-full mt-6 py-3 px-4 rounded-2xl bg-violet-600 hover:bg-violet-700 text-white font-bold text-sm shadow-md shadow-violet-200 transition-all active:scale-95 flex items-center justify-center space-x-1.5">
-          <span>15(상) 마스터하기 입장</span>
-          <span>→</span>
-        </button>
-      </div>
-
-
-    </div>
-
-    <!-- 다이스키 (하): cards rendered from data (book === "하") by renderBookCards() in js/app.js -->
+    <!-- 다이스키 (하): data/lessons/h*.js 로 카드 자동 생성 -->
+    <section data-cat="ha" class="space-y-5 hidden">
     <h2 class="text-lg md:text-xl font-extrabold text-slate-900 flex items-center gap-2"><span class="px-2.5 py-0.5 rounded-lg bg-orange-100 text-orange-800 text-sm">📙 (하)</span> 다이스키 일본어 하권</h2>
     <div id="bookHaCards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </section>
 
     <!-- ======================================================== -->
     <!-- NEW: 9 SPECIAL TOPIC & CONJUGATION MODULES (주제별 집중 마스터) -->
     <!-- ======================================================== -->
-    <div class="pt-6 border-t-2 border-slate-200/80 space-y-5">
+    <div data-cat="special" class="space-y-5 hidden">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
           <span class="inline-flex items-center space-x-1.5 bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1 rounded-full text-xs font-extrabold">
@@ -348,8 +178,8 @@
         </div>
       </div>
 
-      <!-- 7 Special Module Cards Grid -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <!-- Special Module Cards Grid (data에만 있는 특강 카드는 js/app.js renderSpecialExtraCards 가 추가) -->
+      <div id="specialCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 
         <!-- SPECIAL 1: 동사 활용 -->
         <div class="bg-white rounded-3xl p-5 border-2 border-amber-200 hover:border-amber-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
@@ -602,7 +432,7 @@
 
     <!-- Bottom Notice -->
     <div class="text-center text-xs text-slate-400">
-      카나우 일본어 학원 • 다이스키 (상) 12~15과 · (하) 1~5과 + 동사·형용사·명사·기초어휘 9대 특강 통합 마스터 시스템
+      카나우 일본어 학원 • 다이스키 (상) 1~15과 · (하) 1~5과 + 단원별 특강 통합 마스터 시스템
     </div>
 
   </div>
@@ -640,18 +470,6 @@
             <span id="workspaceUserNameText">👤 사용자 로그인</span>
           </button>
 
-          <!-- Fast Lesson Switcher -->
-          <div class="inline-flex bg-slate-100 p-1 rounded-xl text-xs font-bold text-slate-600">
-            <button onclick="openLesson(12)" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition" data-lesson="12">12(상)</button>
-            <button onclick="openLesson(13)" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition" data-lesson="13">13(상)</button>
-            <button onclick="openLesson(14)" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition" data-lesson="14">14(상)</button>
-            <button onclick="openLesson(15)" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition" data-lesson="15">15(상)</button>
-            <button onclick="openLesson('h1')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition" data-lesson="h1">1(하)</button>
-            <button onclick="openLesson('h2')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition" data-lesson="h2">2(하)</button>
-            <button onclick="openLesson('h3')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition" data-lesson="h3">3(하)</button>
-            <button onclick="openLesson('h4')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition" data-lesson="h4">4(하)</button>
-            <button onclick="openLesson('h5')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition" data-lesson="h5">5(하)</button>
-          </div>
 
           <!-- Speed Controls -->
           <div class="flex items-center bg-slate-100 rounded-xl p-1 text-xs text-slate-600 font-medium">
@@ -667,18 +485,8 @@
         </div>
       </div>
 
-      <!-- Quick Topic Switcher Bar (단원 + 9대 특강 바로가기) -->
-      <div class="max-w-5xl mx-auto px-4 py-1.5 flex items-center gap-1.5 overflow-x-auto border-t border-slate-100 bg-slate-50/70 text-xs no-scrollbar">
-        <span class="text-slate-400 font-bold shrink-0 pr-1">특강 바로가기:</span>
-        <button onclick="openLesson('verb', 'tab-conjugation')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition whitespace-nowrap text-slate-600 hover:text-amber-700" data-lesson="verb">⚡동사활용</button>
-        <button onclick="openLesson('iadj', 'tab-conjugation')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition whitespace-nowrap text-slate-600 hover:text-sky-700" data-lesson="iadj">✨い형용사</button>
-        <button onclick="openLesson('naadj', 'tab-conjugation')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition whitespace-nowrap text-slate-600 hover:text-pink-700" data-lesson="naadj">🌸な형용사</button>
-        <button onclick="openLesson('noun', 'tab-conjugation')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition whitespace-nowrap text-slate-600 hover:text-lime-700" data-lesson="noun">🏷️명사활용</button>
-        <button onclick="openLesson('counter', 'tab-conjugation')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition whitespace-nowrap text-slate-600 hover:text-emerald-700" data-lesson="counter">🔢조수사</button>
-        <button onclick="openLesson('number', 'tab-conjugation')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition whitespace-nowrap text-slate-600 hover:text-violet-700" data-lesson="number">⏰숫자·시간</button>
-        <button onclick="openLesson('date', 'tab-conjugation')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition whitespace-nowrap text-slate-600 hover:text-orange-700" data-lesson="date">📅날짜</button>
-        <button onclick="openLesson('family', 'tab-conjugation')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition whitespace-nowrap text-slate-600 hover:text-rose-700" data-lesson="family">👨‍👩‍👧‍👦가족호칭</button>
-        <button onclick="openLesson('location', 'tab-conjugation')" class="lesson-switch-btn px-2.5 py-1 rounded-lg transition whitespace-nowrap text-slate-600 hover:text-teal-700" data-lesson="location">🧭위치명사</button>
+      <!-- 바로가기 줄: 상 · 하 · 특강 (js/app.js renderQuickSwitcher) -->
+      <div id="quickSwitcher" class="max-w-5xl mx-auto px-4 py-1.5 flex items-center gap-1 overflow-x-auto border-t border-slate-100 bg-slate-50/70 text-xs no-scrollbar">
       </div>
 
       <!-- Main Navigation Tabs -->
@@ -1442,7 +1250,7 @@
 
     <!-- Footer -->
     <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-400 no-print flex flex-col items-center justify-center space-y-1">
-      <div>다이스키 (상) 12~15과 • (하) 1~5과 통합 마스터 시스템 • 카나우 일본어 학원 공식</div>
+      <div>다이스키 (상) 1~15과 • (하) 1~5과 통합 마스터 시스템 • 카나우 일본어 학원 공식</div>
       <div class="flex items-center space-x-3 text-slate-500">
         <button id="footerUserBtn" class="hover:text-indigo-600 underline font-medium">👤 학생 계정 관리</button>
       </div>
@@ -1526,6 +1334,17 @@
   <script src="data/manifest.js"></script>
   <script src="data/changelog.js"></script>
   <script src="data/furigana.js"></script>
+  <script src="data/lessons/s01.js"></script>
+  <script src="data/lessons/s02.js"></script>
+  <script src="data/lessons/s03.js"></script>
+  <script src="data/lessons/s04.js"></script>
+  <script src="data/lessons/s05.js"></script>
+  <script src="data/lessons/s06.js"></script>
+  <script src="data/lessons/s07.js"></script>
+  <script src="data/lessons/s08.js"></script>
+  <script src="data/lessons/s09.js"></script>
+  <script src="data/lessons/s10.js"></script>
+  <script src="data/lessons/s11.js"></script>
   <script src="data/lessons/s12.js"></script>
   <script src="data/lessons/s13.js"></script>
   <script src="data/lessons/s14.js"></script>
@@ -1544,6 +1363,7 @@
   <script src="data/special/date.js"></script>
   <script src="data/special/family.js"></script>
   <script src="data/special/location.js"></script>
+  <script src="data/special/kosoado.js"></script>
   <script src="js/app.js"></script>
 
 </body>

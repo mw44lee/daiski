@@ -299,6 +299,36 @@ window.LESSONS_DB["iadj"] = {
    "hira": "ほしい",
    "kanji": "-",
    "category": "③ 감정·성상 어휘 (하 3과)"
+  },
+  {
+   "kr": "하얗다",
+   "hira": "しろい",
+   "kanji": "白い",
+   "category": "④ 색깔·맛 어휘 (상 8과)"
+  },
+  {
+   "kr": "검다",
+   "hira": "くろい",
+   "kanji": "黒い",
+   "category": "④ 색깔·맛 어휘 (상 8과)"
+  },
+  {
+   "kr": "달다",
+   "hira": "あまい",
+   "kanji": "甘い",
+   "category": "④ 색깔·맛 어휘 (상 8과)"
+  },
+  {
+   "kr": "맵다",
+   "hira": "からい",
+   "kanji": "辛い",
+   "category": "④ 색깔·맛 어휘 (상 8과)"
+  },
+  {
+   "kr": "아름답다",
+   "hira": "うつくしい",
+   "kanji": "美しい",
+   "category": "④ 색깔·맛 어휘 (상 8과)"
   }
  ],
  "sentences": [
@@ -528,7 +558,7 @@ window.LESSONS_DB["iadj"] = {
    }
   ]
  },
- "grammarHtml": "\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-6\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-sky-600 bg-sky-50 px-3 py-1 rounded-full\">い형용사 (이형용사) 완벽 마스터 노트</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">1. い형용사의 특징 및 6대 활용 공식</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">기본형 어미가 반드시 <b>「～い」</b>로 끝나며, 명사를 수식할 때는 어미 변화 없이 그대로 연결됩니다.</p>\n  </div>\n\n  <div class=\"overflow-x-auto rounded-2xl border border-slate-200\">\n    <table class=\"w-full text-left text-xs\">\n      <thead class=\"bg-sky-50 text-sky-900 font-bold\">\n        <tr>\n          <th class=\"p-3\">활용 형태</th>\n          <th class=\"p-3\">변형 공식</th>\n          <th class=\"p-3\">일반 예시 (高い - 비싸다)</th>\n          <th class=\"p-3 text-rose-700\">⚠️ 예외 (いい/よい - 좋다)</th>\n          <th class=\"p-3\">의미</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-slate-200 font-jp\">\n        <tr><td class=\"p-3 font-sans font-bold\">명사 수식</td><td class=\"p-3 text-sky-700 font-bold\">～い + 명사</td><td class=\"p-3\">高い かばん</td><td class=\"p-3 font-bold text-rose-700\">いい 天気 (よい 天気)</td><td class=\"p-3 font-sans\">비싼 가방 / 좋은 날씨</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">현재 긍정</td><td class=\"p-3 text-sky-700 font-bold\">～いです</td><td class=\"p-3\">高いです</td><td class=\"p-3 font-bold text-rose-700\">いいです</td><td class=\"p-3 font-sans\">비쌉니다 / 좋습니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">현재 부정</td><td class=\"p-3 text-rose-600 font-bold\">い ➔ くないです<br>(くありません)</td><td class=\"p-3\">高くないです<br>(高くありません)</td><td class=\"p-3 font-bold text-rose-700\">よくないです<br>(よくありません)</td><td class=\"p-3 font-sans\">비싸지 않습니다 / 좋지 않습니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">과거 긍정</td><td class=\"p-3 text-indigo-600 font-bold\">い ➔ かったです</td><td class=\"p-3\">高かったです</td><td class=\"p-3 font-bold text-rose-700\">よかったです</td><td class=\"p-3 font-sans\">비쌌습니다 / 좋았습니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">과거 부정</td><td class=\"p-3 text-rose-600 font-bold\">い ➔ くなかったです<br>(くありませんでした)</td><td class=\"p-3\">高くなかったです<br>(高くありませんでした)</td><td class=\"p-3 font-bold text-rose-700\">よくなかったです<br>(よくありませんでした)</td><td class=\"p-3 font-sans\">비싸지 않았습니다 / 좋지 않았습니다</td></tr>\n        <tr class=\"bg-amber-50/40\"><td class=\"p-3 font-sans font-bold\">상태 변화 (13과)</td><td class=\"p-3 text-amber-700 font-bold\">い ➔ くなります</td><td class=\"p-3\">高くなります</td><td class=\"p-3 font-bold text-rose-700\">よくなります</td><td class=\"p-3 font-sans\">비싸집니다 / 좋아집니다</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 pt-2\">\n    <div class=\"p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5\">\n      <div class=\"text-xs font-extrabold text-sky-700\">① 반의어 중심 14쌍</div>\n      <div class=\"text-xs text-slate-700 font-jp space-y-1\">\n        <div>• 高い(비싸다/높다) ↔ 安い(싸다) / 低い(낮다)</div>\n        <div>• 大きい(크다) ↔ 小さい(작다)</div>\n        <div>• 広い(넓다) ↔ 狭い(좁다)</div>\n        <div>• 長い(길다) ↔ 短い(짧다)</div>\n        <div>• 重い(무겁다) ↔ 軽い(가볍다)</div>\n        <div>• 近い(가깝다) ↔ 遠い(멀다)</div>\n        <div>• 新しい(새롭다) ↔ 古い(오래되다)</div>\n        <div>• 難しい(어렵다) ↔ 易しい(쉽다)</div>\n        <div>• 早い/速い(이르다/빠르다) ↔ 遅い(느리다)</div>\n        <div>• 多い(많다) ↔ 少ない(적다)</div>\n        <div>• 明るい(밝다) ↔ 暗い(어둡다)</div>\n        <div>• おいしい(맛있다) ↔ まずい(맛없다)</div>\n        <div>• おもしろい(재미있다) ↔ つまらない(재미없다)</div>\n        <div>• いい/よい(좋다) ↔ 悪い(나쁘다)</div>\n      </div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5\">\n      <div class=\"text-xs font-extrabold text-amber-700\">② 계절 및 날씨 관련 어휘</div>\n      <div class=\"text-xs text-slate-700 font-jp space-y-1\">\n        <div>• 温(あたた)かい: 따뜻하다</div>\n        <div>• 暑(あつ)い: 덥다 (기온)</div>\n        <div>• 涼(すず)しい: 시원하다 / 서늘하다</div>\n        <div>• 寒(さむ)い: 춥다 (기온)</div>\n        <div>• 熱(あつ)い: 뜨겁다 ↔ 冷(つめ)たい: 차갑다</div>\n      </div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5\">\n      <div class=\"text-xs font-extrabold text-rose-700\">③ 기타 감정 및 성상 어휘</div>\n      <div class=\"text-xs text-slate-700 font-jp space-y-1\">\n        <div>• 楽(たの)しい: 즐겁다</div>\n        <div>• 忙(いそが)しい: 바쁘다</div>\n        <div>• 優(やさ)しい: 상냥하다 / 자상하다</div>\n        <div>• かわいい: 귀엽다</div>\n        <div>• 痛(いた)い: 아프다</div>\n        <div>• うれしい: 기쁘다 ↔ かなしい: 슬프다</div>\n      </div>\n    </div>\n  </div>\n</div>\n",
+ "grammarHtml": "\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-6\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-sky-600 bg-sky-50 px-3 py-1 rounded-full\">い형용사 (이형용사) 완벽 마스터 노트</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">1. い형용사의 특징 및 6대 활용 공식</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">기본형 어미가 반드시 <b>「～い」</b>로 끝나며, 명사를 수식할 때는 어미 변화 없이 그대로 연결됩니다.</p>\n  </div>\n\n  <div class=\"overflow-x-auto rounded-2xl border border-slate-200\">\n    <table class=\"w-full text-left text-xs\">\n      <thead class=\"bg-sky-50 text-sky-900 font-bold\">\n        <tr>\n          <th class=\"p-3\">활용 형태</th>\n          <th class=\"p-3\">변형 공식</th>\n          <th class=\"p-3\">일반 예시 (高い - 비싸다)</th>\n          <th class=\"p-3 text-rose-700\">⚠️ 예외 (いい/よい - 좋다)</th>\n          <th class=\"p-3\">의미</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-slate-200 font-jp\">\n        <tr><td class=\"p-3 font-sans font-bold\">명사 수식</td><td class=\"p-3 text-sky-700 font-bold\">～い + 명사</td><td class=\"p-3\">高い かばん</td><td class=\"p-3 font-bold text-rose-700\">いい 天気 (よい 天気)</td><td class=\"p-3 font-sans\">비싼 가방 / 좋은 날씨</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">현재 긍정</td><td class=\"p-3 text-sky-700 font-bold\">～いです</td><td class=\"p-3\">高いです</td><td class=\"p-3 font-bold text-rose-700\">いいです</td><td class=\"p-3 font-sans\">비쌉니다 / 좋습니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">현재 부정</td><td class=\"p-3 text-rose-600 font-bold\">い ➔ くないです<br>(くありません)</td><td class=\"p-3\">高くないです<br>(高くありません)</td><td class=\"p-3 font-bold text-rose-700\">よくないです<br>(よくありません)</td><td class=\"p-3 font-sans\">비싸지 않습니다 / 좋지 않습니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">과거 긍정</td><td class=\"p-3 text-indigo-600 font-bold\">い ➔ かったです</td><td class=\"p-3\">高かったです</td><td class=\"p-3 font-bold text-rose-700\">よかったです</td><td class=\"p-3 font-sans\">비쌌습니다 / 좋았습니다</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">과거 부정</td><td class=\"p-3 text-rose-600 font-bold\">い ➔ くなかったです<br>(くありませんでした)</td><td class=\"p-3\">高くなかったです<br>(高くありませんでした)</td><td class=\"p-3 font-bold text-rose-700\">よくなかったです<br>(よくありませんでした)</td><td class=\"p-3 font-sans\">비싸지 않았습니다 / 좋지 않았습니다</td></tr>\n        <tr class=\"bg-amber-50/40\"><td class=\"p-3 font-sans font-bold\">상태 변화 (13과)</td><td class=\"p-3 text-amber-700 font-bold\">い ➔ くなります</td><td class=\"p-3\">高くなります</td><td class=\"p-3 font-bold text-rose-700\">よくなります</td><td class=\"p-3 font-sans\">비싸집니다 / 좋아집니다</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 pt-2\">\n    <div class=\"p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5\">\n      <div class=\"text-xs font-extrabold text-sky-700\">① 반의어 중심 14쌍</div>\n      <div class=\"text-xs text-slate-700 font-jp space-y-1\">\n        <div>• 高い(비싸다/높다) ↔ 安い(싸다) / 低い(낮다)</div>\n        <div>• 大きい(크다) ↔ 小さい(작다)</div>\n        <div>• 広い(넓다) ↔ 狭い(좁다)</div>\n        <div>• 長い(길다) ↔ 短い(짧다)</div>\n        <div>• 重い(무겁다) ↔ 軽い(가볍다)</div>\n        <div>• 近い(가깝다) ↔ 遠い(멀다)</div>\n        <div>• 新しい(새롭다) ↔ 古い(오래되다)</div>\n        <div>• 難しい(어렵다) ↔ 易しい(쉽다)</div>\n        <div>• 早い/速い(이르다/빠르다) ↔ 遅い(느리다)</div>\n        <div>• 多い(많다) ↔ 少ない(적다)</div>\n        <div>• 明るい(밝다) ↔ 暗い(어둡다)</div>\n        <div>• おいしい(맛있다) ↔ まずい(맛없다)</div>\n        <div>• おもしろい(재미있다) ↔ つまらない(재미없다)</div>\n        <div>• いい/よい(좋다) ↔ 悪い(나쁘다)</div>\n      </div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5\">\n      <div class=\"text-xs font-extrabold text-amber-700\">② 계절 및 날씨 관련 어휘</div>\n      <div class=\"text-xs text-slate-700 font-jp space-y-1\">\n        <div>• 温(あたた)かい: 따뜻하다</div>\n        <div>• 暑(あつ)い: 덥다 (기온)</div>\n        <div>• 涼(すず)しい: 시원하다 / 서늘하다</div>\n        <div>• 寒(さむ)い: 춥다 (기온)</div>\n        <div>• 熱(あつ)い: 뜨겁다 ↔ 冷(つめ)たい: 차갑다</div>\n      </div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5\">\n      <div class=\"text-xs font-extrabold text-rose-700\">③ 기타 감정 및 성상 어휘</div>\n      <div class=\"text-xs text-slate-700 font-jp space-y-1\">\n        <div>• 楽(たの)しい: 즐겁다</div>\n        <div>• 忙(いそが)しい: 바쁘다</div>\n        <div>• 優(やさ)しい: 상냥하다 / 자상하다</div>\n        <div>• かわいい: 귀엽다</div>\n        <div>• 痛(いた)い: 아프다</div>\n        <div>• うれしい: 기쁘다 ↔ かなしい: 슬프다</div>\n      </div>\n    </div>\n  </div>\n</div>\n<div data-compare-section class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-indigo-200 space-y-4 mt-6\">\n  <span class=\"text-xs font-bold text-indigo-700 bg-indigo-50 px-3 py-1 rounded-full\">상 8·9과 · 비교와 최상급</span>\n  <table class=\"w-full text-sm font-jp border border-slate-200\">\n    <tbody class=\"divide-y divide-slate-100\">\n      <tr><td class=\"p-3 font-bold text-indigo-700\">A は B より ~</td><td class=\"p-3 font-sans\">A는 B보다 ~</td><td class=\"p-3\">みかんは りんごより 安いです。</td></tr>\n      <tr><td class=\"p-3 font-bold text-indigo-700\">A と B と どちらが ~ですか</td><td class=\"p-3 font-sans\">A와 B 중 어느 쪽이 ~?</td><td class=\"p-3\">猫と 犬と どちらが かわいいですか。</td></tr>\n      <tr><td class=\"p-3 font-bold text-indigo-700\">A より B の 方が ~</td><td class=\"p-3 font-sans\">A보다 B가 더 ~</td><td class=\"p-3\">犬より 猫の 方が かわいいです。</td></tr>\n      <tr><td class=\"p-3 font-bold text-indigo-700\">~の 中で 何が 一番 ~ですか</td><td class=\"p-3 font-sans\">~중에서 무엇이 가장 ~?</td><td class=\"p-3\">くだものの 中で 何が 一番 おいしいですか。</td></tr>\n    </tbody>\n  </table>\n</div>\n",
  "conjugationItems": [
   {
    "cat": "① 반의어 중심 어휘",
@@ -4661,7 +4691,437 @@ window.LESSONS_DB["iadj"] = {
      "since": 4
     }
    ]
+  },
+  {
+   "cat": "④ 색깔·맛 어휘 (상 8과)",
+   "dict": "白い",
+   "dictHira": "しろい",
+   "kr": "하얗다",
+   "since": 7,
+   "rule": "어미 い를 활용: 명사 수식은 그대로 ~い + 명사 | て형: 어미 い ➔ くて",
+   "forms": [
+    {
+     "label": "명사 수식 (~い + 명사)",
+     "ja": "白い 花",
+     "hira": "しろい はな",
+     "kr": "하얀 꽃"
+    },
+    {
+     "label": "현재 긍정 (~いです)",
+     "ja": "白いです",
+     "hira": "しろいです",
+     "kr": "하얗습니다"
+    },
+    {
+     "label": "현재 부정 1 (~くないです)",
+     "ja": "白くないです",
+     "hira": "しろくないです",
+     "kr": "하얗지 않습니다"
+    },
+    {
+     "label": "현재 부정 2 (~くありません)",
+     "ja": "白くありません",
+     "hira": "しろくありません",
+     "kr": "하얗지 않습니다 (정중)"
+    },
+    {
+     "label": "과거 긍정 (~かったです)",
+     "ja": "白かったです",
+     "hira": "しろかったです",
+     "kr": "하얬습니다"
+    },
+    {
+     "label": "과거 부정 (~くなかったです)",
+     "ja": "白くなかったです",
+     "hira": "しろくなかったです",
+     "kr": "하얗지 않았습니다"
+    },
+    {
+     "label": "상태 변화 (~くなります)",
+     "ja": "白くなります",
+     "hira": "しろくなります",
+     "kr": "하얘집니다"
+    },
+    {
+     "label": "~くても (~해도 / ~하더라도)",
+     "ja": "白くても",
+     "hira": "しろくても",
+     "kr": "하얘도",
+     "since": 4
+    },
+    {
+     "label": "보통형 과거 (~かった: 일기체)",
+     "ja": "白かった",
+     "hira": "しろかった",
+     "kr": "하얬다",
+     "since": 5
+    },
+    {
+     "label": "たり형 (~かったり: ~하기도 하고)",
+     "ja": "白かったり",
+     "hira": "しろかったり",
+     "kr": "하얗기도 하고",
+     "since": 6
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "白いかも しれません",
+     "hira": "しろいかも しれません",
+     "kr": "하얄지도 모릅니다",
+     "since": 6
+    },
+    {
+     "label": "て형 연결 (~くて: 나열·이유)",
+     "ja": "白くて",
+     "hira": "しろくて",
+     "kr": "하얗고 / 하얘서"
+    }
+   ]
+  },
+  {
+   "cat": "④ 색깔·맛 어휘 (상 8과)",
+   "dict": "黒い",
+   "dictHira": "くろい",
+   "kr": "검다",
+   "since": 7,
+   "rule": "어미 い를 활용: 명사 수식은 그대로 ~い + 명사 | て형: 어미 い ➔ くて",
+   "forms": [
+    {
+     "label": "명사 수식 (~い + 명사)",
+     "ja": "黒い かばん",
+     "hira": "くろい かばん",
+     "kr": "검은 가방"
+    },
+    {
+     "label": "현재 긍정 (~いです)",
+     "ja": "黒いです",
+     "hira": "くろいです",
+     "kr": "검습니다"
+    },
+    {
+     "label": "현재 부정 1 (~くないです)",
+     "ja": "黒くないです",
+     "hira": "くろくないです",
+     "kr": "검지 않습니다"
+    },
+    {
+     "label": "현재 부정 2 (~くありません)",
+     "ja": "黒くありません",
+     "hira": "くろくありません",
+     "kr": "검지 않습니다 (정중)"
+    },
+    {
+     "label": "과거 긍정 (~かったです)",
+     "ja": "黒かったです",
+     "hira": "くろかったです",
+     "kr": "검었습니다"
+    },
+    {
+     "label": "과거 부정 (~くなかったです)",
+     "ja": "黒くなかったです",
+     "hira": "くろくなかったです",
+     "kr": "검지 않았습니다"
+    },
+    {
+     "label": "상태 변화 (~くなります)",
+     "ja": "黒くなります",
+     "hira": "くろくなります",
+     "kr": "검어집니다"
+    },
+    {
+     "label": "~くても (~해도 / ~하더라도)",
+     "ja": "黒くても",
+     "hira": "くろくても",
+     "kr": "검어도",
+     "since": 4
+    },
+    {
+     "label": "보통형 과거 (~かった: 일기체)",
+     "ja": "黒かった",
+     "hira": "くろかった",
+     "kr": "검었다",
+     "since": 5
+    },
+    {
+     "label": "たり형 (~かったり: ~하기도 하고)",
+     "ja": "黒かったり",
+     "hira": "くろかったり",
+     "kr": "검기도 하고",
+     "since": 6
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "黒いかも しれません",
+     "hira": "くろいかも しれません",
+     "kr": "검을지도 모릅니다",
+     "since": 6
+    },
+    {
+     "label": "て형 연결 (~くて: 나열·이유)",
+     "ja": "黒くて",
+     "hira": "くろくて",
+     "kr": "검고 / 검어서"
+    }
+   ]
+  },
+  {
+   "cat": "④ 색깔·맛 어휘 (상 8과)",
+   "dict": "甘い",
+   "dictHira": "あまい",
+   "kr": "달다",
+   "since": 7,
+   "rule": "어미 い를 활용: 명사 수식은 그대로 ~い + 명사 | て형: 어미 い ➔ くて",
+   "forms": [
+    {
+     "label": "명사 수식 (~い + 명사)",
+     "ja": "甘い ケーキ",
+     "hira": "あまい ケーキ",
+     "kr": "단 케이크"
+    },
+    {
+     "label": "현재 긍정 (~いです)",
+     "ja": "甘いです",
+     "hira": "あまいです",
+     "kr": "답니다"
+    },
+    {
+     "label": "현재 부정 1 (~くないです)",
+     "ja": "甘くないです",
+     "hira": "あまくないです",
+     "kr": "달지 않습니다"
+    },
+    {
+     "label": "현재 부정 2 (~くありません)",
+     "ja": "甘くありません",
+     "hira": "あまくありません",
+     "kr": "달지 않습니다 (정중)"
+    },
+    {
+     "label": "과거 긍정 (~かったです)",
+     "ja": "甘かったです",
+     "hira": "あまかったです",
+     "kr": "달았습니다"
+    },
+    {
+     "label": "과거 부정 (~くなかったです)",
+     "ja": "甘くなかったです",
+     "hira": "あまくなかったです",
+     "kr": "달지 않았습니다"
+    },
+    {
+     "label": "상태 변화 (~くなります)",
+     "ja": "甘くなります",
+     "hira": "あまくなります",
+     "kr": "달아집니다"
+    },
+    {
+     "label": "~くても (~해도 / ~하더라도)",
+     "ja": "甘くても",
+     "hira": "あまくても",
+     "kr": "달아도",
+     "since": 4
+    },
+    {
+     "label": "보통형 과거 (~かった: 일기체)",
+     "ja": "甘かった",
+     "hira": "あまかった",
+     "kr": "달았다",
+     "since": 5
+    },
+    {
+     "label": "たり형 (~かったり: ~하기도 하고)",
+     "ja": "甘かったり",
+     "hira": "あまかったり",
+     "kr": "달기도 하고",
+     "since": 6
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "甘いかも しれません",
+     "hira": "あまいかも しれません",
+     "kr": "달지도 모릅니다",
+     "since": 6
+    },
+    {
+     "label": "て형 연결 (~くて: 나열·이유)",
+     "ja": "甘くて",
+     "hira": "あまくて",
+     "kr": "달고 / 달아서"
+    }
+   ]
+  },
+  {
+   "cat": "④ 색깔·맛 어휘 (상 8과)",
+   "dict": "辛い",
+   "dictHira": "からい",
+   "kr": "맵다",
+   "since": 7,
+   "rule": "어미 い를 활용: 명사 수식은 그대로 ~い + 명사 | て형: 어미 い ➔ くて",
+   "forms": [
+    {
+     "label": "명사 수식 (~い + 명사)",
+     "ja": "辛い 料理",
+     "hira": "からい りょうり",
+     "kr": "매운 요리"
+    },
+    {
+     "label": "현재 긍정 (~いです)",
+     "ja": "辛いです",
+     "hira": "からいです",
+     "kr": "맵습니다"
+    },
+    {
+     "label": "현재 부정 1 (~くないです)",
+     "ja": "辛くないです",
+     "hira": "からくないです",
+     "kr": "맵지 않습니다"
+    },
+    {
+     "label": "현재 부정 2 (~くありません)",
+     "ja": "辛くありません",
+     "hira": "からくありません",
+     "kr": "맵지 않습니다 (정중)"
+    },
+    {
+     "label": "과거 긍정 (~かったです)",
+     "ja": "辛かったです",
+     "hira": "からかったです",
+     "kr": "매웠습니다"
+    },
+    {
+     "label": "과거 부정 (~くなかったです)",
+     "ja": "辛くなかったです",
+     "hira": "からくなかったです",
+     "kr": "맵지 않았습니다"
+    },
+    {
+     "label": "상태 변화 (~くなります)",
+     "ja": "辛くなります",
+     "hira": "からくなります",
+     "kr": "매워집니다"
+    },
+    {
+     "label": "~くても (~해도 / ~하더라도)",
+     "ja": "辛くても",
+     "hira": "からくても",
+     "kr": "매워도",
+     "since": 4
+    },
+    {
+     "label": "보통형 과거 (~かった: 일기체)",
+     "ja": "辛かった",
+     "hira": "からかった",
+     "kr": "매웠다",
+     "since": 5
+    },
+    {
+     "label": "たり형 (~かったり: ~하기도 하고)",
+     "ja": "辛かったり",
+     "hira": "からかったり",
+     "kr": "맵기도 하고",
+     "since": 6
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "辛いかも しれません",
+     "hira": "からいかも しれません",
+     "kr": "매울지도 모릅니다",
+     "since": 6
+    },
+    {
+     "label": "て형 연결 (~くて: 나열·이유)",
+     "ja": "辛くて",
+     "hira": "からくて",
+     "kr": "맵고 / 매워서"
+    }
+   ]
+  },
+  {
+   "cat": "④ 색깔·맛 어휘 (상 8과)",
+   "dict": "美しい",
+   "dictHira": "うつくしい",
+   "kr": "아름답다",
+   "since": 7,
+   "rule": "어미 い를 활용: 명사 수식은 그대로 ~い + 명사 | て형: 어미 い ➔ くて",
+   "forms": [
+    {
+     "label": "명사 수식 (~い + 명사)",
+     "ja": "美しい 海",
+     "hira": "うつくしい うみ",
+     "kr": "아름다운 바다"
+    },
+    {
+     "label": "현재 긍정 (~いです)",
+     "ja": "美しいです",
+     "hira": "うつくしいです",
+     "kr": "아름답습니다"
+    },
+    {
+     "label": "현재 부정 1 (~くないです)",
+     "ja": "美しくないです",
+     "hira": "うつくしくないです",
+     "kr": "아름답지 않습니다"
+    },
+    {
+     "label": "현재 부정 2 (~くありません)",
+     "ja": "美しくありません",
+     "hira": "うつくしくありません",
+     "kr": "아름답지 않습니다 (정중)"
+    },
+    {
+     "label": "과거 긍정 (~かったです)",
+     "ja": "美しかったです",
+     "hira": "うつくしかったです",
+     "kr": "아름다웠습니다"
+    },
+    {
+     "label": "과거 부정 (~くなかったです)",
+     "ja": "美しくなかったです",
+     "hira": "うつくしくなかったです",
+     "kr": "아름답지 않았습니다"
+    },
+    {
+     "label": "상태 변화 (~くなります)",
+     "ja": "美しくなります",
+     "hira": "うつくしくなります",
+     "kr": "아름다워집니다"
+    },
+    {
+     "label": "~くても (~해도 / ~하더라도)",
+     "ja": "美しくても",
+     "hira": "うつくしくても",
+     "kr": "아름다워도",
+     "since": 4
+    },
+    {
+     "label": "보통형 과거 (~かった: 일기체)",
+     "ja": "美しかった",
+     "hira": "うつくしかった",
+     "kr": "아름다웠다",
+     "since": 5
+    },
+    {
+     "label": "たり형 (~かったり: ~하기도 하고)",
+     "ja": "美しかったり",
+     "hira": "うつくしかったり",
+     "kr": "아름답기도 하고",
+     "since": 6
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "美しいかも しれません",
+     "hira": "うつくしいかも しれません",
+     "kr": "아름다울지도 모릅니다",
+     "since": 6
+    },
+    {
+     "label": "て형 연결 (~くて: 나열·이유)",
+     "ja": "美しくて",
+     "hira": "うつくしくて",
+     "kr": "아름답고 / 아름다워서"
+    }
+   ]
   }
  ],
- "updatedIn": 6
+ "updatedIn": 7
 };
