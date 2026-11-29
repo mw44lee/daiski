@@ -2268,7 +2268,7 @@
           const el = document.createElement('div');
           el.className = `bg-white rounded-3xl p-6 border-2 ${isNewSince(d.since) ? 'border-rose-300 ring-4 ring-rose-100' : 'border-slate-200'} hover:border-${accent}-500 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group`;
           const points = (c.points || []).map(p => `<li>• ${p}</li>`).join('');
-          const audioTag = d.sentences.some(s => s.audio) ? '🔊 원어민 음성' : '🔈 TTS 음성';
+          const audioTag = d.sentences.some(s => s.audio) ? `🔊 ${d.audioLabel || '원어민 음성'}` : '🔈 TTS 음성';
           el.innerHTML = `
             <div class="space-y-4">
               <div class="flex items-center justify-between">

@@ -1,6 +1,7 @@
 // Auto-formatted data file. The part after '=' is plain JSON.
 window.LESSONS_DB = window.LESSONS_DB || {};
 window.LESSONS_DB["6"] = {
+ "audioLabel": "카나우 음성",
  "id": "6",
  "label": "6(상)",
  "book": "상",
