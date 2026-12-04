@@ -69,6 +69,7 @@
         if (modalLogoutBtn) modalLogoutBtn.classList.add('hidden');
       }
       renderQuickUserList();
+      renderProgressMarks();
     }
 
     function renderQuickUserList() {
@@ -141,7 +142,7 @@
     // Load saved learned sentences (separated by User ID)
     function loadSavedLearned(lessonId) {
       try {
-        const storageKey = currentUserId ? `daisuki_learned_${lessonId}_u_${currentUserId}` : `daisuki_learned_${lessonId}`;
+        const storageKey = learnedKey(lessonId);
         const saved = localStorage.getItem(storageKey);
         if (saved) {
           learnedSentenceIds = new Set(JSON.parse(saved));
@@ -156,7 +157,7 @@
 
     function saveLearned() {
       try {
-        const storageKey = currentUserId ? `daisuki_learned_${currentLesson}_u_${currentUserId}` : `daisuki_learned_${currentLesson}`;
+        const storageKey = learnedKey(currentLesson);
         localStorage.setItem(storageKey, JSON.stringify(Array.from(learnedSentenceIds)));
       } catch (e) {}
       updateLearnedCounter();
@@ -170,6 +171,84 @@
       const gridText = document.getElementById('gridProgressText');
       if (gridText) gridText.textContent = `${learnedSentenceIds.size}/${sentences.length}`;
       renderJumpGrid();
+    }
+
+    // --- 진도·점수 기록 (학습자별, 이 기기에만 저장) ---
+    // daisuki_progress_<단원>[_u_<이름>] = { word: {last,best,count,at}, mock: {...}, conj: {right,total} }
+    function progressKey(lessonId) {
+      return currentUserId ? `daisuki_progress_${lessonId}_u_${currentUserId}` : `daisuki_progress_${lessonId}`;
+    }
+    function learnedKey(lessonId) {
+      return currentUserId ? `daisuki_learned_${lessonId}_u_${currentUserId}` : `daisuki_learned_${lessonId}`;
+    }
+    function loadProgress(lessonId) {
+      try { return JSON.parse(localStorage.getItem(progressKey(lessonId)) || '{}') || {}; } catch (e) { return {}; }
+    }
+    function saveProgress(lessonId, p) {
+      try { localStorage.setItem(progressKey(lessonId), JSON.stringify(p)); } catch (e) {}
+    }
+    // 단어 퀴즈·모의고사 점수 (100점 만점)
+    function recordScore(kind, score) {
+      const p = loadProgress(currentLesson);
+      const r = p[kind] || { best: 0, count: 0 };
+      r.last = score;
+      r.best = Math.max(r.best || 0, score);
+      r.count = (r.count || 0) + 1;
+      const now = new Date();
+      r.at = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`; // 기기 시간 기준 날짜
+      p[kind] = r;
+      saveProgress(currentLesson, p);
+      renderProgressMarks();
+    }
+    // 활용 퀴즈·타이핑: 문제마다 정답 여부 누적
+    function recordConjAnswer(ok) {
+      const p = loadProgress(currentLesson);
+      const c = p.conj || { right: 0, total: 0 };
+      c.total++;
+      if (ok) c.right++;
+      p.conj = c;
+      saveProgress(currentLesson, p);
+    }
+    function learnedCountOf(lessonId) {
+      try { return (JSON.parse(localStorage.getItem(learnedKey(lessonId)) || '[]') || []).length; } catch (e) { return 0; }
+    }
+    // 진도 요약 (포털 카드용). 기록이 하나도 없으면 빈 문자열
+    function progressChips(lessonId) {
+      const d = LESSONS_DB[lessonId];
+      if (!d) return '';
+      const p = loadProgress(lessonId);
+      const chips = [];
+      const learned = learnedCountOf(lessonId);
+      if (learned) chips.push(`✅ 단문 ${learned}/${d.sentences.length}`);
+      if (p.word) chips.push(`📝 단어 퀴즈 최고 ${p.word.best}점`);
+      if (p.conj && p.conj.total) chips.push(`🔄 활용 정답률 ${Math.round(p.conj.right * 100 / p.conj.total)}% (${p.conj.total}문제)`);
+      if (p.mock) chips.push(`🎯 모의고사 최고 ${p.mock.best}점`);
+      return chips.map(c => `<span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded-lg">${c}</span>`).join('');
+    }
+    // 포털 카드마다 "내 진도" 줄을 붙인다 (상·하권 카드와 특강 카드)
+    function renderProgressMarks() {
+      document.querySelectorAll('.progress-line').forEach(el => el.remove());
+      Object.keys(LESSONS_DB).forEach(key => {
+        let card = document.querySelector(`#lessonPortal [data-lesson-card="${key}"]`);
+        if (!card) {
+          const btn = document.querySelector(`#lessonPortal button[onclick^="openLesson('${key}'"]`);
+          card = btn && btn.closest('.group');
+        }
+        const html = progressChips(key);
+        if (!card || !card.firstElementChild || !html) return;
+        const div = document.createElement('div');
+        div.className = 'progress-line flex flex-wrap gap-1.5 text-[11px] font-bold';
+        div.innerHTML = `<span class="text-slate-500 py-0.5">내 진도</span>${html}`;
+        card.firstElementChild.appendChild(div);
+      });
+      renderLessonHistory();
+    }
+    // 학습 화면: 모의고사 시작 화면에 지난 기록
+    function renderLessonHistory() {
+      const el = document.getElementById('mockHistoryText');
+      if (!el || !APP_DATA) return;
+      const m = loadProgress(currentLesson).mock;
+      el.textContent = m ? `지난 기록: 최근 ${m.last}점 · 최고 ${m.best}점 · ${m.count}회 응시 (${m.at})` : '아직 응시 기록이 없습니다.';
     }
 
     function showToast(msg, icon) {
@@ -429,6 +508,7 @@
       renderConjugationLab();
       if (initialFam) setConjFam(initialFam);
       renderPracticeLinks();
+      renderLessonHistory();
       renderReadingHomework();
       renderSentencePicker(false);
 
@@ -491,6 +571,7 @@
       if (nativeAudio) nativeAudio.pause();
       document.getElementById('lessonWorkspace').classList.add('hidden');
       document.getElementById('lessonPortal').classList.remove('hidden');
+      renderProgressMarks();
       window.scrollTo({ top: 0, behavior: 'smooth' });
       if (!routing) syncHash(true);
     }
@@ -1313,6 +1394,7 @@
       conjQuizPool = buildConjugationPool().sort(() => Math.random() - 0.5);
       conjQuizIdx = 0;
       conjWriteIdx = 0;
+      conjWriteRecordedIdx = -1;
       if (conjMode === 'quiz') renderConjugationQuizQuestion();
       if (conjMode === 'write') renderConjugationWriteQuestion();
     }
@@ -1361,6 +1443,7 @@
     let conjQuizStreak = 0;
     let conjQuizScore = 0;
     let conjWriteIdx = 0;
+    let conjWriteRecordedIdx = -1; // 타이핑: 한 문제는 처음 확인할 때만 진도에 기록
 
     function buildConjugationPool() {
       const items = conjItems();
@@ -1403,6 +1486,7 @@
       conjQuizPool = buildConjugationPool().sort(() => Math.random() - 0.5);
       conjQuizIdx = 0;
       conjWriteIdx = 0;
+      conjWriteRecordedIdx = -1;
       if (conjMode === 'quiz') renderConjugationQuizQuestion();
       if (conjMode === 'write') renderConjugationWriteQuestion();
     }
@@ -1566,11 +1650,13 @@
             btn.classList.add('border-emerald-500', 'bg-emerald-50');
             conjQuizStreak++;
             conjQuizScore += 10;
+            recordConjAnswer(true);
             fb.classList.add('bg-emerald-50', 'border-emerald-200');
             title.innerHTML = '<span class="text-emerald-700 font-bold">⭕ 정답입니다! 완벽한 활용입니다.</span>';
           } else {
             btn.classList.add('border-rose-500', 'bg-rose-50');
             conjQuizStreak = 0;
+            recordConjAnswer(false);
             fb.classList.add('bg-rose-50', 'border-rose-200');
             title.innerHTML = '<span class="text-rose-700 font-bold">❌ 아쉽습니다! 올바른 활용형을 확인하세요.</span>';
           }
@@ -1598,7 +1684,7 @@
       document.getElementById('cwriteFeedback').classList.add('hidden');
     }
 
-    function checkConjugationWriteAnswer() {
+    function checkConjugationWriteAnswer(gaveUp) {
       if (conjQuizPool.length === 0) return;
       const q = conjQuizPool[conjWriteIdx % conjQuizPool.length];
       const val = (document.getElementById('cwriteInput').value || '').trim().replace(/\s+/g, '').replace(/[。、]/g, '');
@@ -1606,6 +1692,10 @@
       const targetHira = q.hira.replace(/\s+/g, '').replace(/[。、]/g, '');
 
       const isMatch = val.length > 0 && (val === targetJa || val === targetHira);
+      if (conjWriteRecordedIdx !== conjWriteIdx) {
+        conjWriteRecordedIdx = conjWriteIdx;
+        recordConjAnswer(isMatch && !gaveUp);
+      }
       speakTTS(q.ja);
 
       const fb = document.getElementById('cwriteFeedback');
@@ -1686,7 +1776,14 @@
     let wquizScoreVal = 0;
     let wquizList = [];
 
+    let wordQuizTemplate = null; // 완료 화면이 퀴즈 화면을 덮어쓰므로 처음 모양을 보관했다가 다시 시작할 때 되돌린다
     function startWordQuiz() {
+      const box = document.getElementById('wordQuizContainer');
+      if (wordQuizTemplate === null) wordQuizTemplate = box.innerHTML;
+      else if (!document.getElementById('wquizBadge')) {
+        box.innerHTML = wordQuizTemplate;
+        document.getElementById('wquizNextBtn').onclick = () => { wquizIdx++; renderWordQuizQuestion(); };
+      }
       wquizIdx = 0;
       wquizScoreVal = 0;
       wquizList = [...words].sort(() => Math.random() - 0.5).slice(0, 10);
@@ -1761,13 +1858,15 @@
     }
 
     function showWordQuizFinal() {
+      recordScore('word', wquizScoreVal * 10);
+      const best = (loadProgress(currentLesson).word || {}).best || 0;
       const container = document.getElementById('wordQuizContainer');
       container.innerHTML = `
         <div class="bg-white rounded-3xl p-8 text-center space-y-4 max-w-md mx-auto border border-slate-200">
           <div class="text-4xl">🏆</div>
           <h3 class="text-2xl font-bold text-slate-900">${lessonLabel()} 단어 퀴즈 완료!</h3>
           <div class="text-4xl font-extrabold text-indigo-600">${wquizScoreVal * 10}점 / 100점</div>
-          <p class="text-xs text-slate-500">10문제 중 ${wquizScoreVal}문제를 맞히셨습니다.</p>
+          <p class="text-xs text-slate-500">10문제 중 ${wquizScoreVal}문제를 맞히셨습니다. (이 단원 최고 ${best}점)</p>
           <button onclick="startWordQuiz()" class="px-6 py-2.5 bg-indigo-600 text-white rounded-xl font-bold text-sm shadow hover:bg-indigo-700 transition">
             다시 도전하기
           </button>
@@ -1866,6 +1965,7 @@
     }
 
     function showMockResults() {
+      recordScore('mock', mockScore);
       document.getElementById('mockTesting').classList.add('hidden');
       document.getElementById('mockResult').classList.remove('hidden');
 
@@ -2326,7 +2426,7 @@
           speakTTS(q.ja);
         }
       };
-      document.getElementById('cwriteCheckBtn').onclick = checkConjugationWriteAnswer;
+      document.getElementById('cwriteCheckBtn').onclick = () => checkConjugationWriteAnswer();
       document.getElementById('cwriteInput').addEventListener('keydown', (e) => {
         if (e.key === 'Enter') checkConjugationWriteAnswer();
       });
@@ -2341,7 +2441,7 @@
         if (conjQuizPool.length === 0) return;
         const q = conjQuizPool[conjWriteIdx % conjQuizPool.length];
         document.getElementById('cwriteInput').value = q.ja;
-        checkConjugationWriteAnswer();
+        checkConjugationWriteAnswer(true);
       };
       document.getElementById('cwriteNextBtn').onclick = () => {
         conjWriteIdx++;
@@ -2399,11 +2499,13 @@
             <button class="w-full mt-6 py-3 px-4 rounded-2xl bg-${accent}-600 hover:bg-${accent}-700 text-white font-bold text-sm shadow-md transition-all active:scale-95 flex items-center justify-center space-x-1.5">
               <span>${d.label} 마스터하기 입장</span><span>→</span>
             </button>`;
+          el.dataset.lessonCard = key;
           el.querySelector('button').onclick = () => openLesson(key);
           box.appendChild(el);
         });
       });
       renderSpecialExtraCards();
+      renderProgressMarks();
     }
 
     // 특강 중 HTML에 손으로 만든 카드가 없는 것(예: こそあど)은 card 데이터로 카드 생성
