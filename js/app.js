@@ -3,12 +3,41 @@
     const FURIGANA_MAP = window.FURIGANA_MAP;
     const AUDIO_SOURCES = window.AUDIO_SOURCES;
 
+    // --- 단원 데이터는 열 때 불러온다 ---
+    // 처음에는 data/lessons_index.js 의 요약(stub: true — 제목·카드·개수만)만 있다.
+    // 단원을 열면 그 단원의 data 파일(<script>)을 불러와 LESSONS_DB[키]가 전체 데이터로 바뀐다.
+    const lessonLoading = {};
+    function lessonLoaded(key) { const d = LESSONS_DB[key]; return !!d && !d.stub; }
+    function ensureLesson(key) {
+      if (lessonLoaded(key)) return Promise.resolve(LESSONS_DB[key]);
+      if (!LESSONS_DB[key]) return Promise.reject(new Error('no lesson ' + key));
+      if (!lessonLoading[key]) {
+        const file = LESSONS_DB[key].file;
+        lessonLoading[key] = new Promise((resolve, reject) => {
+          const el = document.createElement('script');
+          el.src = file;
+          el.onload = () => lessonLoaded(key) ? resolve(LESSONS_DB[key]) : reject(new Error('bad data ' + file));
+          el.onerror = () => reject(new Error('load failed ' + file));
+          document.head.appendChild(el);
+        }).then(d => { ttsReadingMap = null; return d; }, e => {
+          delete lessonLoading[key];
+          showToast('단원 데이터를 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.', '⚠️');
+          throw e;
+        });
+      }
+      return lessonLoading[key];
+    }
+    // 요약·전체 데이터 어느 쪽이든 개수를 알려 준다 (포털 카드·진도 표시용)
+    function sentenceCountOf(d) { return d.sentences ? d.sentences.length : (d.sentenceCount || 0); }
+    function wordCountOf(d) { return d.words ? d.words.length : (d.wordCount || 0); }
+    function hasAudioOf(d) { return d.sentences ? d.sentences.some(s => s.audio) : !!d.hasAudio; }
+
     // --- State Variables ---
-    let currentLesson = 13;
-    let APP_DATA = LESSONS_DB[currentLesson];
-    let sentences = APP_DATA.sentences;
-    let words = APP_DATA.words;
-    let readingPassage = APP_DATA.reading_passage;
+    let currentLesson = null; // 아직 연 단원 없음 (포털)
+    let APP_DATA = null;
+    let sentences = [];
+    let words = [];
+    let readingPassage = null;
 
     let currentStep = 1;
     let currentCardIndex = 0;
@@ -219,7 +248,7 @@
       const p = loadProgress(lessonId);
       const chips = [];
       const learned = learnedCountOf(lessonId);
-      if (learned) chips.push(`✅ 단문 ${learned}/${d.sentences.length}`);
+      if (learned) chips.push(`✅ 단문 ${learned}/${sentenceCountOf(d)}`);
       if (p.word) chips.push(`📝 단어 퀴즈 최고 ${p.word.best}점`);
       if (p.conj && p.conj.total) chips.push(`🔄 활용 정답률 ${Math.round(p.conj.right * 100 / p.conj.total)}% (${p.conj.total}문제)`);
       if (p.mock) chips.push(`🎯 모의고사 최고 ${p.mock.best}점`);
@@ -410,6 +439,15 @@
 
     function openLesson(num, initialTab, initialFam) {
       if (!LESSONS_DB[num]) return;
+      if (!lessonLoaded(num)) { // 데이터를 불러온 뒤 다시 연다 (주소 처리 중이었는지도 그대로 넘긴다)
+        const wasRouting = routing;
+        ensureLesson(num).then(() => {
+          const prev = routing;
+          routing = wasRouting;
+          try { openLesson(num, initialTab, initialFam); } finally { routing = prev; }
+        }, () => {});
+        return;
+      }
       // 연결 버튼으로 특강에 들어온 경우가 아니면 "돌아가기"를 지운다
       if (!(LESSONS_DB[num].isSpecial && initialFam !== undefined)) practiceReturnLesson = null;
       currentLesson = num;
@@ -555,6 +593,7 @@
     let routing = false;
     function routeFromHash() {
       const r = parseHash();
+      if (r && !lessonLoaded(r.key)) { ensureLesson(r.key).then(routeFromHash, () => {}); return; }
       routing = true;
       try {
         if (!r) { if (workspaceOpen()) returnToPortal(); }
@@ -1402,6 +1441,7 @@
 
     // 단원 ↔ 특강 연결 상자 (활용 탭 · 문법 탭 위). 단원: data 의 practiceLinks, 특강: 연결로 들어왔으면 돌아가기
     function goPractice(key, fam) {
+      if (!lessonLoaded(key)) { ensureLesson(key).then(() => goPractice(key, fam), () => {}); return; }
       const from = currentLesson;
       if (lessonRank(from) >= lessonRank('12') && lessonRank(from) < 999) pendingConjRange = String(from);
       const pane = document.querySelector('.tab-pane:not(.hidden)');
@@ -2080,16 +2120,7 @@
       // Initialize User System
       initUserSystem();
 
-      // Default initial view is Portal!
-      loadSavedLearned(currentLesson);
-      updateFilteredIndices();
-      renderCurrentCard();
-      updateLearnedCounter();
-      renderWordsGrid();
-      renderConjugationLab();
-      renderSentencePicker(false);
-      renderReadingHomework();
-      document.getElementById('grammarContentBox').innerHTML = APP_DATA.grammarHtml;
+      // 처음 화면은 포털. 학습 화면 내용은 단원을 열 때(openLesson) 채운다.
 
       // Return to portal home
       document.getElementById('returnHomeBtn').onclick = returnToPortal;
@@ -2528,7 +2559,7 @@
           const el = document.createElement('div');
           el.className = `bg-white rounded-3xl p-6 border-2 ${isNewSince(d.since) ? 'border-rose-300 ring-4 ring-rose-100' : 'border-slate-200'} hover:border-${accent}-500 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group`;
           const points = (c.points || []).map(p => `<li>• ${p}</li>`).join('');
-          const audioTag = d.sentences.some(s => s.audio) ? `🔊 ${d.audioLabel || '원어민 음성'}` : '🔈 TTS 음성';
+          const audioTag = hasAudioOf(d) ? `🔊 ${d.audioLabel || '원어민 음성'}` : '🔈 TTS 음성';
           el.innerHTML = `
             <div class="space-y-4">
               <div class="flex items-center justify-between">
@@ -2544,8 +2575,8 @@
                 <ul class="space-y-1 text-slate-600 font-jp">${points}</ul>
               </div>
               <div class="flex flex-wrap gap-1.5 text-xs text-slate-500 font-medium">
-                <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📖 단문 ${d.sentences.length}문장</span>
-                <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📝 단어 ${d.words.length}개</span>
+                <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📖 단문 ${sentenceCountOf(d)}문장</span>
+                <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📝 단어 ${wordCountOf(d)}개</span>
                 <span class="bg-slate-100 px-2.5 py-1 rounded-lg">${audioTag}</span>
               </div>
             </div>

@@ -15,7 +15,7 @@ python -I tools/validate.py       # 데이터·index.html 연결·음성 파일�
 
 ## 규칙
 - `data/`는 전부 결과물이다. 직접 고치지 않는다. 내용은 `tools/content_*.py` 또는 `tools/source/`(상 12~15과·일부 특강 기본 내용·후리가나 기본 목록·업데이트 기록)를 고친 뒤 `build_content.py`로 다시 만든다 (어느 파일인지는 `README.md` "데이터 수정 방법").
-- 새 단원 추가·업데이트 기록(NEW 표시) 절차는 `README.md`를 따른다. 단원·특강 목록은 `tools/registry.py` 한 곳이다 (`data/manifest.js`와 `index.html` 데이터 스크립트 줄은 `build_content.py`가 만들므로 직접 고치지 않는다).
+- 새 단원 추가·업데이트 기록(NEW 표시) 절차는 `README.md`를 따른다. 단원·특강 목록은 `tools/registry.py` 한 곳이다 (`data/manifest.js`·`data/lessons_index.js`와 `index.html` 데이터 스크립트 줄은 `build_content.py`가 만들므로 직접 고치지 않는다). 앱은 처음에 `lessons_index.js`(요약, `stub: true`)만 불러오고 단원을 열 때 그 데이터 파일을 불러온다 — 단원 전체 내용이 필요한 코드는 `ensureLesson(키)`를 거친다.
 - **공개 저장소다.** main에 push하면 바로 공개 사이트에 반영되므로, push는 대표가 화면을 확인하고 요청할 때만 한다.
 - 교재 본문·음성은 교재·학원 저작물이다. `materials/`의 원본을 저장소에 넣지 않는다.
 

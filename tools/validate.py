@@ -60,16 +60,29 @@ for f in files:
 # ---------------------------------------------------------------- 연결 검사 (index.html · 음성 · 업데이트 번호)
 lessons = {f: load_data(f) for f in files}
 
-# 1) 모든 데이터 파일이 index.html 에 <script>로 연결됐는지, 연결된 파일이 실제로 있는지
+# 1) index.html 이 불러오는 파일이 있는지, 단원 목록 요약(lessons_index.js)이 모든 데이터 파일을 가리키고 내용과 맞는지
+#    (앱은 처음에 요약만 불러오고, 단원을 열 때 요약의 file 을 불러온다)
 html = (ROOT / 'index.html').read_text(encoding='utf-8')
 scripts = set(re.findall(r'<script src="(data/[^"]+\.js)"', html))
-for f in files:
-    rel = f.relative_to(ROOT).as_posix()
-    if rel not in scripts:
-        problems.append(f'[link] {rel} is not loaded in index.html')
 for rel in sorted(scripts):
     if not (ROOT / rel).is_file():
         problems.append(f'[link] index.html loads missing file {rel}')
+if 'data/lessons_index.js' not in scripts:
+    problems.append('[link] index.html does not load data/lessons_index.js')
+index = load_data(ROOT / 'data' / 'lessons_index.js')
+index_files = {v.get('file') for v in index.values()}
+for f in files:
+    rel = f.relative_to(ROOT).as_posix()
+    if rel not in index_files:
+        problems.append(f'[link] {rel} is not in data/lessons_index.js — build_content.py 를 다시 실행')
+for k, v in index.items():
+    f = ROOT / v.get('file', '')
+    if not f.is_file():
+        problems.append(f'[link] lessons_index "{k}": file {v.get("file")} not found')
+        continue
+    d = lessons.get(f) or load_data(f)
+    if str(d['id']) != k or v.get('sentenceCount') != len(d['sentences']) or v.get('wordCount') != len(d['words'])             or v.get('card') != d.get('card') or v.get('since') != d.get('since') or v.get('updatedIn') != d.get('updatedIn'):
+        problems.append(f'[link] lessons_index "{k}" differs from {v.get("file")} — build_content.py 를 다시 실행')
 
 # 2) 음성: manifest.js 의 파일이 있는지, 단문 음성 구간이 있는 단원은 manifest 에 있는지, 읽어봅시다 음성 파일이 있는지
 manifest_text = (ROOT / 'data' / 'manifest.js').read_text(encoding='utf-8')

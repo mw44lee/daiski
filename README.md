@@ -28,6 +28,7 @@ python -I tools/serve.py
   탭 이름: `words` `grammar` `sentences` `conjugation` `homework` `mocktest`. 단원 키는 아래 폴더 구조 표 참고.
 - **모의고사**: 단어 10 + 단문 10문항, 하권·특강은 활용 5문항을 더해 25문항. 점수는 맞힌 비율 × 100 (100점 만점). 동사 특강은 "배운 범위" 안에서 출제됩니다.
 - **내 진도**: 외운 단문 수, 단어 퀴즈·모의고사 최고 점수, 활용 퀴즈·타이핑 정답률을 학습자(이름)별로 저장하고 포털 단원 카드에 "내 진도" 줄로 보여 줍니다. 모의고사 시작 화면에는 지난 기록이 나옵니다.
+- **단원 데이터 불러오기**: 처음 화면(포털)은 `data/lessons_index.js`(목록 요약)만 받습니다. 단원·특강을 열 때 그 단원의 데이터 파일 하나를 불러오고, 한 번 불러온 단원은 다시 받지 않습니다. 불러오기에 실패하면 안내가 뜨고 포털에 머뭅니다 (다시 누르면 재시도).
 - **기기 저장(localStorage)**: 외운 단문(`daisuki_learned_*`), 진도·점수(`daisuki_progress_*`), 학습자 이름, 동사 특강 배운 범위, 마지막으로 본 포털 묶음, 확인한 업데이트 번호. 서버로 보내지 않으며 다른 기기와 연결되지 않습니다.
 
 ## 폴더 구조
@@ -37,6 +38,7 @@ python -I tools/serve.py
 | `index.html` | 화면 마크업 (포털, 학습 탭). 데이터 `<script>` 줄(DATA SCRIPTS 표시 사이)은 스크립트가 만듦 |
 | `js/app.js` | 앱 로직 (퀴즈, 타이핑, 모의고사, 녹음 과제, 포털 카드 등) |
 | `data/manifest.js` | 단원 키 → 단문 음성 파일 (스크립트가 만듦) |
+| `data/lessons_index.js` | 단원·특강 목록 요약 — 제목·카드·문장/단어 개수·데이터 파일 경로 (스크립트가 만듦). 처음 화면은 이것만 불러옴 |
 | `data/changelog.js` | 업데이트 기록 (NEW·UPDATE 표시 기준, `tools/source/changelog.js`를 복사) |
 | `data/furigana.js` | 후리가나 사전 (긴 단어부터 적용, 스크립트가 생성) |
 | `data/lessons/s01.js` ~ `s15.js` | (상) 1~15과 — 단원 키 `"1"` ~ `"15"` |
@@ -67,7 +69,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 | こそあど 특강, 상권용 특강 보강 | `tools/content_sang_special.py` |
 | 명사·날짜 특강, 동사 て형 예문 | `tools/content_special.py` |
 | 동사·형용사 활용 규칙, 한국어 해석 | `tools/jp.py`, `ko.py`, `te2.py`, `ta.py`, `tari.py`, `kanou.py`, `nai.py` |
-| **단원·특강 목록** (키·데이터 파일·음성 파일·순서), 특강 카드 내용 | `tools/registry.py` → `manifest.js`·`index.html` 스크립트 줄·특강 `card` 생성 |
+| **단원·특강 목록** (키·데이터 파일·음성 파일·순서), 특강 카드 내용 | `tools/registry.py` → `manifest.js`·`lessons_index.js`·`index.html` 스크립트 줄·특강 `card` 생성 |
 | 특강에 새 동사·형용사·활용형 추가, 후리가나 추가 | `tools/build_content.py` |
 | (상) 12~15과 | `tools/source/lessons/s12.json` ~ `s15.json` |
 | 동사·い형용사·な형용사·숫자·가족·조수사·위치 명사 특강의 기본 내용 | `tools/source/special/*.json` |
@@ -84,7 +86,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 | `[sentence]` `[word]` `[form]` | 단문·단어·활용의 빠진 항목, 빈칸 단어가 문장에 있는지 |
 | `[ruby]` | 후리가나 사전의 읽기가 문장 히라가나와 맞는지 |
 | `[ko]` | 깨진 한국어 활용 (예: 하았, 았/었) |
-| `[link]` | 모든 `data/lessons`·`data/special` 파일이 `index.html`에 연결됐는지, 연결된 파일이 실제로 있는지 |
+| `[link]` | `index.html`이 불러오는 파일이 있는지, 모든 `data/lessons`·`data/special` 파일이 `lessons_index.js`에 있고 요약(개수·카드·업데이트 번호)이 실제 데이터와 맞는지 |
 | `[audio]` | `manifest.js`·문장별 `audioSrc`·읽어봅시다 음성 파일이 있는지, 음성 구간이 있는 단원이 `manifest.js`에 있는지, `audio/`에 안 쓰는 파일이 있는지 |
 | `[practice]` | 단원의 "특강에서 더 연습하기" 연결(`practiceLinks`)이 있는 특강과 활용형 묶음을 가리키는지 |
 | `[range]` | 동사 특강의 배운 단원 표시(`fromLesson`)가 실제 단원 키인지 |
@@ -115,7 +117,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
    ```
 2. **음성 파일**: MP3로 변환해 `audio/h09.mp3`로 저장합니다 (읽어봅시다 음성이 따로 있으면 `audio/h09_reading.mp3`).
 3. **목록에 한 줄**: `tools/registry.py`의 `LESSONS`에 `('h9', 'data/lessons/h09.js', 'audio/h09.mp3'),`를 h8 다음에 추가합니다.
-   음성 목록(`manifest.js`)과 `index.html` 스크립트 줄은 `build_content.py`가 자동으로 만듭니다.
+   음성 목록(`manifest.js`)과 단원 목록 요약(`lessons_index.js`)은 `build_content.py`가 자동으로 만듭니다.
 4. **내용 스크립트**: `tools/content_h8.py`를 복사해 `tools/content_h9.py`를 만들고 단문·단어·문법·활용·읽어봅시다·`FURIGANA`를 채웁니다.
    `build_h9()`가 `id: 'h9'`, `label: '9(하)'`, `book: '하'`, `lessonNo: 9`, `since: VERSION`, `card`를 돌려주면 포털 카드와 바로가기 버튼이 자동으로 생깁니다.
 5. **생성 스크립트 연결** (`tools/build_content.py`):

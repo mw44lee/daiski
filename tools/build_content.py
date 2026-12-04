@@ -784,7 +784,8 @@ _manifest += ['};', '']
 
 _html_p = ROOT / 'index.html'
 _html = _html_p.read_text(encoding='utf-8')
-_files = ['data/manifest.js', 'data/changelog.js', 'data/furigana.js'] + [f for _, f, _ in registry.LESSONS] + [f for _, f in registry.SPECIALS]
+# 처음에는 목록(lessons_index.js)만 불러오고, 단원 데이터 파일은 그 단원을 열 때 js/app.js 가 불러온다
+_files = ['data/manifest.js', 'data/changelog.js', 'data/furigana.js', 'data/lessons_index.js']
 _block = ('  <!-- DATA SCRIPTS: tools/registry.py 에서 tools/build_content.py 가 만든다 — 직접 고치지 말 것 -->\n'
           + ''.join(f'  <script src="{f}"></script>\n' for f in _files)
           + '  <!-- /DATA SCRIPTS -->\n')
@@ -799,4 +800,16 @@ for _k, _f in registry.SPECIALS:
         _sp = load_data(ROOT / _f)
         _sp['card'] = registry.SPECIAL_CARDS[_k]
         save_data(ROOT / _f, 'LESSONS_DB', _k, _sp)
+
+# 단원 목록 요약 (포털 카드·바로가기·NEW 표시용). 큰 내용(문장·단어·활용·문법·읽어봅시다)은 빼고 개수만 남긴다.
+# js/app.js 는 이 요약(stub: true)을 먼저 쓰고, 단원을 열 때 file 을 불러와 같은 키를 전체 데이터로 바꾼다.
+FULL_ONLY = ('sentences', 'words', 'conjugationItems', 'grammarHtml', 'reading_passage')
+_index = {}
+for _k, _f in [(k, f) for k, f, _ in registry.LESSONS] + list(registry.SPECIALS):
+    _d = load_data(ROOT / _f)
+    _s = {a: v for a, v in _d.items() if a not in FULL_ONLY}
+    _s.update(stub=True, file=_f, sentenceCount=len(_d['sentences']), wordCount=len(_d['words']),
+              hasAudio=any(x.get('audio') for x in _d['sentences']))
+    _index[_k] = _s
+save_data(D / 'lessons_index.js', 'LESSONS_DB', None, _index)
 print('done')
