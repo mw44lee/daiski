@@ -36,6 +36,7 @@ python -I tools/serve.py
 | 경로 | 내용 |
 | --- | --- |
 | `index.html` | 화면 마크업 (포털, 학습 탭). 데이터 `<script>` 줄(DATA SCRIPTS 표시 사이)은 스크립트가 만듦 |
+| `css/site.css` | 화면 디자인 (Tailwind로 미리 만든 파일, 스크립트가 만듦 — 직접 고치지 않음) |
 | `js/*.js` | 앱 로직 — 기능별 10개 파일 (아래 "앱 코드 파일") |
 | `data/manifest.js` | 단원 키 → 단문 음성 파일 (스크립트가 만듦) |
 | `data/lessons_index.js` | 단원·특강 목록 요약 — 제목·카드·문장/단어 개수·데이터 파일 경로 (스크립트가 만듦). 처음 화면은 이것만 불러옴 |
@@ -46,6 +47,7 @@ python -I tools/serve.py
 | `data/special/*.js` | 특강 10개 — 키 `verb` `iadj` `naadj` `noun` `counter` `number` `date` `family` `location` `kosoado` |
 | `audio/` | 음성 (단원별 MP3/M4A 1개, 문장마다 `[시작초, 끝초]` 구간 재생 · `*_reading.mp3`는 읽어봅시다 음성) |
 | `tools/` | 데이터 생성·검증 스크립트, 로컬 서버 |
+| `tools/css/` | 화면 디자인 도구(Tailwind 3.4.17) 설정 — `tailwind.config.js`(색·글꼴·카드 색 목록), `input.css`, `package.json`. 설치 폴더 `node_modules/`는 git 제외 |
 | `tools/source/` | 스크립트가 아닌 데이터 원본 (상 12~15과, 일부 특강 기본 내용, 후리가나 기본 목록, 업데이트 기록) |
 | `materials/` | 원본 PDF·음성 (git 제외) |
 | `legacy/` | 분리 전 단일 HTML (git 제외) |
@@ -91,6 +93,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 | `[practice]` | 단원의 "특강에서 더 연습하기" 연결(`practiceLinks`)이 있는 특강과 활용형 묶음을 가리키는지 |
 | `[range]` | 동사 특강의 배운 단원 표시(`fromLesson`)가 실제 단원 키인지 |
 | `[registry]` | `tools/registry.py` 목록과 실제 데이터 파일·키·음성 목록·특강 카드가 맞는지 |
+| `[css]` | `index.html`이 인터넷 Tailwind 대신 `css/site.css`를 쓰는지, 단원·특강 카드 색(`accent`)이 `tools/css/tailwind.config.js`의 `ACCENTS`에 있고 CSS에 들어갔는지 |
 | `[script]` | `js/`의 모든 파일을 `index.html`이 한 번씩 불러오는지, `portal.js`가 마지막인지 |
 | `[version]` | 데이터의 `since`·`updatedIn` 번호가 `changelog.js`에 있는 업데이트 번호인지 |
 | `[source]` | `data/`의 업데이트 기록·조수사·위치 명사 특강이 `tools/source/`와 같은지 (다르면 `data/`를 직접 고쳤거나 생성을 안 한 것) |
@@ -103,6 +106,19 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 | `tools/split_silence.py` | WAV에서 무음 구간을 찾아 문장별 `시작 끝` 초 출력 |
 | `tools/wav2mp3.js` | WAV → MP3 변환 (Node + `lamejs@1.2.1`, 사용법은 파일 첫 줄) |
 | `tools/extract.py` | 예전 단일 HTML을 지금 구조로 나눌 때 한 번 쓴 스크립트 (보관용) |
+
+## 화면 디자인(CSS)
+
+화면 모양은 Tailwind 클래스(`bg-white`, `p-4` 등)로 적고, 실제 CSS는 **미리 만든 `css/site.css`** 하나를 씁니다 (예전에는 열 때마다 인터넷 cdn.tailwindcss.com에서 받아 브라우저가 즉석에서 만들었음).
+
+- `index.html`·`js/*.js`·`data/` 안에 적힌 클래스 이름만 CSS로 만들어집니다. 그래서 **`build_content.py`가 마지막에 `css/site.css`를 다시 만듭니다** — 화면 코드나 데이터를 바꾸면 평소처럼 `build_content.py`만 실행하면 됩니다.
+- 처음 한 번(또는 새 컴퓨터) 도구 설치: Node.js가 있으면
+  ```powershell
+  cd tools/css; npm install
+  ```
+  설치하지 않으면 `build_content.py`가 "[css] … 다시 만들지 않았습니다" 안내를 띄우고 CSS만 그대로 둡니다.
+- **클래스 이름을 조각내 만들지 않습니다** (`'bg-' + 색 + '-600'` 처럼). 파일에 온전한 이름이 없으면 CSS에 빠집니다. 예외: 카드 색(`accent`)은 `tools/css/tailwind.config.js`의 `ACCENTS`에 적어 두었고, 새 색을 쓰면 거기에 추가합니다 (`validate.py [css]`가 확인).
+- 바꾼 뒤에는 `serve.py`로 화면을 한 번 확인합니다.
 
 ## 앱 코드 파일
 

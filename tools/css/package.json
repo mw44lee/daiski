@@ -1,0 +1,8 @@
+{
+  "name": "daiski-css",
+  "private": true,
+  "description": "index.html 화면 디자인(Tailwind) → css/site.css 를 만드는 도구. 사용법은 README \"화면 디자인(CSS)\"",
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

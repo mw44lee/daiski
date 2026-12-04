@@ -812,4 +812,16 @@ for _k, _f in [(k, f) for k, f, _ in registry.LESSONS] + list(registry.SPECIALS)
               hasAudio=any(x.get('audio') for x in _d['sentences']))
     _index[_k] = _s
 save_data(D / 'lessons_index.js', 'LESSONS_DB', None, _index)
+
+# 화면 디자인(CSS): index.html · js · data 에 쓰인 Tailwind 클래스로 css/site.css 를 다시 만든다 (README "화면 디자인(CSS)")
+import shutil  # noqa: E402
+import subprocess  # noqa: E402
+_css = ROOT / 'tools' / 'css'
+_cli = _css / 'node_modules' / 'tailwindcss' / 'lib' / 'cli.js'
+_node = shutil.which('node')
+if _cli.is_file() and _node:
+    subprocess.run([_node, str(_cli), '-c', 'tailwind.config.js', '-i', 'input.css', '-o', '../../css/site.css', '--minify'],
+                   cwd=_css, check=True, capture_output=True)
+else:
+    print('[css] 화면 디자인 도구가 없어 css/site.css 를 다시 만들지 않았습니다. tools/css 에서 npm install 후 다시 실행하세요.')
 print('done')

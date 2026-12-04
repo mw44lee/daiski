@@ -9,3 +9,5 @@ NVIDIA Corporation/
 /*.jpg
 /*.jpeg
 /*.png
+# 화면 디자인 도구(Tailwind) 설치 폴더 — tools/css/package.json 으로 다시 설치
+tools/css/node_modules/

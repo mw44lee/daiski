@@ -96,6 +96,21 @@ for rel in js_tags:
 if js_tags and js_tags[-1] != 'js/portal.js':
     problems.append('[script] js/portal.js must be the last js file in index.html')
 
+# 화면 디자인(CSS): 인터넷 Tailwind 대신 미리 만든 css/site.css 를 쓰는지, 카드 색(accent)이 tools/css/tailwind.config.js 에 있는지
+if 'cdn.tailwindcss.com' in html:
+    problems.append('[css] index.html still loads Tailwind from cdn.tailwindcss.com')
+if '<link rel="stylesheet" href="css/site.css">' not in html or not (ROOT / 'css' / 'site.css').is_file():
+    problems.append('[css] index.html must load css/site.css (build_content.py 로 생성)')
+_tw = (ROOT / 'tools' / 'css' / 'tailwind.config.js').read_text(encoding='utf-8')
+_acc = set(re.findall(r"'([a-z]+)'", re.search(r'const ACCENTS = \[(.*?)\]', _tw).group(1)))
+_site = (ROOT / 'css' / 'site.css').read_text(encoding='utf-8') if (ROOT / 'css' / 'site.css').is_file() else ''
+for d in lessons.values():
+    a = d.get('accent')
+    if a and a not in _acc:
+        problems.append(f'[css] {d["id"]}: accent "{a}" is not in tools/css/tailwind.config.js ACCENTS')
+    elif a and f'.bg-{a}-600{{' not in _site:
+        problems.append(f'[css] css/site.css has no .bg-{a}-600 — build_content.py 를 다시 실행')
+
 # 2) 음성: manifest.js 의 파일이 있는지, 단문 음성 구간이 있는 단원은 manifest 에 있는지, 읽어봅시다 음성 파일이 있는지
 manifest_text = (ROOT / 'data' / 'manifest.js').read_text(encoding='utf-8')
 manifest = dict(re.findall(r'"([^"]+)"\s*:\s*"([^"]+)"', manifest_text))
