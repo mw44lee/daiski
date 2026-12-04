@@ -993,5 +993,13 @@ window.LESSONS_DB["7"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "number"
+  },
+  {
+   "key": "counter"
+  }
  ]
 };

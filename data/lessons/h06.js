@@ -1998,5 +1998,11 @@ window.LESSONS_DB["h6"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "verb",
+   "fam": "가능형"
+  }
  ]
 };

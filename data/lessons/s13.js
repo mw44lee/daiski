@@ -1876,5 +1876,13 @@ window.LESSONS_DB["13"] = {
    "동작성 명사 + に 行く/来る",
    "의문사 함정 (何か/誰か vs 何が/誰が)"
   ]
- }
+ },
+ "practiceLinks": [
+  {
+   "key": "iadj"
+  },
+  {
+   "key": "naadj"
+  }
+ ]
 };

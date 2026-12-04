@@ -1876,5 +1876,15 @@ window.LESSONS_DB["h5"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "verb",
+   "fam": "た형"
+  },
+  {
+   "key": "verb",
+   "fam": "기본형"
+  }
  ]
 };

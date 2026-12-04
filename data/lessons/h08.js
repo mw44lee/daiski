@@ -2473,5 +2473,24 @@ window.LESSONS_DB["h8"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "verb",
+   "fam": "의지형"
+  },
+  {
+   "key": "verb",
+   "fam": "そうだ"
+  },
+  {
+   "key": "iadj"
+  },
+  {
+   "key": "naadj"
+  },
+  {
+   "key": "noun"
+  }
  ]
 };

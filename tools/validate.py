@@ -123,6 +123,19 @@ def check_versions(where, node):
 for d in lessons.values():
     check_versions(str(d['id']), d)
 
+# 4) 단원 → 연결 특강(practiceLinks): 특강 키가 있고, fam 이 그 특강의 활용형 묶음 이름인지
+by_key = {str(d['id']): d for d in lessons.values()}
+for d in lessons.values():
+    for link in d.get('practiceLinks', []):
+        sp = by_key.get(link.get('key'))
+        if not sp or not sp.get('isSpecial'):
+            problems.append(f'[practice] {d["id"]}: special "{link.get("key")}" not found')
+            continue
+        if link.get('fam'):
+            fams = {f.get('fam') for it in sp.get('conjugationItems', []) for f in it['forms']}
+            if link['fam'] not in fams:
+                problems.append(f'[practice] {d["id"]}: fam "{link["fam"]}" not in special {link["key"]}')
+
 for p in problems:
     print(p)
 print(f'{len(problems)} problem(s) in {len(files)} files')

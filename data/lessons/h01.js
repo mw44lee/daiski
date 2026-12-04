@@ -1880,5 +1880,20 @@ window.LESSONS_DB["h1"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "verb",
+   "fam": "て형"
+  },
+  {
+   "key": "iadj"
+  },
+  {
+   "key": "naadj"
+  },
+  {
+   "key": "noun"
+  }
  ]
 };

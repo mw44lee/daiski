@@ -1631,5 +1631,11 @@ window.LESSONS_DB["h2"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "verb",
+   "fam": "て형"
+  }
  ]
 };

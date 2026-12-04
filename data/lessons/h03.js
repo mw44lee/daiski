@@ -2062,5 +2062,14 @@ window.LESSONS_DB["h3"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "verb",
+   "fam": "て형Ⅱ"
+  },
+  {
+   "key": "iadj"
+  }
  ]
 };

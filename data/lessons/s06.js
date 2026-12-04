@@ -1306,5 +1306,10 @@ window.LESSONS_DB["6"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "date"
+  }
  ]
 };

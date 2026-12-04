@@ -1322,5 +1322,13 @@ window.LESSONS_DB["11"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "family"
+  },
+  {
+   "key": "counter"
+  }
  ]
 };

@@ -1059,5 +1059,10 @@ window.LESSONS_DB["10"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "location"
+  }
  ]
 };

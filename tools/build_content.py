@@ -686,4 +686,26 @@ FURIGANA_REMOVE = {('家へ', 'うちへ')}  # 다른 단원은 いえへ로 읽
 furi = [kr for kr in furi if tuple(kr) not in FURIGANA_REMOVE]
 furi.sort(key=lambda kr: -len(kr[0]))
 save_data(fp, 'FURIGANA_MAP', None, furi)
+
+# ------------------------------------------------------------------ 단원 → 연결 특강 (practiceLinks)
+# 단원의 활용·문법 탭에 "특강에서 더 연습하기" 버튼으로 나온다. fam 이 있으면 그 활용형 묶음이 미리 선택된 채로 열린다.
+# 새 단원을 추가하면 여기에 한 줄 추가. validate.py 가 특강 키와 fam 이름이 맞는지 검사한다.
+V, I, N, NO = 'verb', 'iadj', 'naadj', 'noun'
+PRACTICE_LINKS = {
+    '3': [(NO, None)], '4': [('kosoado', None)], '5': [('number', None)], '6': [('date', None)],
+    '7': [('number', None), ('counter', None)], '8': [(I, None)], '9': [(N, None)], '10': [('location', None)],
+    '11': [('family', None), ('counter', None)],
+    '12': [(V, 'ます형')], '13': [(I, None), (N, None)], '14': [(V, 'ます형')], '15': [(V, 'ます형'), (I, None), (N, None)],
+    'h1': [(V, 'て형'), (I, None), (N, None), (NO, None)], 'h2': [(V, 'て형')], 'h3': [(V, 'て형Ⅱ'), (I, None)],
+    'h4': [(V, 'た형'), (I, None), (N, None), (NO, None)], 'h5': [(V, 'た형'), (V, '기본형')], 'h6': [(V, '가능형')],
+    'h7': [(V, 'ない형')], 'h8': [(V, '의지형'), (V, 'そうだ'), (I, None), (N, None), (NO, None)],
+}
+for _p in sorted((D / 'lessons').glob('*.js')):
+    _d = load_data(_p)
+    _links = [{'key': k, **({'fam': f} if f else {})} for k, f in PRACTICE_LINKS.get(str(_d['id']), [])]
+    if _links:
+        _d['practiceLinks'] = _links
+    else:
+        _d.pop('practiceLinks', None)
+    save_data(_p, 'LESSONS_DB', str(_d['id']), _d)
 print('done')

@@ -833,5 +833,10 @@ window.LESSONS_DB["4"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "kosoado"
+  }
  ]
 };

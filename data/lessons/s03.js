@@ -901,5 +901,10 @@ window.LESSONS_DB["3"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "noun"
+  }
  ]
 };

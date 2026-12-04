@@ -325,8 +325,14 @@
     }
 
     // --- Switch Lesson Function (Called from Portal or Quick Switcher) ---
-    function openLesson(num, initialTab) {
+    // 단원 ↔ 특강 연결: 단원에서 특강으로 갈 때 돌아올 단원을 기억한다
+    let practiceReturnLesson = null;
+    let practiceReturnTab = 'tab-conjugation';
+
+    function openLesson(num, initialTab, initialFam) {
       if (!LESSONS_DB[num]) return;
+      // 연결 버튼으로 특강에 들어온 경우가 아니면 "돌아가기"를 지운다
+      if (!(LESSONS_DB[num].isSpecial && initialFam !== undefined)) practiceReturnLesson = null;
       currentLesson = num;
       APP_DATA = LESSONS_DB[num];
       sentences = APP_DATA.sentences;
@@ -421,6 +427,8 @@
       currentWordCat = 'all';
       renderWordsGrid();
       renderConjugationLab();
+      if (initialFam) setConjFam(initialFam);
+      renderPracticeLinks();
       renderReadingHomework();
       renderSentencePicker(false);
 
@@ -1201,19 +1209,60 @@
           const on = currentConjFam === key;
           btn.className = `px-3 py-1.5 rounded-xl text-xs transition border ${on ? 'bg-amber-500 border-amber-500 text-white font-extrabold shadow-xs' : 'bg-white border-amber-200 text-amber-800 font-bold hover:bg-amber-50'}`;
           btn.textContent = text;
-          btn.onclick = () => {
-            currentConjFam = key;
-            renderConjFamFilters();
-            renderConjugationTable();
-            conjQuizPool = buildConjugationPool().sort(() => Math.random() - 0.5);
-            conjQuizIdx = 0;
-            conjWriteIdx = 0;
-            if (conjMode === 'quiz') renderConjugationQuizQuestion();
-            if (conjMode === 'write') renderConjugationWriteQuestion();
-          };
+          btn.onclick = () => setConjFam(key);
           box.appendChild(btn);
         });
     }
+    // 활용형 묶음 선택 (필터 버튼 · 단원→특강 연결 버튼에서 사용)
+    function setConjFam(key) {
+      currentConjFam = key;
+      renderConjFamFilters();
+      renderConjugationTable();
+      conjQuizPool = buildConjugationPool().sort(() => Math.random() - 0.5);
+      conjQuizIdx = 0;
+      conjWriteIdx = 0;
+      if (conjMode === 'quiz') renderConjugationQuizQuestion();
+      if (conjMode === 'write') renderConjugationWriteQuestion();
+    }
+
+    // 단원 ↔ 특강 연결 상자 (활용 탭 · 문법 탭 위). 단원: data 의 practiceLinks, 특강: 연결로 들어왔으면 돌아가기
+    function goPractice(key, fam) {
+      const from = currentLesson;
+      const pane = document.querySelector('.tab-pane:not(.hidden)');
+      practiceReturnTab = pane ? pane.id : 'tab-conjugation';
+      openLesson(key, 'tab-conjugation', fam || null);
+      practiceReturnLesson = from;
+      renderPracticeLinks();
+    }
+    function renderPracticeLinks() {
+      const links = (APP_DATA.practiceLinks || []).filter(l => LESSONS_DB[l.key]);
+      const back = APP_DATA.isSpecial && practiceReturnLesson != null && LESSONS_DB[practiceReturnLesson] ? practiceReturnLesson : null;
+      document.querySelectorAll('.practice-links').forEach(box => {
+        box.innerHTML = '';
+        if (!links.length && back == null) { box.classList.add('hidden'); return; }
+        box.className = 'practice-links flex flex-wrap items-center gap-1.5 p-3 rounded-2xl bg-sky-50/70 border border-sky-200';
+        const title = document.createElement('span');
+        title.className = 'text-xs font-extrabold text-sky-800 mr-1';
+        title.textContent = links.length ? `🔗 ${lessonLabel()} 특강에서 더 연습하기:` : '🔗 특강 연습 중';
+        box.appendChild(title);
+        links.forEach(l => {
+          const sp = LESSONS_DB[l.key];
+          const btn = document.createElement('button');
+          btn.className = 'px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-sky-300 text-sky-800 hover:bg-sky-600 hover:text-white transition active:scale-95';
+          btn.textContent = `${sp.icon || ''} ${sp.shortLabel}${l.fam ? ' · ' + l.fam : ''} →`;
+          btn.onclick = () => goPractice(l.key, l.fam);
+          box.appendChild(btn);
+        });
+        if (back != null) {
+          const btn = document.createElement('button');
+          btn.className = 'px-3 py-1.5 rounded-xl text-xs font-bold bg-sky-600 border border-sky-600 text-white hover:bg-sky-700 transition active:scale-95';
+          btn.textContent = `↩ ${lessonLabel(LESSONS_DB[back], back)} 단원으로 돌아가기`;
+          btn.onclick = () => { practiceReturnLesson = null; openLesson(back, practiceReturnTab); };
+          box.appendChild(btn);
+        }
+      });
+    }
+
     let conjQuizPool = [];
     let conjQuizIdx = 0;
     let conjQuizStreak = 0;

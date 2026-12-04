@@ -2246,5 +2246,10 @@ window.LESSONS_DB["8"] = {
    ]
   }
  ],
- "updatedIn": 9
+ "updatedIn": 9,
+ "practiceLinks": [
+  {
+   "key": "iadj"
+  }
+ ]
 };

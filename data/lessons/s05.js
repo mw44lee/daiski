@@ -919,5 +919,10 @@ window.LESSONS_DB["5"] = {
    ]
   }
  ],
- "updatedIn": 9
+ "updatedIn": 9,
+ "practiceLinks": [
+  {
+   "key": "number"
+  }
+ ]
 };

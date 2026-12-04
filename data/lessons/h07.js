@@ -2482,5 +2482,11 @@ window.LESSONS_DB["h7"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "verb",
+   "fam": "ない형"
+  }
  ]
 };

@@ -1548,5 +1548,17 @@ window.LESSONS_DB["15"] = {
    "수단 〜で & 이유 〜くて",
    "〜も 〜し · 〜から/だから"
   ]
- }
+ },
+ "practiceLinks": [
+  {
+   "key": "verb",
+   "fam": "ます형"
+  },
+  {
+   "key": "iadj"
+  },
+  {
+   "key": "naadj"
+  }
+ ]
 };

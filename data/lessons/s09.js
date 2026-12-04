@@ -1756,5 +1756,10 @@ window.LESSONS_DB["9"] = {
     }
    ]
   }
+ ],
+ "practiceLinks": [
+  {
+   "key": "naadj"
+  }
  ]
 };
