@@ -438,8 +438,52 @@
       document.getElementById('mergedPlayerBox').classList.add('hidden');
 
       window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (!routing) syncHash(true);
       showToast(`${labelText} 학습 데이터가 성공적으로 로드되었습니다!`, '🚀');
     }
+
+    // --- 과별 주소: …/daiski/#h8 (단원), #verb (특강), #h8/sentences (탭까지) ---
+    // 단원을 열면 주소가 바뀌어 새로고침해도 그 단원에 머물고, 링크로 바로 열 수 있다. 브라우저 뒤로 가기로 이전 단원·포털로 돌아간다.
+    function defaultTabOf(key) { return LESSONS_DB[key] && LESSONS_DB[key].isSpecial ? 'tab-conjugation' : 'tab-words'; }
+    function activeTabId() { const p = document.querySelector('.tab-pane:not(.hidden)'); return p ? p.id : null; }
+    function workspaceOpen() { return !document.getElementById('lessonWorkspace').classList.contains('hidden'); }
+    function lessonHash(key, tabId) {
+      const tab = tabId && tabId !== defaultTabOf(key) ? '/' + tabId.replace(/^tab-/, '') : '';
+      return `#${encodeURIComponent(key)}${tab}`;
+    }
+    // push: 새 기록(단원 이동) / replace: 같은 기록 고치기(탭 전환)
+    function syncHash(push) {
+      const target = workspaceOpen() ? lessonHash(currentLesson, activeTabId()) : '';
+      if ((location.hash || '') === target) return;
+      const url = target || (location.pathname + location.search);
+      try { history[push ? 'pushState' : 'replaceState'](null, '', url); } catch (e) {}
+    }
+    function parseHash() {
+      const raw = decodeURIComponent((location.hash || '').replace(/^#/, ''));
+      if (!raw) return null;
+      const [key, tab] = raw.split('/');
+      if (!LESSONS_DB[key]) return null;
+      const tabId = tab && document.getElementById('tab-' + tab) ? 'tab-' + tab : defaultTabOf(key);
+      return { key, tabId };
+    }
+    function selectTab(tabId) {
+      const btn = document.querySelector(`.nav-tab[data-tab="${tabId}"]`);
+      if (btn) btn.click();
+    }
+    // 주소 → 화면 (처음 열 때, 뒤로/앞으로 가기, 주소 직접 입력)
+    let routing = false;
+    function routeFromHash() {
+      const r = parseHash();
+      routing = true;
+      try {
+        if (!r) { if (workspaceOpen()) returnToPortal(); }
+        else if (!workspaceOpen() || String(currentLesson) !== String(r.key)) openLesson(r.key, r.tabId);
+        else if (activeTabId() !== r.tabId) selectTab(r.tabId);
+      } finally { routing = false; }
+      syncHash(false); // 잘못된 탭 이름 등은 실제 화면에 맞게 주소를 고친다
+    }
+    window.addEventListener('popstate', routeFromHash);
+    window.addEventListener('hashchange', routeFromHash);
 
     // Return to Portal Hub
     function returnToPortal() {
@@ -448,6 +492,7 @@
       document.getElementById('lessonWorkspace').classList.add('hidden');
       document.getElementById('lessonPortal').classList.remove('hidden');
       window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (!routing) syncHash(true);
     }
 
     // --- STEP 1: Render Card ---
@@ -1931,6 +1976,7 @@
           const targetId = tab.dataset.tab;
           document.querySelectorAll('.tab-pane').forEach(p => p.classList.add('hidden'));
           document.getElementById(targetId).classList.remove('hidden');
+          if (!routing) syncHash(false);
         };
       });
 
@@ -2302,6 +2348,8 @@
         renderConjugationWriteQuestion();
       };
 
+      // 주소에 단원이 있으면(#h8 등) 그 단원으로 바로 연다
+      if (location.hash) routeFromHash();
     });
 
     // --- 상/하 단원 표기 helpers ---
