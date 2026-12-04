@@ -509,6 +509,7 @@
       if (initialFam) setConjFam(initialFam);
       renderPracticeLinks();
       renderLessonHistory();
+      renderMockIntro();
       renderReadingHomework();
       renderSentencePicker(false);
 
@@ -1880,10 +1881,41 @@
     let mockScore = 0;
     let mockWrongItems = [];
 
+    // 모의고사 구성: 단어 10 + 단문 10, 하권·특강은 활용 5문제 추가. 점수는 맞힌 비율 × 100
+    const MOCK_CONJ_COUNT = 5;
+    let mockCorrect = 0;
+    function mockConjPool() {
+      if (!(lessonBook() === '하' || APP_DATA.isSpecial)) return [];
+      return conjItems().flatMap(item => (item.forms || []).map(f => ({
+        baseDict: item.dict, baseHira: item.dictHira, baseKr: item.kr, rule: item.rule,
+        targetLabel: f.label, ja: f.ja, hira: f.hira, kr: f.kr,
+      })));
+    }
+    function mockPlan() {
+      const conjPool = mockConjPool();
+      return {
+        words: Math.min(10, words.length),
+        sents: Math.min(10, sentences.length),
+        conj: conjPool.length >= 4 ? MOCK_CONJ_COUNT : 0,
+      };
+    }
+    function renderMockIntro() {
+      const sub = document.getElementById('mockTestSubtitle');
+      const startBtn = document.getElementById('startMockBtn');
+      if (!sub || !startBtn || !APP_DATA) return;
+      const p = mockPlan();
+      const total = p.words + p.sents + p.conj;
+      sub.innerHTML = `단어 ${p.words}문항 + 단문표현 ${p.sents}문항${p.conj ? ` + 활용 ${p.conj}문항` : ''} = 총 ${total}문항 실전 시험<br>` +
+        (p.conj ? '단원의 활용형까지 확인하는 실전 테스트입니다. (100점 만점)' : '핵심 문형과 조사를 총망라한 실전 테스트입니다.');
+      startBtn.textContent = `시험 시작하기 (총 ${total}문제)`;
+    }
+    const conjText = x => (x.ja === x.hira ? x.ja : `${x.ja} (${x.hira})`);
+
     function generateMockExam() {
       mockQuestions = [];
       mockIndex = 0;
       mockScore = 0;
+      mockCorrect = 0;
       mockWrongItems = [];
 
       const shuffledWords = [...words].sort(() => Math.random() - 0.5).slice(0, 10);
@@ -1923,6 +1955,26 @@
         });
       });
 
+      // 활용: 서로 다른 단어에서 활용형을 골라 4지선다
+      if (mockPlan().conj) {
+        const pool = mockConjPool();
+        const usedBase = new Set();
+        pool.sort(() => Math.random() - 0.5).forEach(t => {
+          if (mockQuestions.filter(q => q.type === '활용').length >= MOCK_CONJ_COUNT || usedBase.has(t.baseDict)) return;
+          const correctText = conjText(t);
+          const wrong = generateConjugationDistractors(t, pool).map(conjText).filter((x, i, arr) => x !== correctText && arr.indexOf(x) === i);
+          if (wrong.length < 2) return;
+          usedBase.add(t.baseDict);
+          mockQuestions.push({
+            type: '활용',
+            q: `[ ${t.baseDict} (${t.baseKr}) ] 의 「${t.targetLabel}」 형태는?`,
+            correctText,
+            options: [{ text: correctText, isCorrect: true }, ...wrong.map(x => ({ text: x, isCorrect: false }))].sort(() => Math.random() - 0.5),
+            item: { kanji: t.baseDict, hira: t.baseHira },
+          });
+        });
+      }
+
       mockQuestions.sort(() => Math.random() - 0.5);
     }
 
@@ -1933,7 +1985,7 @@
       }
       const q = mockQuestions[mockIndex];
       document.getElementById('mockProgressBadge').textContent = `문제 ${mockIndex + 1} / ${mockQuestions.length}`;
-      document.getElementById('mockTypeBadge').textContent = q.type === '단어' ? '📝 단어 영역' : '📖 단문표현 영역';
+      document.getElementById('mockTypeBadge').textContent = q.type === '단어' ? '📝 단어 영역' : q.type === '활용' ? '🔄 활용 영역' : '📖 단문표현 영역';
       document.getElementById('mockQuestionText').textContent = q.q;
 
       const optsContainer = document.getElementById('mockOptions');
@@ -1950,7 +2002,8 @@
           document.querySelectorAll('.mock-opt-btn').forEach(b => b.disabled = true);
           if (opt.isCorrect) {
             btn.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-900');
-            mockScore += 5;
+            mockCorrect++;
+            mockScore = Math.round(mockCorrect * 100 / mockQuestions.length);
           } else {
             btn.classList.add('border-rose-500', 'bg-rose-50', 'text-rose-900');
             mockWrongItems.push({ q: q.q, correct: q.correctText, user: opt.text });
