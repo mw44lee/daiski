@@ -31,6 +31,10 @@ import copy  # noqa: E402
 
 V7 = 7  # 상권 1~11과 + 문자 + 특강 보강
 V8 = 8  # 하 6과: 가능형
+V9 = 9  # 하 7·8과: ない형 · 의지형 · そうだ + 상 5·8과 음성
+from content_h7 import build_h7, FURIGANA as H7_FURIGANA, PART1 as H7_P1, PART2 as H7_P2, GRAMMAR_HTML as H7_GRAMMAR  # noqa: E402
+from content_h8 import build_h8, FURIGANA as H8_FURIGANA, PART1 as H8_P1, PART2 as H8_P2, GRAMMAR_HTML as H8_GRAMMAR  # noqa: E402
+from nai import nai_forms, ikou_sou_forms, NAI_LABELS, IKOU_LABELS, SOU_LABELS  # noqa: E402
 from content_h6 import build_h6, FURIGANA as H6_FURIGANA, PART1 as H6_P1, PART2 as H6_P2, GRAMMAR_HTML as H6_GRAMMAR  # noqa: E402
 from kanou import kanou_forms, KANOU_LABELS  # noqa: E402
 from content_h5 import build_h5, FURIGANA as H5_FURIGANA, PART1 as H5_P1, PART2 as H5_P2, GRAMMAR_HTML as H5_GRAMMAR  # noqa: E402
@@ -172,7 +176,22 @@ NEW_VERBS = [  # dict, hira, kr(표시), 한국어 기본형(활용용), cat
     ('言う', 'いう', '말하다', '말하다', '1그룹 (5단 동사)'),
     ('歌う', 'うたう', '(노래를) 부르다', '부르다', '1그룹 (5단 동사)'),
     ('運転する', 'うんてんする', '운전하다', '운전하다', '3그룹 (불규칙)'),
+    # 하 7과
+    ('吸う', 'すう', '(담배를) 피우다', '피우다', '1그룹 (5단 동사)'),
+    ('払う', 'はらう', '지불하다, (돈을) 내다', '내다', '1그룹 (5단 동사)'),
+    ('触る', 'さわる', '손대다, 만지다 (~に 触る)', '손대다', '1그룹 (5단 동사)'),
+    ('急ぐ', 'いそぐ', '서두르다', '서두르다', '1그룹 (5단 동사)'),
+    ('走る', 'はしる', '달리다 (★ 예외 1그룹)', '달리다', '예외 1그룹 (필수 암기)'),
+    ('受ける', 'うける', '받다, (시험을) 치다, (수업을) 듣다', '받다', '2그룹 (1단 동사)'),
+    # 하 8과
+    ('登る', 'のぼる', '(산에) 오르다 (~に 登る)', '오르다', '1그룹 (5단 동사)'),
+    ('混む', 'こむ', '(길이) 막히다, 붐비다', '붐비다', '1그룹 (5단 동사)'),
+    ('覚える', 'おぼえる', '외우다, 기억하다', '외우다', '2그룹 (1단 동사)'),
+    ('落ちる', 'おちる', '떨어지다', '떨어지다', '2그룹 (1단 동사)'),
+    ('結婚する', 'けっこんする', '결혼하다', '결혼하다', '3그룹 (불규칙)'),
+    ('出発する', 'しゅっぱつする', '출발하다', '출발하다', '3그룹 (불규칙)'),
 ]
+H78_NEW = {'吸う', '払う', '触る', '急ぐ', '走る', '受ける', '登る', '混む', '覚える', '落ちる', '結婚する', '出発する'}
 H6_NEW = {'使う', '言う', '歌う', '運転する'}
 H5_NEW = {'晴れる', '笑う', '曇る', '踊る', 'やる'}
 H4_NEW = {'始める', '出る', 'やめる', 'できる', '休む', '着く'}
@@ -235,6 +254,15 @@ for item in verb['conjugationItems']:
                                  group_of(item['cat']), since=V8)
     if item['dict'] in H6_NEW:
         item['since'] = V8
+    # 하 7과 ない형 · 하 8과 의지형 / そうだ
+    item['forms'] = [f for f in item['forms'] if f['label'] not in NAI_LABELS | IKOU_LABELS | SOU_LABELS]
+    _kb = item.get('kr_base') or ko_primary(item['kr'])
+    item['forms'] += nai_forms(item['dict'], item['dictHira'], _kb, group_of(item['cat']), since=V9)
+    item['forms'] += ikou_sou_forms(item['dict'], item['dictHira'], _kb, group_of(item['cat']), since=V9)
+    if item['dict'] in H78_NEW:
+        item['since'] = V9
+    if 'ない형:' not in item['rule']:
+        item['rule'] += ' | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう'
     if '가능형:' not in item['rule']:
         item['rule'] += ' | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる'
     if 'たり형:' not in item['rule']:
@@ -328,10 +356,26 @@ for kr, hira in [('~할 수 있다 (1그룹)', 'u단 ➔ e단 + る'), ('~할 �
                  ('올 수 있다', 'こられる'), ('할 수 있다', 'できる (する의 가능형)'), ('~할 수가 있다', '기본형 + ことが できる')]:
     if hira not in word_keys:
         verb['words'].append({'kr': kr, 'hira': hira, 'kanji': hira, 'category': '가능형 (하 6과)'})
-verb['updatedIn'] = V8
-verb['title'] = '일본어 동사 활용 (1·2·3그룹 구분 & ます형·て형·て형Ⅱ·た형·たり형·가능형 응용) 마스터'
+for _tag, _html in (('data-nai-section', H7_GRAMMAR), ('data-ikou-section', H8_GRAMMAR)):
+    if _tag not in verb['grammarHtml']:
+        verb['grammarHtml'] = verb['grammarHtml'].rstrip() + f'\n<div {_tag} class="mt-6">' + _html + '</div>'
+have_ja = {x['ja'] for x in verb['sentences']}
+for s9, _ in [H7_P1[1], H7_P1[8], H7_P1[14], H7_P2[0], H7_P2[6], H7_P2[12], H8_P1[0], H8_P1[8], H8_P1[15], H8_P1[17], H8_P2[0], H8_P2[11]]:
+    if s9['ja'] in have_ja:
+        continue
+    verb['sentences'].append({'id': next_id, 'part': 2, **s9, 'since': V9})
+    next_id += 1
+for kr, hira, cat in [('~하지 않다 (ない형)', '～ない', 'ない형 (하 7과)'), ('~하지 마세요', '～ないで ください', 'ない형 (하 7과)'),
+                      ('~하지 않는 편이 좋습니다', '～ない ほうが いいです', 'ない형 (하 7과)'), ('~해야 합니다', '～なければ なりません', 'ない형 (하 7과)'),
+                      ('~하지 않아도 됩니다', '～なくても いいです', 'ない형 (하 7과)'), ('~하려고 합니다', '～(よ)うと おもいます', '의지형 (하 8과)'),
+                      ('~할 생각입니다', '～つもりです', '의지형 (하 8과)'), ('~할 예정입니다', '～よていです', '의지형 (하 8과)'),
+                      ('~한다고 합니다 (전문)', '기본형 + そうです', 'そうだ (하 8과)'), ('~할 것 같습니다 (추측)', 'ます형 + そうです', 'そうだ (하 8과)')]:
+    if hira not in word_keys:
+        verb['words'].append({'kr': kr, 'hira': hira, 'kanji': hira, 'category': cat})
+verb['updatedIn'] = V9
+verb['title'] = '일본어 동사 활용 (1·2·3그룹 구분 & ます형·て형·て형Ⅱ·た형·たり형·가능형·ない형·의지형 응용) 마스터'
 verb['badge'] = '동사 그룹 & ます형·て형 활용'
-verb['subtitle'] = '3그룹 • 2그룹 • 1그룹 구분 · ます형 8형태 + て형(~て/~ています/~てください/~てから) + て형Ⅱ(~てみる/~ておく/~てしまう/~てもいい/~てはいけない/~てばかり) + ~たがる + た형(~た/~たことがある/~た方がいい/~たばかり/~たり) + 기본형(~かもしれない/~前に) + 가능형(~える/~られる/来られる/できる)'
+verb['subtitle'] = '3그룹 • 2그룹 • 1그룹 구분 · ます형 8형태 + て형(~て/~ています/~てください/~てから) + て형Ⅱ(~てみる/~ておく/~てしまう/~てもいい/~てはいけない/~てばかり) + ~たがる + た형(~た/~たことがある/~た方がいい/~たばかり/~たり) + 기본형(~かもしれない/~前に) + 가능형(~える/~られる/来られる/できる) + ない형(~ないで ください/~なければ/~なくても) + 의지형(~(よ)うと 思う/つもり/予定) + そうだ(전문/추측)'
 verb['sample'] = '待つ ➔ 待ちます / 待って / 待っています / 待ってください / 待ってから'
 save_data(verb_p, 'LESSONS_DB', 'verb', verb)
 
@@ -437,6 +481,12 @@ for item in iadj['conjugationItems']:
                           'kr': ko.stem_of(d) + '기도 하고', 'since': VERSION})
     item['forms'].append({'label': '~かもしれません (~할지도 모릅니다)', 'ja': item['dict'] + 'かも しれません',
                           'hira': item['dictHira'] + 'かも しれません', 'kr': ko.fut_adn(d) + '지도 모릅니다', 'since': VERSION})
+    item['forms'] = [f for f in item['forms'] if not f['label'].startswith(('전문 ~そうです', '추측·양태 ~そうです'))]
+    _sst = {'いい': 'よさ', 'ない': 'なさ'}.get(item['dict'])
+    item['forms'].append({'label': '전문 ~そうです (~라고 합니다)', 'ja': item['dict'] + 'そうです', 'hira': item['dictHira'] + 'そうです',
+                          'kr': d + '고 합니다', 'since': V9})
+    item['forms'].append({'label': '추측·양태 ~そうです (~할 것 같습니다)', 'ja': (_sst or st) + 'そうです', 'hira': (_sst or sth) + 'そうです',
+                          'kr': ko.fut_adn(d) + ' 것 같습니다', 'since': V9})
     if item['dict'] in EMOTION:
         gst, gsth = item['dict'][:-1], item['dictHira'][:-1]
         item['forms'].append({'label': '3인칭 감정 (~がって います)', 'ja': gst + 'がって います', 'hira': gsth + 'がって います',
@@ -451,7 +501,7 @@ for item in iadj['conjugationItems']:
     if 'くて' not in item['rule']:
         item['rule'] += ' | て형: 어미 い ➔ くて' + (' (⚠️ いい ➔ よくて)' if item['dict'] == 'いい' else '')
 iadj['subtitle'] = '반의어 • 계절·날씨 • 감정·색깔 어휘 및 명사수식・부정・과거・변화・て형(~くて)・~くても・3인칭 감정(~がる)'
-iadj['updatedIn'] = V7
+iadj['updatedIn'] = V9
 save_data(iadj_p, 'LESSONS_DB', 'iadj', iadj)
 
 naadj_p = D / 'special' / 'naadj.js'
@@ -491,7 +541,14 @@ for item in naadj['conjugationItems']:
     item['forms'].append({'label': '~かもしれません (~할지도 모릅니다)', 'ja': item['dict'][:-1] + 'かも しれません',
                           'hira': item['dictHira'][:-1] + 'かも しれません', 'kr': ko.fut_adn(d) + '지도 모릅니다', 'since': VERSION})
 naadj['subtitle'] = '상태·성품 • 취향·능력(好き/上手/得意) 어휘 및 ~な 명사수식 • ~ではありません • ~になります • て형(~で) • ~でも'
-naadj['updatedIn'] = V7
+for item in naadj['conjugationItems']:
+    d = NAADJ_PRIMARY.get(item['dict'], ko_primary(item['kr']))
+    item['forms'] = [f for f in item['forms'] if not f['label'].startswith(('전문 ~だそうです', '추측·양태 ~そうです'))]
+    item['forms'].append({'label': '전문 ~だそうです (~라고 합니다)', 'ja': item['dict'] + 'そうです', 'hira': item['dictHira'] + 'そうです',
+                          'kr': d + '고 합니다', 'since': V9})
+    item['forms'].append({'label': '추측·양태 ~そうです (~할 것 같습니다)', 'ja': item['dict'][:-1] + 'そうです',
+                          'hira': item['dictHira'][:-1] + 'そうです', 'kr': ko.fut_adn(d) + ' 것 같습니다', 'since': V9})
+naadj['updatedIn'] = V9
 save_data(naadj_p, 'LESSONS_DB', 'naadj', naadj)
 
 # ------------------------------------------------------------------ 상권 단원 안의 형용사 해석도 같은 방식으로 재생성 (13과)
@@ -511,7 +568,13 @@ for n in (12, 13, 14, 15):
     save_data(p, 'LESSONS_DB', str(n), d)
 
 # ------------------------------------------------------------------ new modules & 하 1과
-save_data(D / 'special' / 'noun.js', 'LESSONS_DB', 'noun', build_noun())
+_noun = build_noun()
+for item in _noun['conjugationItems']:
+    _k = ko_primary(item['kr'])
+    item['forms'].append({'label': '전문 ~だそうです (~라고 합니다)', 'ja': item['dict'] + 'だそうです', 'hira': item['dictHira'] + 'だそうです',
+                          'kr': _k + ('이라고' if ko.has_batchim(_k) else '라고') + ' 합니다', 'since': V9})
+_noun['updatedIn'] = V9
+save_data(D / 'special' / 'noun.js', 'LESSONS_DB', 'noun', _noun)
 _date = build_date()
 _date['conjugationItems'] += copy.deepcopy(SS.DATE_EXTRA)
 _date['words'] += [{'kr': f['kr'], 'hira': f['hira'], 'kanji': f['ja'], 'category': it['cat'][2:]}
@@ -540,6 +603,8 @@ save_data(D / 'lessons' / 'h03.js', 'LESSONS_DB', 'h3', build_h3())
 save_data(D / 'lessons' / 'h04.js', 'LESSONS_DB', 'h4', build_h4())
 save_data(D / 'lessons' / 'h05.js', 'LESSONS_DB', 'h5', build_h5())
 save_data(D / 'lessons' / 'h06.js', 'LESSONS_DB', 'h6', build_h6())
+save_data(D / 'lessons' / 'h07.js', 'LESSONS_DB', 'h7', build_h7())
+save_data(D / 'lessons' / 'h08.js', 'LESSONS_DB', 'h8', build_h8())
 
 # ------------------------------------------------------------------ 다이스키 (상) 1~11과
 SPEC = {m: load_data(D / 'special' / f'{m}.js') for m in ('noun', 'kosoado', 'number', 'date', 'iadj', 'naadj', 'location', 'family', 'counter')}
@@ -586,7 +651,10 @@ SANG_ITEMS = {
 save_data(D / 'lessons' / 's01.js', 'LESSONS_DB', '1', build_kana(False))
 save_data(D / 'lessons' / 's02.js', 'LESSONS_DB', '2', build_kana(True))
 for n in range(3, 12):
-    save_data(D / 'lessons' / f's{n:02d}.js', 'LESSONS_DB', str(n), build_sang(n, SANG_ITEMS[n]))
+    _sd = build_sang(n, SANG_ITEMS[n])
+    if n in (5, 8):
+        _sd['updatedIn'] = V9  # 카나우 음성 연결
+    save_data(D / 'lessons' / f's{n:02d}.js', 'LESSONS_DB', str(n), _sd)
 
 # 12~15과 포털 카드 (예전 HTML에 있던 내용을 데이터로)
 CARDS_12_15 = {
@@ -610,7 +678,7 @@ FURIGANA_FIXES = [  # 기존 맵이 잘못 읽던 경우를 더 긴 키로 바�
     ('何歳', 'なんさい'), ('後は', 'あとは'), ('後に', 'あとに'), ('一日です', 'ついたちです'), ('一日、', 'ついたち、'),
     ('日本', 'にほん'), ('今度', 'こんど'), ('場所', 'ばしょ'),
 ]
-for k, r in FURIGANA_FIXES + KANA_FURIGANA + SANG_FURIGANA + H1_FURIGANA + H2_FURIGANA + H3_FURIGANA + H4_FURIGANA + H5_FURIGANA + H6_FURIGANA + SPECIAL_FURIGANA:
+for k, r in FURIGANA_FIXES + KANA_FURIGANA + SANG_FURIGANA + H1_FURIGANA + H2_FURIGANA + H3_FURIGANA + H4_FURIGANA + H5_FURIGANA + H6_FURIGANA + H7_FURIGANA + H8_FURIGANA + SPECIAL_FURIGANA:
     if k not in keys:
         furi.append([k, r])
         keys.add(k)

@@ -1204,7 +1204,7 @@
     let currentConjCat = 'all';
     // 활용형 묶음 필터 (ます형 / て형 / て형Ⅱ / た형 …): 표·4지선다·타이핑 모두 이 묶음만 출제
     let currentConjFam = 'all';
-    const FAM_ORDER = ['ます형', 'て형', 'て형Ⅱ', 'た형', '기본형', '가능형'];
+    const FAM_ORDER = ['ます형', 'て형', 'て형Ⅱ', 'た형', '기본형', '가능형', 'ない형', '의지형', 'そうだ'];
     function famOf(f) { return f.fam || '기본'; }
     function formsInFam(item) {
       return (item.forms || []).filter(f => currentConjFam === 'all' || famOf(f) === currentConjFam);

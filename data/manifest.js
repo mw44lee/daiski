@@ -2,8 +2,10 @@
 window.AUDIO_SOURCES = {
   "3": "audio/s03_1.m4a",
   "4": "audio/s04.m4a",
+  "5": "audio/s05.m4a",
   "6": "audio/s06.mp3",
   "7": "audio/s07.m4a",
+  "8": "audio/s08.m4a",
   "9": "audio/s09.mp3",
   "10": "audio/s10.m4a",
   "11": "audio/s11.m4a",
@@ -16,5 +18,7 @@ window.AUDIO_SOURCES = {
   "h3": "audio/h03.mp3",
   "h4": "audio/h04.mp3",
   "h5": "audio/h05.mp3",
-  "h6": "audio/h06.mp3"
+  "h6": "audio/h06.mp3",
+  "h7": "audio/h07.mp3",
+  "h8": "audio/h08.mp3"
 };
