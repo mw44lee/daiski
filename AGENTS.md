@@ -1,7 +1,7 @@
 # 다이스키 일본어 학습 포털 — 작업 규칙
 
 ## 이 프로젝트
-다이스키 일본어 교재 단원(상 12~15과, 하 1과)과 특강 9개를 공부하는 정적 웹앱. 서버 없이 동작하며 GitHub Pages로 공개된다: https://mw44lee.github.io/daiski/ (저장소 `mw44lee/daiski`, **공개**). 자세한 구조는 `README.md`.
+다이스키 일본어 교재 단원(상 1~15과, 하 1~8과)과 특강 10개를 공부하는 정적 웹앱. 서버 없이 동작하며 GitHub Pages로 공개된다: https://mw44lee.github.io/daiski/ (저장소 `mw44lee/daiski`, **공개**). 자세한 구조는 `README.md`.
 
 - `index.html` 화면, `js/app.js` 앱 로직, `data/` 단원·특강 데이터, `audio/` 음성, `tools/` 데이터 생성·검증 스크립트
 - `materials/`(원본 PDF·음성), `legacy/`는 git 제외
@@ -10,11 +10,12 @@
 ```powershell
 python -I tools/serve.py          # http://localhost:8791 (python -m http.server는 음성 구간 이동이 안 됨)
 python -I tools/build_content.py  # tools/content_*.py → data/*.js 생성 (여러 번 실행해도 결과 같음)
-python -I tools/validate.py       # 누락 필드·후리가나·한국어 활용형 검사 — 데이터를 바꾸면 반드시 실행
+python -I tools/validate.py       # 데이터·index.html 연결·음성 파일·업데이트 번호 검사 — 데이터를 바꾸면 반드시 실행
 ```
 
 ## 규칙
-- `data/*.js`는 스크립트가 만든다. 내용은 `tools/content_*.py`를 고친 뒤 `build_content.py`로 다시 만든다.
+- `data/*.js`는 스크립트가 만든다. 내용은 `tools/content_*.py`를 고친 뒤 `build_content.py`로 다시 만든다. 예외로 상 12~15과와 일부 특강은 데이터 파일 자체가 원본이다 (어느 파일인지는 `README.md` "데이터 수정 방법").
+- 새 단원 추가·업데이트 기록(NEW 표시) 절차는 `README.md`를 따른다. 단원 하나에 `content_*.py`, `build_content.py`, `data/manifest.js`, `index.html`, `data/changelog.js`를 함께 맞춰야 한다.
 - **공개 저장소다.** main에 push하면 바로 공개 사이트에 반영되므로, push는 대표가 화면을 확인하고 요청할 때만 한다.
 - 교재 본문·음성은 교재·학원 저작물이다. `materials/`의 원본을 저장소에 넣지 않는다.
 

@@ -1,8 +1,11 @@
 # 다이스키 일본어 학습기 (상·하 통합)
 
-다이스키 일본어 **(상) 12~15과**, **(하) 1과**의 단문·단어·문법·활용 연습과 9개 특강
-(동사 · い형용사 · な형용사 · 명사 · 조수사 · 숫자·시간 · 날짜 · 가족 호칭 · 위치 명사)을 한 곳에서 공부하는 웹앱입니다.
-서버 없이 정적 파일만으로 동작하므로 GitHub Pages에 올리면 휴대폰에서도 바로 쓸 수 있습니다.
+다이스키 일본어 **(상) 1~15과**, **(하) 1~8과**와 **특강 10개**를 한 곳에서 공부하는 웹앱입니다.
+서버 없이 정적 파일만으로 동작하며 GitHub Pages로 공개됩니다: https://mw44lee.github.io/daiski/
+
+- (상) 1·2과: 히라가나 · 가타카나 (오십음도, 글자 퀴즈)
+- (상) 3~15과, (하) 1~8과: 단문 · 단어 · 문법 · 활용 · 숙제 · 모의고사
+- 특강 10개: 동사 · い형용사 · な형용사 · 명사 · 조수사 · 숫자·시간 · 날짜 · 가족 호칭 · 위치 명사 · こそあど
 
 ## 실행
 
@@ -12,56 +15,109 @@ python -I tools/serve.py
 
 브라우저에서 http://localhost:8791 를 엽니다. (`python -m http.server`는 Range 요청을 지원하지 않아 문장별 음성 구간 이동이 안 됩니다. GitHub Pages는 지원합니다.)
 
+## 화면 구성
+
+- **포털(첫 화면)**: 다이스키 (상) · 다이스키 (하) · 단원별 특강 3개 묶음 중 하나를 골라 단원 카드를 봅니다.
+  상·하권 카드와 こそあど 특강 카드는 데이터(`card` 등)로 자동 생성되고, 나머지 특강 9개 카드는 `index.html`에 직접 들어 있습니다.
+- **학습 화면**: 단원마다 같은 6개 탭을 학습 순서로 배치 — 단어 · 문법 · 단문 표현(4단계) · 활용 연습실 · 숙제(읽어봅시다 쓰기·녹음) · 모의고사.
+  단원은 단어 탭으로, 특강은 활용 연습실 탭으로 열립니다. 단문 음성 자동 재생은 단문 탭이 보일 때만 됩니다.
+  상단 바로가기 줄(상 / 하 / 특강)은 데이터에서 자동으로 만들어집니다.
+- **기기 저장(localStorage)**: 외운 단문, 학습자 이름, 마지막으로 본 포털 묶음, 확인한 업데이트 번호. 서버로 보내지 않습니다.
+
 ## 폴더 구조
 
 | 경로 | 내용 |
 | --- | --- |
-| `index.html` | 화면 마크업 (포털, 학습 탭) |
-| `js/app.js` | 앱 로직 (퀴즈, 타이핑, 모의고사, 녹음 과제 등) |
-| `data/manifest.js` | 단원별 음성 파일 경로 |
-| `data/lessons/s12.js` ~ `s15.js` | (상) 12~15과 |
-| `data/lessons/h01.js` | (하) 1과 |
-| `data/special/*.js` | 특강 9개 |
-| `data/furigana.js` | 후리가나 사전 (긴 단어부터 적용) |
-| `audio/` | 원어민 음성 (단원별 MP3 1개, 문장마다 `[시작초, 끝초]` 구간 재생) |
-| `tools/` | 데이터 생성·검증 스크립트 |
+| `index.html` | 화면 마크업 (포털, 학습 탭), 데이터 파일 `<script>` 목록 |
+| `js/app.js` | 앱 로직 (퀴즈, 타이핑, 모의고사, 녹음 과제, 포털 카드 등) |
+| `data/manifest.js` | 단원 키 → 단문 음성 파일 |
+| `data/changelog.js` | 업데이트 기록 (NEW·UPDATE 표시 기준) |
+| `data/furigana.js` | 후리가나 사전 (긴 단어부터 적용, 스크립트가 생성) |
+| `data/lessons/s01.js` ~ `s15.js` | (상) 1~15과 — 단원 키 `"1"` ~ `"15"` |
+| `data/lessons/h01.js` ~ `h08.js` | (하) 1~8과 — 단원 키 `"h1"` ~ `"h8"` |
+| `data/special/*.js` | 특강 10개 — 키 `verb` `iadj` `naadj` `noun` `counter` `number` `date` `family` `location` `kosoado` |
+| `audio/` | 음성 (단원별 MP3/M4A 1개, 문장마다 `[시작초, 끝초]` 구간 재생 · `*_reading.mp3`는 읽어봅시다 음성) |
+| `tools/` | 데이터 생성·검증 스크립트, 로컬 서버 |
 | `materials/` | 원본 PDF·음성 (git 제외) |
 | `legacy/` | 분리 전 단일 HTML (git 제외) |
 
+음성: (상) 1·2과와 특강은 기기 음성(TTS), (상) 3~15과·(하) 1~8과는 음성 파일. (상) 5·6·8·9과는 카나우 음성(원어민 아님)이며 카드에 표시됩니다.
+
 ## 데이터 수정 방법
 
-`data/*.js`는 `window.LESSONS_DB["키"] = { ...JSON... };` 형태입니다. 직접 고쳐도 되지만,
-하권/특강 추가분은 스크립트로 만들어지므로 원본 스크립트를 고친 뒤 다시 생성하는 것이 안전합니다.
+`data/*.js`는 `window.LESSONS_DB["키"] = { ...JSON... };` 형태이고, **스크립트가 만듭니다.** 직접 고치지 말고 아래 원본을 고친 뒤 다시 생성합니다.
 
 ```bash
-python -I tools/build_content.py
+python -I tools/build_content.py   # data/*.js 다시 만들기 (여러 번 실행해도 결과 같음)
+python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)이어야 함
 ```
 
-```bash
-python -I tools/validate.py
-```
+| 무엇을 고칠 때 | 원본 |
+| --- | --- |
+| (하) 1~8과 | `tools/content_h1.py`·`content_h1_sentences.py`, `content_h2.py` ~ `content_h8.py` |
+| (상) 1·2과 (가나) | `tools/content_kana.py` |
+| (상) 3~11과 | `tools/content_sang.py` |
+| こそあど 특강, 상권용 특강 보강 | `tools/content_sang_special.py` |
+| 명사·날짜 특강, 동사 て형 예문 | `tools/content_special.py` |
+| 동사·형용사 활용 규칙, 한국어 해석 | `tools/jp.py`, `ko.py`, `te2.py`, `ta.py`, `tari.py`, `kanou.py`, `nai.py` |
+| 특강에 새 동사·형용사·활용형 추가, 후리가나 수정 | `tools/build_content.py` |
 
-- `tools/content_h1.py`, `tools/content_h1_sentences.py` — 하 1과 단어·활용·문법·단문
-- `tools/content_special.py` — 명사·날짜 특강, 동사 て형 예문/문법
-- `tools/build_content.py` — 위 내용을 data 파일에 반영 (동사 て형, 형용사 くて/で, 한국어 해석 재생성 포함, 여러 번 실행해도 결과 동일)
-- `tools/validate.py` — 누락 필드, 후리가나 읽기 불일치, 깨진 한국어 활용형 검사
+> 주의: 아래 파일은 별도 원본 스크립트가 없어 **기존 `data/*.js` 자체가 원본**입니다.
+> - (상) 12~15과, 동사·い형용사·な형용사·숫자·가족 특강: `build_content.py`가 읽어서 활용형·해석·어휘를 보강한 뒤 다시 저장
+> - 조수사·위치 명사 특강: 스크립트가 고치지 않음 (상권 단원이 일부를 가져다 씀)
+>
+> 이 부분의 기본 내용을 바꿀 때만 데이터 파일을 직접 고치고, 고친 뒤 반드시 `build_content.py` → `validate.py`를 실행합니다.
 
-## 새 단원 추가 (예: 하 2과)
+`validate.py`가 검사하는 것:
 
-1. 단문 음성 WAV를 `materials/`에 넣고 문장 구간을 찾습니다.
+| 표시 | 검사 내용 |
+| --- | --- |
+| `[sentence]` `[word]` `[form]` | 단문·단어·활용의 빠진 항목, 빈칸 단어가 문장에 있는지 |
+| `[ruby]` | 후리가나 사전의 읽기가 문장 히라가나와 맞는지 |
+| `[ko]` | 깨진 한국어 활용 (예: 하았, 았/었) |
+| `[link]` | 모든 `data/lessons`·`data/special` 파일이 `index.html`에 연결됐는지, 연결된 파일이 실제로 있는지 |
+| `[audio]` | `manifest.js`·문장별 `audioSrc`·읽어봅시다 음성 파일이 있는지, 음성 구간이 있는 단원이 `manifest.js`에 있는지, `audio/`에 안 쓰는 파일이 있는지 |
+| `[version]` | 데이터의 `since`·`updatedIn` 번호가 `changelog.js`에 있는 업데이트 번호인지 |
+
+### 기타 도구
+
+| 스크립트 | 용도 |
+| --- | --- |
+| `tools/serve.py` | 로컬 미리보기 서버 (음성 구간 이동 지원) |
+| `tools/split_silence.py` | WAV에서 무음 구간을 찾아 문장별 `시작 끝` 초 출력 |
+| `tools/wav2mp3.js` | WAV → MP3 변환 (Node + `lamejs@1.2.1`, 사용법은 파일 첫 줄) |
+| `tools/extract.py` | 예전 단일 HTML을 지금 구조로 나눌 때 한 번 쓴 스크립트 (보관용) |
+
+## 업데이트 기록과 NEW 표시
+
+1. `data/changelog.js` 맨 위에 새 항목을 넣습니다. `id`는 직전 번호 + 1.
+2. 새 단원 스크립트의 `VERSION`(→ 데이터의 `since`)을 같은 번호로 맞춥니다. 기존 단원·특강을 보강했다면 그 데이터의 `updatedIn`을 같은 번호로 둡니다.
+3. 학습자가 포털에서 "확인했어요"를 누르면 그 번호까지는 표시가 사라집니다. 처음 방문한 기기는 가장 최근 업데이트만 NEW로 보입니다.
+
+## 새 단원 추가 (예: 하 9과)
+
+1. **음성 구간 찾기**: 단문 음성 WAV를 `materials/`에 넣고 문장 구간을 찾습니다.
    ```bash
-   python -I tools/split_silence.py "materials/하2과.wav"
+   python -I tools/split_silence.py "materials/하9과.wav"
    ```
-2. MP3로 변환해 `audio/h02.mp3`로 저장하고 `data/manifest.js`에 `"h2": "audio/h02.mp3"`를 추가합니다.
-3. `tools/content_h1*.py`를 복사해 `content_h2*.py`를 만들고 `build_content.py`에서 `data/lessons/h02.js`로 저장합니다.
-   `book: "하"`, `label: "2(하)"`, `lessonNo: 2`, `card`를 넣으면 포털 하권 카드가 자동으로 생깁니다.
-4. `index.html`에 `<script src="data/lessons/h02.js"></script>`와 상단 전환 버튼(`openLesson('h2')`)을 추가합니다.
+2. **음성 파일**: MP3로 변환해 `audio/h09.mp3`로 저장합니다 (읽어봅시다 음성이 따로 있으면 `audio/h09_reading.mp3`).
+   `data/manifest.js`에 `"h9": "audio/h09.mp3"`를 추가합니다.
+3. **내용 스크립트**: `tools/content_h8.py`를 복사해 `tools/content_h9.py`를 만들고 단문·단어·문법·활용·읽어봅시다·`FURIGANA`를 채웁니다.
+   `build_h9()`가 `id: 'h9'`, `label: '9(하)'`, `book: '하'`, `lessonNo: 9`, `since: VERSION`, `card`를 돌려주면 포털 카드와 바로가기 버튼이 자동으로 생깁니다.
+4. **생성 스크립트 연결** (`tools/build_content.py`):
+   - `from content_h9 import build_h9, FURIGANA as H9_FURIGANA` 추가
+   - `save_data(D / 'lessons' / 'h09.js', 'LESSONS_DB', 'h9', build_h9())` 추가 (h08 줄 다음)
+   - 후리가나를 합치는 줄(`... + H8_FURIGANA + ...`)에 `H9_FURIGANA` 추가
+   - 특강에 새 동사·활용형을 넣는다면 같은 파일의 동사·형용사 부분에 추가
+5. **화면 연결**: `index.html` 아래쪽 `<script src="data/lessons/h08.js"></script>` 다음 줄에 `<script src="data/lessons/h09.js"></script>`를 추가합니다.
+6. **업데이트 기록**: 위 "업데이트 기록과 NEW 표시" 순서대로 `changelog.js`와 `VERSION`을 맞춥니다.
+7. **확인**: `build_content.py` → `validate.py`(0 problem) → `serve.py`로 화면에서 카드·단문 음성·탭을 확인합니다.
 
 ## GitHub Pages 배포
 
-1. GitHub에 저장소를 만들고 push
-2. Settings → Pages → Branch: `main` / root 선택
-3. `https://<계정>.github.io/<저장소>/` 로 접속
+- 저장소 `mw44lee/daiski`(공개), Settings → Pages → Branch: `main` / root.
+- **main에 push하면 바로 공개 사이트에 반영됩니다.** push는 대표가 화면을 확인하고 요청할 때만 합니다.
+- 무료 계정의 GitHub Pages는 공개 저장소에서만 동작합니다.
 
-> 교재 음성(`audio/`)과 본문은 교재·학원 저작물입니다. 공개 저장소로 올리기 전에 이용 범위를 확인하세요.
-> (무료 계정의 GitHub Pages는 공개 저장소에서만 동작합니다.)
+> 교재 음성(`audio/`)과 본문은 교재·학원 저작물입니다. 대표 결정(2026-12-05): 이용 허락을 확인한 뒤 지금처럼 공개를 유지합니다.
+> 원본 PDF·원본 음성(`materials/`)은 저장소에 넣지 않습니다.

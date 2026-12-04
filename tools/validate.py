@@ -1,4 +1,7 @@
-"""Sanity checks for data/*.js. Usage: python -I tools/validate.py [--show]"""
+"""Sanity checks for data/*.js: 누락 필드 · 후리가나 · 한국어 활용 + index.html 연결 · 음성 파일 · 업데이트 번호.
+
+Usage: python -I tools/validate.py [--show]
+"""
 import re
 import sys
 from pathlib import Path
@@ -52,6 +55,73 @@ for f in files:
         for fld in ('kr', 'hira', 'kanji', 'category'):
             if not wd.get(fld):
                 problems.append(f'[word] {key} {wd} missing {fld}')
+
+
+# ---------------------------------------------------------------- 연결 검사 (index.html · 음성 · 업데이트 번호)
+lessons = {f: load_data(f) for f in files}
+
+# 1) 모든 데이터 파일이 index.html 에 <script>로 연결됐는지, 연결된 파일이 실제로 있는지
+html = (ROOT / 'index.html').read_text(encoding='utf-8')
+scripts = set(re.findall(r'<script src="(data/[^"]+\.js)"', html))
+for f in files:
+    rel = f.relative_to(ROOT).as_posix()
+    if rel not in scripts:
+        problems.append(f'[link] {rel} is not loaded in index.html')
+for rel in sorted(scripts):
+    if not (ROOT / rel).is_file():
+        problems.append(f'[link] index.html loads missing file {rel}')
+
+# 2) 음성: manifest.js 의 파일이 있는지, 단문 음성 구간이 있는 단원은 manifest 에 있는지, 읽어봅시다 음성 파일이 있는지
+manifest_text = (ROOT / 'data' / 'manifest.js').read_text(encoding='utf-8')
+manifest = dict(re.findall(r'"([^"]+)"\s*:\s*"([^"]+)"', manifest_text))
+keys = {str(d['id']) for d in lessons.values()}
+for key, rel in manifest.items():
+    if not (ROOT / rel).is_file():
+        problems.append(f'[audio] manifest "{key}": file {rel} not found')
+    if key not in keys:
+        problems.append(f'[audio] manifest "{key}": no lesson with this key')
+for d in lessons.values():
+    key = str(d['id'])
+    if any(s.get('audio') for s in d['sentences']) and key not in manifest:
+        problems.append(f'[audio] {key}: sentences have audio ranges but manifest.js has no "{key}"')
+    for s in d['sentences']:  # 문장마다 다른 음성 파일을 쓰는 경우 (s.audioSrc)
+        if s.get('audioSrc') and not (ROOT / s['audioSrc']).is_file():
+            problems.append(f'[audio] {key}#{s["id"]}: audioSrc {s["audioSrc"]} not found')
+    rp_audio = d['reading_passage'].get('audio')
+    if rp_audio and not (ROOT / rp_audio).is_file():
+        problems.append(f'[audio] {key}/reading: file {rp_audio} not found')
+
+# audio/ 안에 있지만 어디에서도 쓰지 않는 파일 (공개 사이트 용량만 차지)
+used_audio = set(manifest.values())
+for d in lessons.values():
+    used_audio |= {s['audioSrc'] for s in d['sentences'] if s.get('audioSrc')}
+    if d['reading_passage'].get('audio'):
+        used_audio.add(d['reading_passage']['audio'])
+for f in sorted((ROOT / 'audio').glob('*')):
+    rel = f.relative_to(ROOT).as_posix()
+    if f.is_file() and rel not in used_audio:
+        problems.append(f'[audio] {rel} is not used by any lesson')
+
+# 3) since / updatedIn 번호가 changelog.js 에 있는 업데이트 번호인지
+changelog_text = (ROOT / 'data' / 'changelog.js').read_text(encoding='utf-8')
+versions = {int(v) for v in re.findall(r'\bid:\s*(\d+)', changelog_text)}
+
+
+def check_versions(where, node):
+    if isinstance(node, dict):
+        for fld in ('since', 'updatedIn'):
+            v = node.get(fld)
+            if v is not None and v not in versions:
+                problems.append(f'[version] {where}: {fld}={v} not in changelog.js ids {sorted(versions)}')
+        for v in node.values():
+            check_versions(where, v)
+    elif isinstance(node, list):
+        for v in node:
+            check_versions(where, v)
+
+
+for d in lessons.values():
+    check_versions(str(d['id']), d)
 
 for p in problems:
     print(p)

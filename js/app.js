@@ -19,19 +19,31 @@
     let filteredIndices = [];
     let audioTimer = null;
 
-    // --- User & Student Profile System ---
+    // --- 학습자 구분 (이 기기 안에서만) ---
+    // 이름만으로 학습자를 나눠 암기 기록을 따로 저장한다. 비밀번호·서버 없음, 다른 기기와 연결되지 않음.
+    // 저장: daisuki_users_list = { 이름: { name, createdAt } }, daisuki_active_user = 현재 이름
     let currentUserName = '';
     let currentUserId = '';
 
+    function loadUsers() {
+      try { return JSON.parse(localStorage.getItem('daisuki_users_list') || '{}') || {}; } catch (e) { return {}; }
+    }
+    function saveUsers(users) {
+      try { localStorage.setItem('daisuki_users_list', JSON.stringify(users)); } catch (e) {}
+    }
+
     function initUserSystem() {
+      const users = loadUsers();
+      // 예전 버전에서 저장한 비밀번호 값은 더 이상 쓰지 않으므로 지운다 (이름·기록은 그대로)
+      if (Object.values(users).some(u => u && 'passHash' in u)) {
+        Object.values(users).forEach(u => { if (u) delete u.passHash; });
+        saveUsers(users);
+      }
       try {
         const activeUser = localStorage.getItem('daisuki_active_user');
-        if (activeUser) {
-          const users = JSON.parse(localStorage.getItem('daisuki_users_list') || '{}');
-          if (users[activeUser]) {
-            currentUserName = users[activeUser].name;
-            currentUserId = activeUser;
-          }
+        if (activeUser && users[activeUser]) {
+          currentUserName = users[activeUser].name;
+          currentUserId = activeUser;
         }
       } catch (e) {}
       updateUserUI();
@@ -45,15 +57,15 @@
       const sheetNameInput = document.getElementById('studentNameInput');
 
       if (currentUserName) {
-        if (portalUserNameText) portalUserNameText.textContent = `${currentUserName} 님 (설정)`;
+        if (portalUserNameText) portalUserNameText.textContent = `${currentUserName} 님 (학습자 변경)`;
         if (workspaceUserNameText) workspaceUserNameText.textContent = `👤 ${currentUserName} 님`;
-        if (modalCurrentUserName) modalCurrentUserName.textContent = `${currentUserName} (로그인 중)`;
+        if (modalCurrentUserName) modalCurrentUserName.textContent = currentUserName;
         if (modalLogoutBtn) modalLogoutBtn.classList.remove('hidden');
         if (sheetNameInput) sheetNameInput.value = currentUserName;
       } else {
-        if (portalUserNameText) portalUserNameText.textContent = `사용자 로그인 / 이름·비번 설정`;
-        if (workspaceUserNameText) workspaceUserNameText.textContent = `👤 사용자 로그인`;
-        if (modalCurrentUserName) modalCurrentUserName.textContent = `게스트 (비로그인)`;
+        if (portalUserNameText) portalUserNameText.textContent = `학습자 선택 (이름)`;
+        if (workspaceUserNameText) workspaceUserNameText.textContent = `👤 학습자 선택`;
+        if (modalCurrentUserName) modalCurrentUserName.textContent = `게스트 (이름 없음)`;
         if (modalLogoutBtn) modalLogoutBtn.classList.add('hidden');
       }
       renderQuickUserList();
@@ -63,83 +75,44 @@
       const listDiv = document.getElementById('quickUserList');
       if (!listDiv) return;
       listDiv.innerHTML = '';
-      try {
-        const users = JSON.parse(localStorage.getItem('daisuki_users_list') || '{}');
-        const userKeys = Object.keys(users);
-        if (userKeys.length === 0) {
-          listDiv.innerHTML = '<span class="text-xs text-slate-400">등록된 학생이 없습니다. 아래에서 새 학생을 등록하세요.</span>';
-          return;
-        }
-        userKeys.forEach(name => {
-          const btn = document.createElement('button');
-          btn.className = `px-2.5 py-1 rounded-lg text-xs font-bold border transition ${
-            name === currentUserName ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-slate-50 hover:bg-indigo-50 text-slate-700 border-slate-200'
-          }`;
-          btn.textContent = name;
-          btn.onclick = () => {
-            document.getElementById('modalInputName').value = name;
-            document.getElementById('modalInputPass').focus();
-          };
-          listDiv.appendChild(btn);
-        });
-      } catch (e) {}
+      const userKeys = Object.keys(loadUsers());
+      if (userKeys.length === 0) {
+        listDiv.innerHTML = '<span class="text-xs text-slate-400">아직 저장된 이름이 없습니다. 아래에 이름을 입력하세요.</span>';
+        return;
+      }
+      userKeys.forEach(name => {
+        const btn = document.createElement('button');
+        btn.className = `px-2.5 py-1 rounded-lg text-xs font-bold border transition ${
+          name === currentUserName ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-slate-50 hover:bg-indigo-50 text-slate-700 border-slate-200'
+        }`;
+        btn.textContent = name;
+        btn.onclick = () => selectUser(name);
+        listDiv.appendChild(btn);
+      });
     }
 
-    function handleUserLoginOrRegister(isRegister) {
-      const nameInput = document.getElementById('modalInputName');
-      const passInput = document.getElementById('modalInputPass');
-      const name = (nameInput.value || '').trim();
-      const pass = (passInput.value || '').trim();
-
+    // 이름으로 학습자 전환 (없는 이름이면 새로 추가)
+    function selectUser(rawName) {
+      const name = (rawName || '').trim();
       if (!name) {
-        showToast('이름(학생명)을 입력해 주세요.', '⚠️');
+        showToast('이름을 입력해 주세요.', '⚠️');
         return;
       }
-      if (!pass || pass.length < 3) {
-        showToast('비밀번호는 3자리 이상 입력해 주세요.', '⚠️');
-        return;
+      const users = loadUsers();
+      const isNew = !users[name];
+      if (isNew) {
+        users[name] = { name, createdAt: new Date().toISOString() };
+        saveUsers(users);
       }
-
-      let users = {};
-      try {
-        users = JSON.parse(localStorage.getItem('daisuki_users_list') || '{}');
-      } catch (e) {
-        users = {};
-      }
-
-      const passHash = btoa(encodeURIComponent(pass));
-
-      if (isRegister) {
-        if (users[name]) {
-          showToast('이미 등록된 이름입니다. 기존 학생 로그인을 이용해 주세요.', '⚠️');
-          return;
-        }
-        users[name] = { name, passHash, createdAt: new Date().toISOString() };
-        localStorage.setItem('daisuki_users_list', JSON.stringify(users));
-        localStorage.setItem('daisuki_active_user', name);
-        currentUserName = name;
-        currentUserId = name;
-        updateUserUI();
-        loadSavedLearned(currentLesson);
-        closeUserModal();
-        showToast(`새 학생 [${name}] 님으로 등록 및 로그인되었습니다!`, '🎉');
-      } else {
-        if (!users[name]) {
-          showToast('등록되지 않은 학생 이름입니다. "새 학생 등록" 탭에서 등록해 주세요.', '⚠️');
-          return;
-        }
-        if (users[name].passHash !== passHash) {
-          showToast('비밀번호가 올바르지 않습니다.', '❌');
-          return;
-        }
-        localStorage.setItem('daisuki_active_user', name);
-        currentUserName = name;
-        currentUserId = name;
-        updateUserUI();
-        loadSavedLearned(currentLesson);
-        closeUserModal();
-        showToast(`${name} 님으로 로그인되었습니다!`, '✅');
-      }
+      try { localStorage.setItem('daisuki_active_user', name); } catch (e) {}
+      currentUserName = name;
+      currentUserId = name;
+      const nameInput = document.getElementById('modalInputName');
+      if (nameInput) nameInput.value = '';
+      updateUserUI();
+      loadSavedLearned(currentLesson);
+      closeUserModal();
+      showToast(isNew ? `[${name}] 님 기록을 새로 시작합니다.` : `${name} 님으로 전환했습니다.`, isNew ? '🎉' : '✅');
     }
 
     function logoutUser() {
@@ -151,7 +124,7 @@
       updateUserUI();
       loadSavedLearned(currentLesson);
       closeUserModal();
-      showToast('로그아웃되어 게스트 모드로 전환되었습니다.', 'ℹ️');
+      showToast('게스트로 전환했습니다. (이름별 기록은 그대로 남아 있습니다)', 'ℹ️');
     }
 
     function openUserModal() {
@@ -399,19 +372,19 @@
       // Update Grammar HTML
       document.getElementById('grammarContentBox').innerHTML = APP_DATA.grammarHtml;
 
-      // Select initial tab (default to tab-conjugation for special topics if specified, else tab-sentences)
-      const targetTabId = initialTab || (isSpecial ? 'tab-conjugation' : 'tab-sentences');
+      // 처음 열 탭: 지정이 없으면 단원은 단어 탭(학습 순서의 첫 탭), 특강은 활용 연습실
+      const targetTabId = initialTab || (isSpecial ? 'tab-conjugation' : 'tab-words');
       document.querySelectorAll('.nav-tab').forEach(t => {
         t.classList.remove('active', 'border-indigo-600', 'text-indigo-600');
         t.classList.add('border-transparent', 'text-slate-500');
       });
-      const activeTabBtn = document.querySelector(`.nav-tab[data-tab="${targetTabId}"]`) || document.querySelector('.nav-tab[data-tab="tab-sentences"]');
+      const activeTabBtn = document.querySelector(`.nav-tab[data-tab="${targetTabId}"]`) || document.querySelector('.nav-tab[data-tab="tab-words"]');
       if (activeTabBtn) {
         activeTabBtn.classList.add('active', 'border-indigo-600', 'text-indigo-600');
         activeTabBtn.classList.remove('border-transparent', 'text-slate-500');
       }
       document.querySelectorAll('.tab-pane').forEach(p => p.classList.add('hidden'));
-      const targetPane = document.getElementById(targetTabId) || document.getElementById('tab-sentences');
+      const targetPane = document.getElementById(targetTabId) || document.getElementById('tab-words');
       if (targetPane) targetPane.classList.remove('hidden');
 
       // Reset Flow Step to 1
@@ -489,7 +462,9 @@
       document.getElementById('learnCheckIcon').textContent = isLearned ? '✅' : '⚪';
       document.getElementById('learnCheckText').textContent = isLearned ? '암기 완료!' : '암기 체크';
 
-      if (autoPlayEnabled) {
+      // 단문 탭이 보일 때만 자동 재생 (단원을 열면 단어 탭이 먼저 나오므로 뒤에서 소리가 나지 않게)
+      const sentencePane = document.getElementById('tab-sentences');
+      if (autoPlayEnabled && sentencePane && !sentencePane.classList.contains('hidden')) {
         playSentenceAudio(actualIdx);
       }
     }
@@ -1829,26 +1804,9 @@
       document.getElementById('closeUserModalBtn').onclick = closeUserModal;
       document.getElementById('modalLogoutBtn').onclick = logoutUser;
 
-      let isRegisterTab = false;
-      const tabLogin = document.getElementById('userTabLogin');
-      const tabReg = document.getElementById('userTabRegister');
-      const submitBtn = document.getElementById('modalSubmitUserBtn');
-
-      tabLogin.onclick = () => {
-        isRegisterTab = false;
-        tabLogin.className = 'flex-1 py-2.5 text-center border-b-2 border-indigo-600 text-indigo-600 font-bold';
-        tabReg.className = 'flex-1 py-2.5 text-center border-b-2 border-transparent text-slate-400 hover:text-slate-600';
-        submitBtn.textContent = '로그인하기';
-      };
-
-      tabReg.onclick = () => {
-        isRegisterTab = true;
-        tabReg.className = 'flex-1 py-2.5 text-center border-b-2 border-indigo-600 text-indigo-600 font-bold';
-        tabLogin.className = 'flex-1 py-2.5 text-center border-b-2 border-transparent text-slate-400 hover:text-slate-600';
-        submitBtn.textContent = '신규 학생 등록 및 시작';
-      };
-
-      submitBtn.onclick = () => handleUserLoginOrRegister(isRegisterTab);
+      const nameInputEl = document.getElementById('modalInputName');
+      document.getElementById('modalSubmitUserBtn').onclick = () => selectUser(nameInputEl.value);
+      nameInputEl.onkeydown = (e) => { if (e.key === 'Enter') selectUser(nameInputEl.value); };
 
       // Worksheet name input sync
       const sheetNameInput = document.getElementById('studentNameInput');
