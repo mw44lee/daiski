@@ -10,6 +10,7 @@
 
 Usage: python -I tools/build_content.py
 """
+import json
 import sys
 from pathlib import Path
 
@@ -46,11 +47,30 @@ VERSION = 6  # 이번 업데이트 번호 (하 5과, data/changelog.js 와 맞�
 from content_special import build_noun, build_date, VERB_TE_SENTENCES, VERB_TE_GRAMMAR_HTML, SPECIAL_FURIGANA  # noqa: E402
 
 D = ROOT / 'data'
+# 원본: tools/source/ (JSON). data/ 는 이 스크립트가 처음부터 다시 만드는 결과물이다.
+#   tools/source/lessons/s12~s15.json  상 12~15과 (예전 단일 HTML에서 옮긴 단원)
+#   tools/source/special/*.json        동사·い형용사·な형용사·숫자·가족·조수사·위치 명사 특강의 기본 내용
+#   tools/source/furigana.json         후리가나 사전 기본 목록 (아래 *_FURIGANA 가 더해짐)
+#   tools/source/changelog.js          업데이트 기록 (그대로 data/changelog.js 로 복사)
+SRC = ROOT / 'tools' / 'source'
+
+
+def load_src(rel):
+    return json.loads((SRC / rel).read_text(encoding='utf-8'))
+
+
+(D / 'lessons').mkdir(parents=True, exist_ok=True)
+(D / 'special').mkdir(parents=True, exist_ok=True)
+
+# 원본 그대로 쓰는 파일
+for _m in ('counter', 'location'):
+    save_data(D / 'special' / f'{_m}.js', 'LESSONS_DB', _m, load_src(f'special/{_m}.json'))
+(D / 'changelog.js').write_text((SRC / 'changelog.js').read_text(encoding='utf-8'), encoding='utf-8')
 
 # ------------------------------------------------------------------ 상권 labels
 for n in (12, 13, 14, 15):
     p = D / 'lessons' / f's{n}.js'
-    d = load_data(p)
+    d = load_src(f'lessons/s{n}.json')
     d['label'] = f'{n}(상)'
     d['book'] = '상'
     d['lessonNo'] = n
@@ -223,7 +243,7 @@ def make_verb(dict_, hira, kr, kbase, cat):
 
 
 verb_p = D / 'special' / 'verb.js'
-verb = load_data(verb_p)
+verb = load_src('special/verb.json')
 existing = {i['dict'] for i in verb['conjugationItems']}
 for v in NEW_VERBS:
     if v[0] not in existing:
@@ -421,7 +441,7 @@ def regen_adj(item, primary, kind):
 
 
 iadj_p = D / 'special' / 'iadj.js'
-iadj = load_data(iadj_p)
+iadj = load_src('special/iadj.json')
 COLOR_ADJ = [('青い', 'あおい', '파랗다', ('ブラウス', '블라우스')), ('赤い', 'あかい', '빨갛다', ('靴', '구두'))]
 have_adj = {i['dict'] for i in iadj['conjugationItems']}
 for dict_, hira, kr, (noun, noun_kr) in COLOR_ADJ:
@@ -505,7 +525,7 @@ iadj['updatedIn'] = V9
 save_data(iadj_p, 'LESSONS_DB', 'iadj', iadj)
 
 naadj_p = D / 'special' / 'naadj.js'
-naadj = load_data(naadj_p)
+naadj = load_src('special/naadj.json')
 have_na = {i['dict'] for i in naadj['conjugationItems']}
 for dict_, hira, kr, (noun, noun_h, noun_kr) in SS.NAADJ_NEW:
     if dict_ in have_na:
@@ -583,7 +603,7 @@ _date['updatedIn'] = V7
 save_data(D / 'special' / 'date.js', 'LESSONS_DB', 'date', _date)
 save_data(D / 'special' / 'kosoado.js', 'LESSONS_DB', 'kosoado', SS.build_kosoado())
 # 숫자 특강: 가격·시각 표현
-_num = load_data(D / 'special' / 'number.js')
+_num = load_src('special/number.json')
 _num['conjugationItems'] = [i for i in _num['conjugationItems'] if i['cat'] not in {x['cat'] for x in SS.NUMBER_EXTRA}]
 _num['conjugationItems'] += copy.deepcopy(SS.NUMBER_EXTRA)
 _wk = {w['kanji'] for w in _num['words']}
@@ -592,7 +612,7 @@ _num['words'] += [{'kr': f['kr'], 'hira': f['hira'], 'kanji': f['ja'], 'category
 _num['updatedIn'] = V7
 save_data(D / 'special' / 'number.js', 'LESSONS_DB', 'number', _num)
 # 가족 특강: 11과 어휘
-_fam = load_data(D / 'special' / 'family.js')
+_fam = load_src('special/family.json')
 _fk = {w['hira'] for w in _fam['words']}
 _fam['words'] += [{'kr': kr, 'hira': h, 'kanji': k, 'category': '가족 관련 (상 11과)'} for kr, h, k in SS.FAMILY_WORDS if h not in _fk]
 _fam['updatedIn'] = V7
@@ -671,7 +691,7 @@ for n, (summary, points) in CARDS_12_15.items():
 
 # ------------------------------------------------------------------ furigana map
 fp = D / 'furigana.js'
-furi = load_data(fp)
+furi = load_src('furigana.json')
 keys = {k for k, _ in furi}
 FURIGANA_FIXES = [  # 기존 맵이 잘못 읽던 경우를 더 긴 키로 바로잡음 (긴 키가 먼저 적용됨)
     ('中国', 'ちゅうごく'), ('電話します', 'でんわします'), ('主人公', 'しゅじんこう'), ('何ですか', 'なんですか'),

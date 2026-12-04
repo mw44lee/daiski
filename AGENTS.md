@@ -9,12 +9,12 @@
 ## 명령
 ```powershell
 python -I tools/serve.py          # http://localhost:8791 (python -m http.server는 음성 구간 이동이 안 됨)
-python -I tools/build_content.py  # tools/content_*.py → data/*.js 생성 (여러 번 실행해도 결과 같음)
+python -I tools/build_content.py  # tools/content_*.py·tools/source/ → data/ 생성 (여러 번 실행해도 결과 같음)
 python -I tools/validate.py       # 데이터·index.html 연결·음성 파일·업데이트 번호 검사 — 데이터를 바꾸면 반드시 실행
 ```
 
 ## 규칙
-- `data/*.js`는 스크립트가 만든다. 내용은 `tools/content_*.py`를 고친 뒤 `build_content.py`로 다시 만든다. 예외로 상 12~15과와 일부 특강은 데이터 파일 자체가 원본이다 (어느 파일인지는 `README.md` "데이터 수정 방법").
+- `data/`는 전부 결과물이다. 직접 고치지 않는다. 내용은 `tools/content_*.py` 또는 `tools/source/`(상 12~15과·일부 특강 기본 내용·후리가나 기본 목록·업데이트 기록)를 고친 뒤 `build_content.py`로 다시 만든다 (어느 파일인지는 `README.md` "데이터 수정 방법").
 - 새 단원 추가·업데이트 기록(NEW 표시) 절차는 `README.md`를 따른다. 단원·특강 목록은 `tools/registry.py` 한 곳이다 (`data/manifest.js`와 `index.html` 데이터 스크립트 줄은 `build_content.py`가 만들므로 직접 고치지 않는다).
 - **공개 저장소다.** main에 push하면 바로 공개 사이트에 반영되므로, push는 대표가 화면을 확인하고 요청할 때만 한다.
 - 교재 본문·음성은 교재·학원 저작물이다. `materials/`의 원본을 저장소에 넣지 않는다.

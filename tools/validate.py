@@ -162,6 +162,15 @@ for k, _ in registry.SPECIALS:
     if not by_key.get(k, {}).get('card'):
         problems.append(f'[registry] special {k} has no card (tools/registry.py SPECIAL_CARDS)')
 
+# 7) 원본(tools/source)을 그대로 복사하는 파일이 data/ 와 같은지 — 다르면 data/ 를 직접 고쳤거나 build_content.py 를 안 돌린 것
+import json  # noqa: E402
+SRC = ROOT / 'tools' / 'source'
+if (SRC / 'changelog.js').read_text(encoding='utf-8') != changelog_text:
+    problems.append('[source] data/changelog.js differs from tools/source/changelog.js — build_content.py 를 다시 실행')
+for m in ('counter', 'location'):
+    if json.loads((SRC / 'special' / f'{m}.json').read_text(encoding='utf-8')) != {k: v for k, v in by_key.get(m, {}).items() if k != 'card'}:
+        problems.append(f'[source] data/special/{m}.js differs from tools/source/special/{m}.json — build_content.py 를 다시 실행')
+
 for p in problems:
     print(p)
 print(f'{len(problems)} problem(s) in {len(files)} files')

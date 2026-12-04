@@ -37,13 +37,14 @@ python -I tools/serve.py
 | `index.html` | 화면 마크업 (포털, 학습 탭). 데이터 `<script>` 줄(DATA SCRIPTS 표시 사이)은 스크립트가 만듦 |
 | `js/app.js` | 앱 로직 (퀴즈, 타이핑, 모의고사, 녹음 과제, 포털 카드 등) |
 | `data/manifest.js` | 단원 키 → 단문 음성 파일 (스크립트가 만듦) |
-| `data/changelog.js` | 업데이트 기록 (NEW·UPDATE 표시 기준) |
+| `data/changelog.js` | 업데이트 기록 (NEW·UPDATE 표시 기준, `tools/source/changelog.js`를 복사) |
 | `data/furigana.js` | 후리가나 사전 (긴 단어부터 적용, 스크립트가 생성) |
 | `data/lessons/s01.js` ~ `s15.js` | (상) 1~15과 — 단원 키 `"1"` ~ `"15"` |
 | `data/lessons/h01.js` ~ `h08.js` | (하) 1~8과 — 단원 키 `"h1"` ~ `"h8"` |
 | `data/special/*.js` | 특강 10개 — 키 `verb` `iadj` `naadj` `noun` `counter` `number` `date` `family` `location` `kosoado` |
 | `audio/` | 음성 (단원별 MP3/M4A 1개, 문장마다 `[시작초, 끝초]` 구간 재생 · `*_reading.mp3`는 읽어봅시다 음성) |
 | `tools/` | 데이터 생성·검증 스크립트, 로컬 서버 |
+| `tools/source/` | 스크립트가 아닌 데이터 원본 (상 12~15과, 일부 특강 기본 내용, 후리가나 기본 목록, 업데이트 기록) |
 | `materials/` | 원본 PDF·음성 (git 제외) |
 | `legacy/` | 분리 전 단일 HTML (git 제외) |
 
@@ -51,7 +52,7 @@ python -I tools/serve.py
 
 ## 데이터 수정 방법
 
-`data/*.js`는 `window.LESSONS_DB["키"] = { ...JSON... };` 형태이고, **스크립트가 만듭니다.** 직접 고치지 말고 아래 원본을 고친 뒤 다시 생성합니다.
+`data/`는 전부 **결과물**입니다. `window.LESSONS_DB["키"] = { ...JSON... };` 형태이고 `build_content.py`가 매번 원본에서 처음부터 다시 만들므로, 직접 고치면 다음 생성 때 사라집니다. 아래 원본을 고친 뒤 다시 생성합니다.
 
 ```bash
 python -I tools/build_content.py   # data/*.js 다시 만들기 (여러 번 실행해도 결과 같음)
@@ -67,13 +68,14 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 | 명사·날짜 특강, 동사 て형 예문 | `tools/content_special.py` |
 | 동사·형용사 활용 규칙, 한국어 해석 | `tools/jp.py`, `ko.py`, `te2.py`, `ta.py`, `tari.py`, `kanou.py`, `nai.py` |
 | **단원·특강 목록** (키·데이터 파일·음성 파일·순서), 특강 카드 내용 | `tools/registry.py` → `manifest.js`·`index.html` 스크립트 줄·특강 `card` 생성 |
-| 특강에 새 동사·형용사·활용형 추가, 후리가나 수정 | `tools/build_content.py` |
+| 특강에 새 동사·형용사·활용형 추가, 후리가나 추가 | `tools/build_content.py` |
+| (상) 12~15과 | `tools/source/lessons/s12.json` ~ `s15.json` |
+| 동사·い형용사·な형용사·숫자·가족·조수사·위치 명사 특강의 기본 내용 | `tools/source/special/*.json` |
+| 후리가나 기본 목록 | `tools/source/furigana.json` |
+| 업데이트 기록 | `tools/source/changelog.js` |
 
-> 주의: 아래 파일은 별도 원본 스크립트가 없어 **기존 `data/*.js` 자체가 원본**입니다.
-> - (상) 12~15과, 동사·い형용사·な형용사·숫자·가족 특강: `build_content.py`가 읽어서 활용형·해석·어휘를 보강한 뒤 다시 저장
-> - 조수사·위치 명사 특강: 스크립트가 고치지 않음 (상권 단원이 일부를 가져다 씀)
->
-> 이 부분의 기본 내용을 바꿀 때만 데이터 파일을 직접 고치고, 고친 뒤 반드시 `build_content.py` → `validate.py`를 실행합니다.
+> `tools/source/*.json`은 예전에 데이터 파일 자체가 원본이던 부분을 옮겨 둔 것입니다. `build_content.py`가 이것을 읽어 활용형·해석·어휘·연결 버튼·특강 카드를 더한 뒤 `data/`에 저장합니다 (조수사·위치 명사 특강과 업데이트 기록은 그대로 복사).
+> 그래서 `tools/source/`에는 스크립트가 붙이는 항목(`practiceLinks`, `card`, `fromLesson`, 상권 `label`·`book`·`lessonNo`)이 없습니다.
 
 `validate.py`가 검사하는 것:
 
@@ -88,6 +90,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 | `[range]` | 동사 특강의 배운 단원 표시(`fromLesson`)가 실제 단원 키인지 |
 | `[registry]` | `tools/registry.py` 목록과 실제 데이터 파일·키·음성 목록·특강 카드가 맞는지 |
 | `[version]` | 데이터의 `since`·`updatedIn` 번호가 `changelog.js`에 있는 업데이트 번호인지 |
+| `[source]` | `data/`의 업데이트 기록·조수사·위치 명사 특강이 `tools/source/`와 같은지 (다르면 `data/`를 직접 고쳤거나 생성을 안 한 것) |
 
 ### 기타 도구
 
@@ -100,7 +103,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 
 ## 업데이트 기록과 NEW 표시
 
-1. `data/changelog.js` 맨 위에 새 항목을 넣습니다. `id`는 직전 번호 + 1.
+1. `tools/source/changelog.js` 맨 위에 새 항목을 넣습니다. `id`는 직전 번호 + 1. (`build_content.py`가 `data/changelog.js`로 복사)
 2. 새 단원 스크립트의 `VERSION`(→ 데이터의 `since`)을 같은 번호로 맞춥니다. 기존 단원·특강을 보강했다면 그 데이터의 `updatedIn`을 같은 번호로 둡니다.
 3. 학습자가 포털에서 "확인했어요"를 누르면 그 번호까지는 표시가 사라집니다. 처음 방문한 기기는 가장 최근 업데이트만 NEW로 보입니다.
 
@@ -122,7 +125,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
    - 특강에 새 동사·활용형을 넣는다면 같은 파일의 동사·형용사 부분에 추가
    - 동사 특강의 배운 단원 표시(`fromLesson`)는 단원 단어장·활용 연습을 보고 자동으로 붙습니다. 새 동사가 단어장에 없으면 상 12과로 잡히니 단어장에 넣어 둡니다
    - 맨 아래 `PRACTICE_LINKS`에 `'h9': [('verb', '활용형 묶음 이름'), ...]` 한 줄 추가 (단원 활용·문법 탭의 "특강에서 더 연습하기" 버튼)
-6. **업데이트 기록**: 위 "업데이트 기록과 NEW 표시" 순서대로 `changelog.js`와 `VERSION`을 맞춥니다.
+6. **업데이트 기록**: 위 "업데이트 기록과 NEW 표시" 순서대로 `tools/source/changelog.js`와 `VERSION`을 맞춥니다.
 7. **확인**: `build_content.py` → `validate.py`(0 problem) → `serve.py`로 화면에서 카드·단문 음성·탭을 확인합니다.
 
 ## GitHub Pages 배포
