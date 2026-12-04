@@ -18,7 +18,7 @@ python -I tools/serve.py
 ## 화면 구성
 
 - **포털(첫 화면)**: 다이스키 (상) · 다이스키 (하) · 단원별 특강 3개 묶음 중 하나를 골라 단원 카드를 봅니다.
-  상·하권 카드와 こそあど 특강 카드는 데이터(`card` 등)로 자동 생성되고, 나머지 특강 9개 카드는 `index.html`에 직접 들어 있습니다.
+  모든 카드는 데이터로 자동 생성됩니다: 상·하권 카드는 단원 데이터의 `card`, 특강 카드 10개는 `tools/registry.py`의 `SPECIAL_CARDS`(こそあど는 `content_sang_special.py`).
 - **학습 화면**: 단원마다 같은 6개 탭을 학습 순서로 배치 — 단어 · 문법 · 단문 표현(4단계) · 활용 연습실 · 숙제(읽어봅시다 쓰기·녹음) · 모의고사.
   단원은 단어 탭으로, 특강은 활용 연습실 탭으로 열립니다. 단원의 활용·문법 탭 위에는 관련 특강으로 가는 "특강에서 더 연습하기" 버튼이 있고(활용형 묶음이 미리 선택됨), 특강에서 "단원으로 돌아가기"로 돌아옵니다.
   동사 특강에는 "📚 배운 범위"(예: 7(하)까지 배운 것) 선택이 있어, 그 단원까지 나온 동사·활용형만 연습합니다. 선택은 기기에 저장되고, 단원에서 연결 버튼으로 들어오면 그 단원으로 맞춰집니다. 단문 음성 자동 재생은 단문 탭이 보일 때만 됩니다.
@@ -34,9 +34,9 @@ python -I tools/serve.py
 
 | 경로 | 내용 |
 | --- | --- |
-| `index.html` | 화면 마크업 (포털, 학습 탭), 데이터 파일 `<script>` 목록 |
+| `index.html` | 화면 마크업 (포털, 학습 탭). 데이터 `<script>` 줄(DATA SCRIPTS 표시 사이)은 스크립트가 만듦 |
 | `js/app.js` | 앱 로직 (퀴즈, 타이핑, 모의고사, 녹음 과제, 포털 카드 등) |
-| `data/manifest.js` | 단원 키 → 단문 음성 파일 |
+| `data/manifest.js` | 단원 키 → 단문 음성 파일 (스크립트가 만듦) |
 | `data/changelog.js` | 업데이트 기록 (NEW·UPDATE 표시 기준) |
 | `data/furigana.js` | 후리가나 사전 (긴 단어부터 적용, 스크립트가 생성) |
 | `data/lessons/s01.js` ~ `s15.js` | (상) 1~15과 — 단원 키 `"1"` ~ `"15"` |
@@ -66,6 +66,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 | こそあど 특강, 상권용 특강 보강 | `tools/content_sang_special.py` |
 | 명사·날짜 특강, 동사 て형 예문 | `tools/content_special.py` |
 | 동사·형용사 활용 규칙, 한국어 해석 | `tools/jp.py`, `ko.py`, `te2.py`, `ta.py`, `tari.py`, `kanou.py`, `nai.py` |
+| **단원·특강 목록** (키·데이터 파일·음성 파일·순서), 특강 카드 내용 | `tools/registry.py` → `manifest.js`·`index.html` 스크립트 줄·특강 `card` 생성 |
 | 특강에 새 동사·형용사·활용형 추가, 후리가나 수정 | `tools/build_content.py` |
 
 > 주의: 아래 파일은 별도 원본 스크립트가 없어 **기존 `data/*.js` 자체가 원본**입니다.
@@ -85,6 +86,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 | `[audio]` | `manifest.js`·문장별 `audioSrc`·읽어봅시다 음성 파일이 있는지, 음성 구간이 있는 단원이 `manifest.js`에 있는지, `audio/`에 안 쓰는 파일이 있는지 |
 | `[practice]` | 단원의 "특강에서 더 연습하기" 연결(`practiceLinks`)이 있는 특강과 활용형 묶음을 가리키는지 |
 | `[range]` | 동사 특강의 배운 단원 표시(`fromLesson`)가 실제 단원 키인지 |
+| `[registry]` | `tools/registry.py` 목록과 실제 데이터 파일·키·음성 목록·특강 카드가 맞는지 |
 | `[version]` | 데이터의 `since`·`updatedIn` 번호가 `changelog.js`에 있는 업데이트 번호인지 |
 
 ### 기타 도구
@@ -109,17 +111,17 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
    python -I tools/split_silence.py "materials/하9과.wav"
    ```
 2. **음성 파일**: MP3로 변환해 `audio/h09.mp3`로 저장합니다 (읽어봅시다 음성이 따로 있으면 `audio/h09_reading.mp3`).
-   `data/manifest.js`에 `"h9": "audio/h09.mp3"`를 추가합니다.
-3. **내용 스크립트**: `tools/content_h8.py`를 복사해 `tools/content_h9.py`를 만들고 단문·단어·문법·활용·읽어봅시다·`FURIGANA`를 채웁니다.
+3. **목록에 한 줄**: `tools/registry.py`의 `LESSONS`에 `('h9', 'data/lessons/h09.js', 'audio/h09.mp3'),`를 h8 다음에 추가합니다.
+   음성 목록(`manifest.js`)과 `index.html` 스크립트 줄은 `build_content.py`가 자동으로 만듭니다.
+4. **내용 스크립트**: `tools/content_h8.py`를 복사해 `tools/content_h9.py`를 만들고 단문·단어·문법·활용·읽어봅시다·`FURIGANA`를 채웁니다.
    `build_h9()`가 `id: 'h9'`, `label: '9(하)'`, `book: '하'`, `lessonNo: 9`, `since: VERSION`, `card`를 돌려주면 포털 카드와 바로가기 버튼이 자동으로 생깁니다.
-4. **생성 스크립트 연결** (`tools/build_content.py`):
+5. **생성 스크립트 연결** (`tools/build_content.py`):
    - `from content_h9 import build_h9, FURIGANA as H9_FURIGANA` 추가
    - `save_data(D / 'lessons' / 'h09.js', 'LESSONS_DB', 'h9', build_h9())` 추가 (h08 줄 다음)
    - 후리가나를 합치는 줄(`... + H8_FURIGANA + ...`)에 `H9_FURIGANA` 추가
    - 특강에 새 동사·활용형을 넣는다면 같은 파일의 동사·형용사 부분에 추가
    - 동사 특강의 배운 단원 표시(`fromLesson`)는 단원 단어장·활용 연습을 보고 자동으로 붙습니다. 새 동사가 단어장에 없으면 상 12과로 잡히니 단어장에 넣어 둡니다
    - 맨 아래 `PRACTICE_LINKS`에 `'h9': [('verb', '활용형 묶음 이름'), ...]` 한 줄 추가 (단원 활용·문법 탭의 "특강에서 더 연습하기" 버튼)
-5. **화면 연결**: `index.html` 아래쪽 `<script src="data/lessons/h08.js"></script>` 다음 줄에 `<script src="data/lessons/h09.js"></script>`를 추가합니다.
 6. **업데이트 기록**: 위 "업데이트 기록과 NEW 표시" 순서대로 `changelog.js`와 `VERSION`을 맞춥니다.
 7. **확인**: `build_content.py` → `validate.py`(0 problem) → `serve.py`로 화면에서 카드·단문 음성·탭을 확인합니다.
 

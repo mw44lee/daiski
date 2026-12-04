@@ -2557,38 +2557,36 @@
           box.appendChild(el);
         });
       });
-      renderSpecialExtraCards();
+      renderSpecialCards();
       renderProgressMarks();
     }
 
-    // 특강 중 HTML에 손으로 만든 카드가 없는 것(예: こそあど)은 card 데이터로 카드 생성
-    function renderSpecialExtraCards() {
+    // 특강 카드: 모든 특강을 데이터(card: tools/registry.py · content_sang_special.py)로 만든다. 순서는 tools/registry.py 순서
+    function renderSpecialCards() {
       const grid = document.getElementById('specialCardsGrid');
       if (!grid) return;
-      grid.querySelectorAll('.special-extra-card').forEach(el => el.remove());
+      grid.innerHTML = '';
       Object.entries(LESSONS_DB).filter(([, d]) => d.isSpecial && d.card).forEach(([key, d]) => {
-        if (grid.querySelector(`button[onclick^="openLesson('${key}'"]`)) return;
         const c = d.card, accent = d.accent || 'indigo';
+        const points = (c.points || []).map(p => `<div>• ${p}</div>`).join('');
         const el = document.createElement('div');
-        el.className = `special-extra-card bg-white rounded-3xl p-5 border-2 border-${accent}-200 hover:border-${accent}-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group`;
+        el.dataset.lessonCard = key;
+        el.className = `bg-white rounded-3xl p-5 border-2 border-${accent}-200 hover:border-${accent}-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group`;
         el.innerHTML = `
           <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr ${d.theme} text-white font-extrabold text-xl flex items-center justify-center shadow-md">${d.icon}</span>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-${accent}-50 text-${accent}-800 border border-${accent}-200">${d.badge}</span>
+            <div class="flex items-center justify-between gap-2">
+              <span class="w-11 h-11 shrink-0 rounded-2xl bg-gradient-to-tr ${d.theme} text-white font-extrabold text-xl flex items-center justify-center shadow-md">${d.icon}</span>
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-${accent}-50 text-${accent}-800 border border-${accent}-200 text-right">${c.badge || d.badge}</span>
             </div>
-            <div><h3 class="text-lg font-extrabold text-slate-900 group-hover:text-${accent}-600 transition">${d.shortLabel} 익히기</h3>
-              <p class="text-xs text-slate-500 mt-0.5">${d.subtitle}</p></div>
-            <div class="p-3 bg-${accent}-50/60 rounded-2xl border border-${accent}-100 text-xs text-slate-700 space-y-1 font-jp">
-              ${(c.points || []).map(p => `<div>• ${p}</div>`).join('')}
-            </div>
+            <div><h3 class="text-lg font-extrabold text-slate-900 group-hover:text-${accent}-600 transition">${c.title || d.shortLabel + ' 익히기'}</h3>
+              <p class="text-xs text-slate-500 mt-0.5">${c.desc || d.subtitle}</p></div>
+            ${points ? `<div class="p-3 bg-${accent}-50/60 rounded-2xl border border-${accent}-100 text-xs text-slate-700 space-y-1 font-jp">${points}</div>` : ''}
           </div>
           <div class="grid grid-cols-2 gap-2 mt-4">
-            <button onclick="openLesson('${key}', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-${accent}-600 hover:bg-${accent}-700 text-white font-bold text-xs shadow-sm transition active:scale-95">🔄 활용 집중 연습</button>
-            <button onclick="openLesson('${key}', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">📖 문장·단어 학습</button>
+            <button onclick="openLesson('${key}', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-${accent}-600 hover:bg-${accent}-700 text-white font-bold text-xs shadow-sm transition active:scale-95">${c.btnConj || '🔄 활용 집중 연습'}</button>
+            <button onclick="openLesson('${key}', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">${c.btnSent || '📖 문장·단어 학습'}</button>
           </div>`;
-        const last = grid.lastElementChild;
-        grid.insertBefore(el, last && last.className.includes('lg:col-span') ? last : null);
+        grid.appendChild(el);
       });
     }
 

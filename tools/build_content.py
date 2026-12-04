@@ -748,4 +748,35 @@ for _it in _verb['conjugationItems']:
             _label_from[lk] = max(k or VERB_START, VERB_START, key=_rank.get)
         _f['fromLesson'] = _label_from[lk]
 save_data(verb_p, 'LESSONS_DB', 'verb', _verb)
+
+# ------------------------------------------------------------------ 단원·특강 목록(tools/registry.py) → 음성 목록 · index.html 스크립트 줄 · 특강 카드
+import json  # noqa: E402
+import re  # noqa: E402
+import registry  # noqa: E402
+
+_manifest = ['// 음성 파일 경로 (단원 key → 오디오 파일). 단문 sentences[].audio = [시작초, 끝초] 구간을 이 파일에서 재생한다.',
+             '// tools/registry.py 에서 tools/build_content.py 가 만든다 — 직접 고치지 말 것.',
+             'window.AUDIO_SOURCES = {']
+_entries = [(k, a) for k, _, a in registry.LESSONS if a]
+_manifest += [f'  {json.dumps(k)}: {json.dumps(a)}' + (',' if i < len(_entries) - 1 else '') for i, (k, a) in enumerate(_entries)]
+_manifest += ['};', '']
+(D / 'manifest.js').write_text('\n'.join(_manifest), encoding='utf-8')
+
+_html_p = ROOT / 'index.html'
+_html = _html_p.read_text(encoding='utf-8')
+_files = ['data/manifest.js', 'data/changelog.js', 'data/furigana.js'] + [f for _, f, _ in registry.LESSONS] + [f for _, f in registry.SPECIALS]
+_block = ('  <!-- DATA SCRIPTS: tools/registry.py 에서 tools/build_content.py 가 만든다 — 직접 고치지 말 것 -->\n'
+          + ''.join(f'  <script src="{f}"></script>\n' for f in _files)
+          + '  <!-- /DATA SCRIPTS -->\n')
+if '<!-- DATA SCRIPTS' in _html:
+    _html = re.sub(r'  <!-- DATA SCRIPTS.*?<!-- /DATA SCRIPTS -->\n', lambda m: _block, _html, flags=re.S)
+else:  # 처음 한 번: 손으로 적던 데이터 <script> 줄들을 표시 사이로 옮긴다
+    _html = re.sub(r'(  <script src="data/[^"]+"></script>\n)+', lambda m: _block, _html, count=1)
+_html_p.write_text(_html, encoding='utf-8')
+
+for _k, _f in registry.SPECIALS:
+    if _k in registry.SPECIAL_CARDS:
+        _sp = load_data(ROOT / _f)
+        _sp['card'] = registry.SPECIAL_CARDS[_k]
+        save_data(ROOT / _f, 'LESSONS_DB', _k, _sp)
 print('done')

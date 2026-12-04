@@ -143,6 +143,25 @@ for d in lessons.values():
             if 'fromLesson' in x and x['fromLesson'] not in by_key:
                 problems.append(f'[range] {d["id"]}:{it["dict"]}: fromLesson "{x["fromLesson"]}" is not a lesson key')
 
+# 6) 단원·특강 목록(tools/registry.py)이 실제 데이터 파일과 맞는지
+import registry  # noqa: E402
+reg = [(k, f) for k, f, _ in registry.LESSONS] + list(registry.SPECIALS)
+reg_files = {f for _, f in reg}
+for k, f in reg:
+    if not (ROOT / f).is_file():
+        problems.append(f'[registry] {k}: file {f} not found')
+    elif str(load_data(ROOT / f)['id']) != k:
+        problems.append(f'[registry] {k}: {f} has id "{load_data(ROOT / f)["id"]}"')
+for f in files:
+    if f.relative_to(ROOT).as_posix() not in reg_files:
+        problems.append(f'[registry] {f.relative_to(ROOT).as_posix()} is not listed in tools/registry.py')
+for k, _, a in registry.LESSONS:
+    if manifest.get(k) != a and not (a is None and k not in manifest):
+        problems.append(f'[registry] {k}: audio {a} differs from manifest.js ({manifest.get(k)}) — build_content.py 를 다시 실행')
+for k, _ in registry.SPECIALS:
+    if not by_key.get(k, {}).get('card'):
+        problems.append(f'[registry] special {k} has no card (tools/registry.py SPECIAL_CARDS)')
+
 for p in problems:
     print(p)
 print(f'{len(problems)} problem(s) in {len(files)} files')

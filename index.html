@@ -159,7 +159,7 @@
     </section>
 
     <!-- ======================================================== -->
-    <!-- NEW: 9 SPECIAL TOPIC & CONJUGATION MODULES (주제별 집중 마스터) -->
+    <!-- 단원별 특강 (주제별 집중 마스터) -->
     <!-- ======================================================== -->
     <div data-cat="special" class="space-y-5 hidden">
       <div class="flex flex-wrap items-center justify-between gap-2">
@@ -178,256 +178,8 @@
         </div>
       </div>
 
-      <!-- Special Module Cards Grid (data에만 있는 특강 카드는 js/app.js renderSpecialExtraCards 가 추가) -->
-      <div id="specialCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-
-        <!-- SPECIAL 1: 동사 활용 -->
-        <div class="bg-white rounded-3xl p-5 border-2 border-amber-200 hover:border-amber-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-amber-500 to-orange-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md">⚡</span>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200">ます형 8대 + て형 4대 응용</span>
-            </div>
-            <div>
-              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-amber-600 transition">일본어 동사 활용 익히기</h3>
-              <p class="text-xs text-slate-500 mt-0.5">3그룹(불규칙) • 2그룹(1단) • 1그룹(5단/예외1그룹) 구분 및 시제·희망·목적·청유·권유 변환</p>
-            </div>
-            <div class="p-3 bg-amber-50/60 rounded-2xl border border-amber-100 text-xs text-slate-700 space-y-1 font-jp">
-              <div>• <b>3그룹:</b> する➔します / 来(く)る➔来(き)ます</div>
-              <div>• <b>2그룹:</b> 食べる➔食べます / 見る➔見ます</div>
-              <div>• <b>1그룹:</b> 買う➔買います / ⚠️帰る➔帰ります</div>
-              <div>• <b>응용:</b> ~ます/ません/ました/たい/に行く/ましょう</div>
-              <div>• <b>て형:</b> 待って・飲んで・書いて・泳いで・⚠️行って / ~ています・~てください・~てから</div>
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-2 mt-4">
-            <button onclick="openLesson('verb', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              🔄 활용 집중 연습
-            </button>
-            <button onclick="openLesson('verb', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              📖 문장·단어 학습
-            </button>
-          </div>
-        </div>
-
-        <!-- SPECIAL 2: い형용사 -->
-        <div class="bg-white rounded-3xl p-5 border-2 border-sky-200 hover:border-sky-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-sky-500 to-blue-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md">✨</span>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-50 text-sky-800 border border-sky-200">이형용사 43선 & 6대 활용</span>
-            </div>
-            <div>
-              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-sky-600 transition">い형용사 (이형용사) 익히기</h3>
-              <p class="text-xs text-slate-500 mt-0.5">반의어 14쌍 • 계절·날씨 • 감정 어휘 및 명사수식·부정·과거·상태변화 완벽 훈련</p>
-            </div>
-            <div class="p-3 bg-sky-50/60 rounded-2xl border border-sky-100 text-xs text-slate-700 space-y-1 font-jp">
-              <div>• <b>반의어:</b> 高い↔安い/低い, 大きい↔小さい, 広い↔狭い</div>
-              <div>• <b>활용:</b> ~いです / ~くないです / ~かったです</div>
-              <div>• <b>변화:</b> ~くなります (⚠️ いい ➔ よくない・よかった)</div>
-              <div>• <b>て형:</b> おいしい ➔ おいし<b>くて</b> (⚠️ いい ➔ よくて)</div>
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-2 mt-4">
-            <button onclick="openLesson('iadj', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              🔄 활용 집중 연습
-            </button>
-            <button onclick="openLesson('iadj', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              📖 문장·단어 학습
-            </button>
-          </div>
-        </div>
-
-        <!-- SPECIAL 3: な형용사 -->
-        <div class="bg-white rounded-3xl p-5 border-2 border-pink-200 hover:border-pink-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-pink-500 to-rose-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md">🌸</span>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-pink-50 text-pink-800 border border-pink-200">나형용사 24선 & 명사수식</span>
-            </div>
-            <div>
-              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-pink-600 transition">な형용사 (나형용사) 익히기</h3>
-              <p class="text-xs text-slate-500 mt-0.5">상태·성품 • 취향·능력(好き/上手/得意) 어휘 및 ~な 명사수식·부정·과거·변화 훈련</p>
-            </div>
-            <div class="p-3 bg-pink-50/60 rounded-2xl border border-pink-100 text-xs text-slate-700 space-y-1 font-jp">
-              <div>• <b>명사수식:</b> 静かだ ➔ <b>静かな</b> 町 / ⚠️<b>綺麗な</b> 花</div>
-              <div>• <b>시제·부정:</b> ~です / ~ではありません / ~でした</div>
-              <div>• <b>취향·능력:</b> 日本語<b>が</b> 好きです・上手です・得意です</div>
-              <div>• <b>て형:</b> 便利だ ➔ 便利<b>で</b> / まじめで 親切です</div>
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-2 mt-4">
-            <button onclick="openLesson('naadj', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-pink-600 hover:bg-pink-700 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              🔄 활용 집중 연습
-            </button>
-            <button onclick="openLesson('naadj', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              📖 문장·단어 학습
-            </button>
-          </div>
-        </div>
-
-        <!-- SPECIAL: 명사 활용 익히기 -->
-        <div class="bg-white rounded-3xl p-5 border-2 border-lime-200 hover:border-lime-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-lime-500 to-green-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md">🏷️</span>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-lime-50 text-lime-800 border border-lime-200">명사 です형 & て형(で)</span>
-            </div>
-            <div>
-              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-lime-600 transition">명사 활용 익히기</h3>
-              <p class="text-xs text-slate-500 mt-0.5">명사 + です / ではありません / でした / ではありませんでした / で(연결·나열)</p>
-            </div>
-            <div class="p-3 bg-lime-50/60 rounded-2xl border border-lime-100 text-xs text-slate-700 space-y-1 font-jp">
-              <div>• <b>정중:</b> 学生です / 学生ではありません</div>
-              <div>• <b>과거:</b> 学生でした / 学生ではありませんでした</div>
-              <div>• <b>て형:</b> 私は 会社員<b>で</b>、木村さんは 医者です</div>
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-2 mt-4">
-            <button onclick="openLesson('noun', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-lime-600 hover:bg-lime-700 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              🔄 활용 집중 연습
-            </button>
-            <button onclick="openLesson('noun', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              📖 문장·단어 학습
-            </button>
-          </div>
-        </div>
-
-        <!-- SPECIAL 4: 조수사 -->
-        <div class="bg-white rounded-3xl p-5 border-2 border-emerald-200 hover:border-emerald-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-emerald-500 to-teal-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md">🔢</span>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">7대 조수사 1~10 완벽 정리</span>
-            </div>
-            <div>
-              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-emerald-600 transition">조수사 (수량·개수) 익히기</h3>
-              <p class="text-xs text-slate-500 mt-0.5">사람(人) • 물건(つ) • 동물(匹) • 잔(杯) • 긴물건(本) • 층(階) • 차/기계(台) 발음 및 활용</p>
-            </div>
-            <div class="p-3 bg-emerald-50/60 rounded-2xl border border-emerald-100 text-xs text-slate-700 space-y-1 font-jp">
-              <div>• <b>사람·개수:</b> ひとり・ふたり・よにん / ひとつ～とお</div>
-              <div>• <b>음운변화:</b> 1·6·8·10 반탁음(っぴ/っぱ/っぽ) & 3 탁음</div>
-              <div>• <b>문장활용:</b> りんごを 三つ 買います / ペンを 三本</div>
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-2 mt-4">
-            <button onclick="openLesson('counter', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              🔄 활용 집중 연습
-            </button>
-            <button onclick="openLesson('counter', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              📖 문장·단어 학습
-            </button>
-          </div>
-        </div>
-
-        <!-- SPECIAL 5: 숫자 및 시간 -->
-        <div class="bg-white rounded-3xl p-5 border-2 border-violet-200 hover:border-violet-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-violet-500 to-purple-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md">⏰</span>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-violet-50 text-violet-800 border border-violet-200">큰 숫자 예외 & 시·분 읽기</span>
-            </div>
-            <div>
-              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-violet-600 transition">숫자 및 시간 읽기 익히기</h3>
-              <p class="text-xs text-slate-500 mt-0.5">1~10,000 주의할 발음(300·600·800·3000·8000) 및 시간(時·分) 예외 발음 완벽 훈련</p>
-            </div>
-            <div class="p-3 bg-violet-50/60 rounded-2xl border border-violet-100 text-xs text-slate-700 space-y-1 font-jp">
-              <div>• <b>큰 숫자:</b> 300(さんびゃく)・600(ろっぴゃく)・800(はっぴゃく)</div>
-              <div>• <b>천·만:</b> 3000(さんぜん)・8000(はっせん)・10000(いちまん)</div>
-              <div>• <b>시·분:</b> 4時(よじ)・7時(しちじ)・9時(くじ) / ふん・ぷん</div>
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-2 mt-4">
-            <button onclick="openLesson('number', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-violet-600 hover:bg-violet-700 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              🔄 활용 집중 연습
-            </button>
-            <button onclick="openLesson('number', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              📖 문장·단어 학습
-            </button>
-          </div>
-        </div>
-
-        <!-- SPECIAL: 날짜 읽기 익히기 -->
-        <div class="bg-white rounded-3xl p-5 border-2 border-orange-200 hover:border-orange-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-orange-500 to-red-500 text-white font-extrabold text-xl flex items-center justify-center shadow-md">📅</span>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-orange-50 text-orange-800 border border-orange-200">월 • 일 • 요일 특수 독음</span>
-            </div>
-            <div>
-              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-orange-600 transition">날짜 읽기 익히기</h3>
-              <p class="text-xs text-slate-500 mt-0.5">4월(しがつ)·7월(しちがつ)·9월(くがつ) • 1~10일·14·20·24일 특수 독음 • 요일</p>
-            </div>
-            <div class="p-3 bg-orange-50/60 rounded-2xl border border-orange-100 text-xs text-slate-700 space-y-1 font-jp">
-              <div>• <b>월:</b> 4月(しがつ)・7月(しちがつ)・9月(くがつ)</div>
-              <div>• <b>일:</b> ついたち・ふつか・みっか … とおか</div>
-              <div>• <b>예외:</b> 14日(じゅうよっか)・20日(はつか)・24日</div>
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-2 mt-4">
-            <button onclick="openLesson('date', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              🔄 날짜 읽기 연습
-            </button>
-            <button onclick="openLesson('date', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              📖 문장·단어 학습
-            </button>
-          </div>
-        </div>
-
-        <!-- SPECIAL 6: 가족 호칭 -->
-        <div class="bg-white rounded-3xl p-5 border-2 border-rose-200 hover:border-rose-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-rose-500 to-orange-500 text-white font-extrabold text-xl flex items-center justify-center shadow-md">👨‍👩‍👧‍👦</span>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-rose-50 text-rose-800 border border-rose-200">내 가족 vs 남의 가족 비교</span>
-            </div>
-            <div>
-              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-rose-600 transition">가족 호칭 익히기</h3>
-              <p class="text-xs text-slate-500 mt-0.5">내 가족을 남에게 말할 때(겸양) vs 남의 가족·직접 호칭(존경) 및 가족 어휘 활용</p>
-            </div>
-            <div class="p-3 bg-rose-50/60 rounded-2xl border border-rose-100 text-xs text-slate-700 space-y-1 font-jp">
-              <div>• <b>부모·조부모:</b> 父/母 ↔ お父さん/お母さん, 祖父/祖母</div>
-              <div>• <b>형제·자매:</b> 兄/姉/弟/妹 ↔ お兄さん/お姉さん/弟さん</div>
-              <div>• <b>자녀·기타:</b> 息子/娘, 両親, 兄弟, 姉妹, 一人っ子</div>
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-2 mt-4">
-            <button onclick="openLesson('family', 'tab-conjugation')" class="py-2.5 px-3 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              🔄 활용 집중 연습
-            </button>
-            <button onclick="openLesson('family', 'tab-sentences')" class="py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">
-              📖 문장·단어 학습
-            </button>
-          </div>
-        </div>
-
-        <!-- SPECIAL 7: 위치 명사 -->
-        <div class="bg-white rounded-3xl p-5 border-2 border-teal-200 hover:border-teal-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group sm:col-span-2 lg:col-span-1">
-          <div class="flex flex-col md:flex-row lg:flex-col md:items-center lg:items-stretch justify-between gap-4">
-            <div class="space-y-2 flex-1">
-              <div class="flex items-center space-x-2.5">
-                <span class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-teal-500 to-cyan-600 text-white font-extrabold text-xl flex items-center justify-center shadow-md">🧭</span>
-                <div>
-                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-teal-50 text-teal-800 border border-teal-200">위치 명사 13선 & 존재 구문(あります/います)</span>
-                  <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-teal-600 transition mt-0.5">위치 명사 익히기 & 존재문 실전 활용</h3>
-                </div>
-              </div>
-              <p class="text-xs text-slate-600">
-                <b>上(うえ)・下(した)・前(まえ)・後ろ(うしろ)・中(なか)・外(そと)・左(ひだり)・右(みぎ)・間(あいだ)・横(よこ: 나란한 옆) vs 隣(となり: 이웃한 옆)・そば・近く(ちかく)</b> 완벽 구분 및 사물(あります)·생물(います) 위치 표현 연습
-              </p>
-            </div>
-            <div class="flex sm:flex-row gap-2 shrink-0">
-              <button onclick="openLesson('location', 'tab-conjugation')" class="py-3 px-5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs shadow-sm transition active:scale-95">
-                🔄 위치·존재문 활용 연습
-              </button>
-              <button onclick="openLesson('location', 'tab-sentences')" class="py-3 px-5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs shadow-sm transition active:scale-95">
-                📖 문장·단어 학습 입장
-              </button>
-            </div>
-          </div>
-        </div>
-
-      </div>
+      <!-- 특강 카드: js/app.js renderSpecialCards 가 데이터(tools/registry.py)로 만든다 -->
+      <div id="specialCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </div>
 
     <!-- Bottom Notice -->
@@ -1325,6 +1077,7 @@
 
   <!-- Main Unified JavaScript Engine -->
   <!-- Data (one file per lesson / special module) -->
+  <!-- DATA SCRIPTS: tools/registry.py 에서 tools/build_content.py 가 만든다 — 직접 고치지 말 것 -->
   <script src="data/manifest.js"></script>
   <script src="data/changelog.js"></script>
   <script src="data/furigana.js"></script>
@@ -1359,8 +1112,9 @@
   <script src="data/special/number.js"></script>
   <script src="data/special/date.js"></script>
   <script src="data/special/family.js"></script>
-  <script src="data/special/location.js"></script>
   <script src="data/special/kosoado.js"></script>
+  <script src="data/special/location.js"></script>
+  <!-- /DATA SCRIPTS -->
   <script src="js/app.js"></script>
 
 </body>
