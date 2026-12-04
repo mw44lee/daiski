@@ -136,6 +136,13 @@ for d in lessons.values():
             if link['fam'] not in fams:
                 problems.append(f'[practice] {d["id"]}: fam "{link["fam"]}" not in special {link["key"]}')
 
+# 5) 배운 범위(fromLesson): 단원 키가 실제로 있는지
+for d in lessons.values():
+    for it in d.get('conjugationItems', []):
+        for x in [it] + it['forms']:
+            if 'fromLesson' in x and x['fromLesson'] not in by_key:
+                problems.append(f'[range] {d["id"]}:{it["dict"]}: fromLesson "{x["fromLesson"]}" is not a lesson key')
+
 for p in problems:
     print(p)
 print(f'{len(problems)} problem(s) in {len(files)} files')

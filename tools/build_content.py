@@ -708,4 +708,44 @@ for _p in sorted((D / 'lessons').glob('*.js')):
     else:
         _d.pop('practiceLinks', None)
     save_data(_p, 'LESSONS_DB', str(_d['id']), _d)
+
+# ------------------------------------------------------------------ 동사 특강: 배운 단원 표시 (fromLesson)
+# 동사 특강의 "배운 범위" 선택에 쓴다. 동사·활용형마다 처음 배우는 단원 키를 자동으로 붙인다.
+#   동사: 단원 단어장·활용 항목에 처음 나오는 단원과, 특강에 추가된 버전(since)의 단원 중 빠른 쪽. 동사 학습이 시작되는 상 12과보다 앞이면 12과.
+#   활용형: 단원 활용 연습에 같은 이름의 활용형이 처음 나오는 단원 (최소 상 12과).
+LESSON_ORDER = [str(n) for n in range(1, 16)] + [f'h{n}' for n in range(1, 9)]
+SINCE_LESSON = {4: 'h3', 5: 'h4', 6: 'h5', 8: 'h6'}  # 9 는 하 7·8과를 함께 올려 단원 구분 불가 → 단어장 기준
+VERB_START = '12'
+_ls = {str(load_data(p)['id']): load_data(p) for p in (D / 'lessons').glob('*.js')}
+_rank = {k: i for i, k in enumerate(LESSON_ORDER)}
+
+
+def _first(test):
+    return next((k for k in LESSON_ORDER if k in _ls and test(_ls[k])), None)
+
+
+def _verb_from(it):
+    cands = [_first(lambda d: any(i.get('dict') == it['dict'] for i in d.get('conjugationItems', []))
+                    or any(w.get('kanji') == it['dict'] or w.get('hira') == it['dictHira'] for w in d.get('words', [])))]
+    cands.append(SINCE_LESSON.get(it.get('since')))
+    cands = [c for c in cands if c]
+    k = min(cands, key=_rank.get) if cands else VERB_START
+    return max(k, VERB_START, key=_rank.get)
+
+
+def _label_key(label):
+    return label.split(' (')[0]
+
+
+_verb = load_data(verb_p)
+_label_from = {}
+for _it in _verb['conjugationItems']:
+    _it['fromLesson'] = _verb_from(_it)
+    for _f in _it['forms']:
+        lk = _label_key(_f['label'])
+        if lk not in _label_from:
+            k = _first(lambda d: any(_label_key(g['label']) == lk for i in d.get('conjugationItems', []) for g in i['forms']))
+            _label_from[lk] = max(k or VERB_START, VERB_START, key=_rank.get)
+        _f['fromLesson'] = _label_from[lk]
+save_data(verb_p, 'LESSONS_DB', 'verb', _verb)
 print('done')

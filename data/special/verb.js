@@ -1535,84 +1535,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "します",
      "hira": "します",
      "kr": "합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "しません",
      "hira": "しません",
      "kr": "하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "しました",
      "hira": "しました",
      "kr": "했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "しませんでした",
      "hira": "しませんでした",
      "kr": "하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "したいです",
      "hira": "したいです",
      "kr": "하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "しに行きます",
      "hira": "しにいきます",
      "kr": "하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "しましょう",
      "hira": "しましょう",
      "kr": "합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "しませんか",
      "hira": "しませんか",
      "kr": "하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "して",
      "hira": "して",
      "kr": "하고 / 해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "しています",
      "hira": "しています",
      "kr": "하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "してください",
      "hira": "してください",
      "kr": "해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "してから",
      "hira": "してから",
      "kr": "하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -1620,7 +1632,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "してみます",
      "kr": "해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -1628,7 +1641,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しておきます",
      "kr": "해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -1636,7 +1650,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "してしまいました",
      "kr": "해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -1644,7 +1659,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "してもいいです",
      "kr": "해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -1652,7 +1668,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "してはいけません",
      "kr": "해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -1660,7 +1677,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "してばかりいます",
      "kr": "하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -1668,7 +1686,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "したがっています",
      "kr": "하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -1676,7 +1695,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "した",
      "kr": "했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -1684,7 +1704,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "したことがあります",
      "kr": "한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -1692,7 +1713,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "したほうがいいです",
      "kr": "하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -1700,7 +1722,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "したばかりです",
      "kr": "막 했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -1708,7 +1731,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "したり します",
      "kr": "하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -1716,7 +1740,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "するかも しれません",
      "kr": "할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -1724,7 +1749,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "する まえに",
      "kr": "하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -1732,7 +1758,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できる",
      "kr": "할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -1740,7 +1767,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できます",
      "kr": "할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -1748,7 +1776,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できません",
      "kr": "할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -1756,7 +1785,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "することが できます",
      "kr": "할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -1764,7 +1794,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しない",
      "kr": "하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -1772,7 +1803,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しないで ください",
      "kr": "하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -1780,7 +1812,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しない ほうが いいです",
      "kr": "하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -1788,7 +1821,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しなければ なりません",
      "kr": "해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -1796,7 +1830,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しなくても いいです",
      "kr": "하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -1804,7 +1839,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しないで",
      "kr": "하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -1812,7 +1848,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しよう",
      "kr": "하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -1820,7 +1857,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しようと おもいます",
      "kr": "하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -1828,7 +1866,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "する つもりです",
      "kr": "할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -1836,7 +1875,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "する よていです",
      "kr": "할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -1844,7 +1884,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "するそうです",
      "kr": "한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -1852,9 +1893,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "しそうです",
      "kr": "할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "3그룹 (불규칙)",
@@ -1870,84 +1913,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "勉強します",
      "hira": "べんきょうします",
      "kr": "공부합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "勉強しません",
      "hira": "べんきょうしません",
      "kr": "공부하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "勉強しました",
      "hira": "べんきょうしました",
      "kr": "공부했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "勉強しませんでした",
      "hira": "べんきょうしませんでした",
      "kr": "공부하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "勉強したいです",
      "hira": "べんきょうしたいです",
      "kr": "공부하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "勉強しに行きます",
      "hira": "べんきょうしにいきます",
      "kr": "공부하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "勉強しましょう",
      "hira": "べんきょうしましょう",
      "kr": "공부합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "勉強しませんか",
      "hira": "べんきょうしませんか",
      "kr": "공부하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "勉強して",
      "hira": "べんきょうして",
      "kr": "공부하고 / 공부해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "勉強しています",
      "hira": "べんきょうしています",
      "kr": "공부하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "勉強してください",
      "hira": "べんきょうしてください",
      "kr": "공부해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "勉強してから",
      "hira": "べんきょうしてから",
      "kr": "공부하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -1955,7 +2010,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしてみます",
      "kr": "공부해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -1963,7 +2019,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしておきます",
      "kr": "공부해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -1971,7 +2028,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしてしまいました",
      "kr": "공부해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -1979,7 +2037,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしてもいいです",
      "kr": "공부해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -1987,7 +2046,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしてはいけません",
      "kr": "공부해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -1995,7 +2055,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしてばかりいます",
      "kr": "공부하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -2003,7 +2064,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしたがっています",
      "kr": "공부하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -2011,7 +2073,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうした",
      "kr": "공부했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -2019,7 +2082,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしたことがあります",
      "kr": "공부한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -2027,7 +2091,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしたほうがいいです",
      "kr": "공부하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -2035,7 +2100,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしたばかりです",
      "kr": "막 공부했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -2043,7 +2109,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしたり します",
      "kr": "공부하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -2051,7 +2118,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうするかも しれません",
      "kr": "공부할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -2059,7 +2127,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうする まえに",
      "kr": "공부하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -2067,7 +2136,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうできる",
      "kr": "공부할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -2075,7 +2145,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうできます",
      "kr": "공부할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -2083,7 +2154,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうできません",
      "kr": "공부할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -2091,7 +2163,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうすることが できます",
      "kr": "공부할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -2099,7 +2172,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしない",
      "kr": "공부하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -2107,7 +2181,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしないで ください",
      "kr": "공부하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -2115,7 +2190,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしない ほうが いいです",
      "kr": "공부하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -2123,7 +2199,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしなければ なりません",
      "kr": "공부해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -2131,7 +2208,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしなくても いいです",
      "kr": "공부하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -2139,7 +2217,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしないで",
      "kr": "공부하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -2147,7 +2226,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしよう",
      "kr": "공부하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -2155,7 +2235,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしようと おもいます",
      "kr": "공부하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -2163,7 +2244,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうする つもりです",
      "kr": "공부할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -2171,7 +2253,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうする よていです",
      "kr": "공부할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -2179,7 +2262,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうするそうです",
      "kr": "공부한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -2187,9 +2271,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "べんきょうしそうです",
      "kr": "공부할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "3그룹 (불규칙)",
@@ -2205,77 +2291,88 @@ window.LESSONS_DB["verb"] = {
      "ja": "来ます",
      "hira": "きます",
      "kr": "옵니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "来ません",
      "hira": "きません",
      "kr": "오지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "来ました",
      "hira": "きました",
      "kr": "왔습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "来ませんでした",
      "hira": "きませんでした",
      "kr": "오지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "来たいです",
      "hira": "きたいです",
      "kr": "오고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "来ましょう",
      "hira": "きましょう",
      "kr": "옵시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "来ませんか",
      "hira": "きませんか",
      "kr": "오지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "来て",
      "hira": "きて",
      "kr": "오고 / 와서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "来ています",
      "hira": "きています",
      "kr": "오고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "来てください",
      "hira": "きてください",
      "kr": "와 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "来てから",
      "hira": "きてから",
      "kr": "오고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -2283,7 +2380,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きてみます",
      "kr": "와 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -2291,7 +2389,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きておきます",
      "kr": "와 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -2299,7 +2398,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きてしまいました",
      "kr": "와 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -2307,7 +2407,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きてもいいです",
      "kr": "와도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -2315,7 +2416,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きてはいけません",
      "kr": "와서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -2323,7 +2425,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きてばかりいます",
      "kr": "오고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -2331,7 +2434,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きたがっています",
      "kr": "오고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -2339,7 +2443,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きた",
      "kr": "왔다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -2347,7 +2452,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きたことがあります",
      "kr": "온 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -2355,7 +2461,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きたほうがいいです",
      "kr": "오는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -2363,7 +2470,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きたばかりです",
      "kr": "막 왔습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -2371,7 +2479,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きたり します",
      "kr": "오기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -2379,7 +2488,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くるかも しれません",
      "kr": "올지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -2387,7 +2497,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くる まえに",
      "kr": "오기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -2395,7 +2506,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こられる",
      "kr": "올 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -2403,7 +2515,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こられます",
      "kr": "올 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -2411,7 +2524,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こられません",
      "kr": "올 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -2419,7 +2533,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くることが できます",
      "kr": "올 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -2427,7 +2542,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こない",
      "kr": "오지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -2435,7 +2551,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こないで ください",
      "kr": "오지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -2443,7 +2560,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こない ほうが いいです",
      "kr": "오지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -2451,7 +2569,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こなければ なりません",
      "kr": "와야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -2459,7 +2578,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こなくても いいです",
      "kr": "오지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -2467,7 +2587,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こないで",
      "kr": "오지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -2475,7 +2596,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こよう",
      "kr": "오자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -2483,7 +2605,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こようと おもいます",
      "kr": "오려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -2491,7 +2614,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くる つもりです",
      "kr": "올 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -2499,7 +2623,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くる よていです",
      "kr": "올 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -2507,7 +2632,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くるそうです",
      "kr": "온다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -2515,9 +2641,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "きそうです",
      "kr": "올 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "3그룹 (불규칙)",
@@ -2534,84 +2662,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "予約します",
      "hira": "よやくします",
      "kr": "예약합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "予約しません",
      "hira": "よやくしません",
      "kr": "예약하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "予約しました",
      "hira": "よやくしました",
      "kr": "예약했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "予約しませんでした",
      "hira": "よやくしませんでした",
      "kr": "예약하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "予約したいです",
      "hira": "よやくしたいです",
      "kr": "예약하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "予約しに行きます",
      "hira": "よやくしにいきます",
      "kr": "예약하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "予約しましょう",
      "hira": "よやくしましょう",
      "kr": "예약합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "予約しませんか",
      "hira": "よやくしませんか",
      "kr": "예약하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "予約して",
      "hira": "よやくして",
      "kr": "예약하고 / 예약해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "予約しています",
      "hira": "よやくしています",
      "kr": "예약하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "予約してください",
      "hira": "よやくしてください",
      "kr": "예약해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "予約してから",
      "hira": "よやくしてから",
      "kr": "예약하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -2619,7 +2759,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしてみます",
      "kr": "예약해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -2627,7 +2768,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしておきます",
      "kr": "예약해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -2635,7 +2777,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしてしまいました",
      "kr": "예약해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -2643,7 +2786,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしてもいいです",
      "kr": "예약해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -2651,7 +2795,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしてはいけません",
      "kr": "예약해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -2659,7 +2804,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしてばかりいます",
      "kr": "예약하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -2667,7 +2813,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしたがっています",
      "kr": "예약하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -2675,7 +2822,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくした",
      "kr": "예약했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -2683,7 +2831,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしたことがあります",
      "kr": "예약한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -2691,7 +2840,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしたほうがいいです",
      "kr": "예약하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -2699,7 +2849,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしたばかりです",
      "kr": "막 예약했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -2707,7 +2858,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしたり します",
      "kr": "예약하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -2715,7 +2867,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくするかも しれません",
      "kr": "예약할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -2723,7 +2876,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくする まえに",
      "kr": "예약하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -2731,7 +2885,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくできる",
      "kr": "예약할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -2739,7 +2894,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくできます",
      "kr": "예약할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -2747,7 +2903,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくできません",
      "kr": "예약할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -2755,7 +2912,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくすることが できます",
      "kr": "예약할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -2763,7 +2921,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしない",
      "kr": "예약하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -2771,7 +2930,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしないで ください",
      "kr": "예약하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -2779,7 +2939,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしない ほうが いいです",
      "kr": "예약하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -2787,7 +2948,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしなければ なりません",
      "kr": "예약해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -2795,7 +2957,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしなくても いいです",
      "kr": "예약하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -2803,7 +2966,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしないで",
      "kr": "예약하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -2811,7 +2975,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしよう",
      "kr": "예약하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -2819,7 +2984,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしようと おもいます",
      "kr": "예약하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -2827,7 +2993,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくする つもりです",
      "kr": "예약할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -2835,7 +3002,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくする よていです",
      "kr": "예약할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -2843,7 +3011,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくするそうです",
      "kr": "예약한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -2851,9 +3020,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "よやくしそうです",
      "kr": "예약할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h2"
   },
   {
    "cat": "3그룹 (불규칙)",
@@ -2870,84 +3041,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "運転します",
      "hira": "うんてんします",
      "kr": "운전합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "運転しません",
      "hira": "うんてんしません",
      "kr": "운전하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "運転しました",
      "hira": "うんてんしました",
      "kr": "운전했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "運転しませんでした",
      "hira": "うんてんしませんでした",
      "kr": "운전하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "運転したいです",
      "hira": "うんてんしたいです",
      "kr": "운전하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "運転しに行きます",
      "hira": "うんてんしにいきます",
      "kr": "운전하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "運転しましょう",
      "hira": "うんてんしましょう",
      "kr": "운전합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "運転しませんか",
      "hira": "うんてんしませんか",
      "kr": "운전하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "運転して",
      "hira": "うんてんして",
      "kr": "운전하고 / 운전해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "運転しています",
      "hira": "うんてんしています",
      "kr": "운전하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "運転してください",
      "hira": "うんてんしてください",
      "kr": "운전해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "運転してから",
      "hira": "うんてんしてから",
      "kr": "운전하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -2955,7 +3138,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしてみます",
      "kr": "운전해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -2963,7 +3147,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしておきます",
      "kr": "운전해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -2971,7 +3156,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしてしまいました",
      "kr": "운전해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -2979,7 +3165,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしてもいいです",
      "kr": "운전해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -2987,7 +3174,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしてはいけません",
      "kr": "운전해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -2995,7 +3183,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしてばかりいます",
      "kr": "운전하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -3003,7 +3192,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしたがっています",
      "kr": "운전하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -3011,7 +3201,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんした",
      "kr": "운전했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -3019,7 +3210,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしたことがあります",
      "kr": "운전한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -3027,7 +3219,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしたほうがいいです",
      "kr": "운전하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -3035,7 +3228,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしたばかりです",
      "kr": "막 운전했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -3043,7 +3237,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしたり します",
      "kr": "운전하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -3051,7 +3246,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんするかも しれません",
      "kr": "운전할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -3059,7 +3255,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんする まえに",
      "kr": "운전하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -3067,7 +3264,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんできる",
      "kr": "운전할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -3075,7 +3273,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんできます",
      "kr": "운전할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -3083,7 +3282,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんできません",
      "kr": "운전할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -3091,7 +3291,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんすることが できます",
      "kr": "운전할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -3099,7 +3300,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしない",
      "kr": "운전하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -3107,7 +3309,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしないで ください",
      "kr": "운전하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -3115,7 +3318,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしない ほうが いいです",
      "kr": "운전하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -3123,7 +3327,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしなければ なりません",
      "kr": "운전해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -3131,7 +3336,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしなくても いいです",
      "kr": "운전하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -3139,7 +3345,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしないで",
      "kr": "운전하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -3147,7 +3354,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしよう",
      "kr": "운전하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -3155,7 +3363,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしようと おもいます",
      "kr": "운전하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -3163,7 +3372,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんする つもりです",
      "kr": "운전할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -3171,7 +3381,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんする よていです",
      "kr": "운전할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -3179,7 +3390,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんするそうです",
      "kr": "운전한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -3187,10 +3399,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "うんてんしそうです",
      "kr": "운전할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 8
+   "since": 8,
+   "fromLesson": "h6"
   },
   {
    "cat": "3그룹 (불규칙)",
@@ -3207,84 +3421,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "結婚します",
      "hira": "けっこんします",
      "kr": "결혼합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "結婚しません",
      "hira": "けっこんしません",
      "kr": "결혼하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "結婚しました",
      "hira": "けっこんしました",
      "kr": "결혼했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "結婚しませんでした",
      "hira": "けっこんしませんでした",
      "kr": "결혼하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "結婚したいです",
      "hira": "けっこんしたいです",
      "kr": "결혼하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "結婚しに行きます",
      "hira": "けっこんしにいきます",
      "kr": "결혼하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "結婚しましょう",
      "hira": "けっこんしましょう",
      "kr": "결혼합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "結婚しませんか",
      "hira": "けっこんしませんか",
      "kr": "결혼하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "結婚して",
      "hira": "けっこんして",
      "kr": "결혼하고 / 결혼해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "結婚しています",
      "hira": "けっこんしています",
      "kr": "결혼하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "結婚してください",
      "hira": "けっこんしてください",
      "kr": "결혼해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "結婚してから",
      "hira": "けっこんしてから",
      "kr": "결혼하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -3292,7 +3518,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしてみます",
      "kr": "결혼해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -3300,7 +3527,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしておきます",
      "kr": "결혼해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -3308,7 +3536,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしてしまいました",
      "kr": "결혼해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -3316,7 +3545,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしてもいいです",
      "kr": "결혼해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -3324,7 +3554,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしてはいけません",
      "kr": "결혼해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -3332,7 +3563,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしてばかりいます",
      "kr": "결혼하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -3340,7 +3572,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしたがっています",
      "kr": "결혼하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -3348,7 +3581,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんした",
      "kr": "결혼했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -3356,7 +3590,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしたことがあります",
      "kr": "결혼한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -3364,7 +3599,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしたほうがいいです",
      "kr": "결혼하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -3372,7 +3608,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしたばかりです",
      "kr": "막 결혼했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -3380,7 +3617,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしたり します",
      "kr": "결혼하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -3388,7 +3626,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんするかも しれません",
      "kr": "결혼할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -3396,7 +3635,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんする まえに",
      "kr": "결혼하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -3404,7 +3644,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんできる",
      "kr": "결혼할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -3412,7 +3653,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんできます",
      "kr": "결혼할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -3420,7 +3662,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんできません",
      "kr": "결혼할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -3428,7 +3671,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんすることが できます",
      "kr": "결혼할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -3436,7 +3680,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしない",
      "kr": "결혼하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -3444,7 +3689,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしないで ください",
      "kr": "결혼하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -3452,7 +3698,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしない ほうが いいです",
      "kr": "결혼하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -3460,7 +3707,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしなければ なりません",
      "kr": "결혼해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -3468,7 +3716,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしなくても いいです",
      "kr": "결혼하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -3476,7 +3725,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしないで",
      "kr": "결혼하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -3484,7 +3734,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしよう",
      "kr": "결혼하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -3492,7 +3743,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしようと おもいます",
      "kr": "결혼하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -3500,7 +3752,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんする つもりです",
      "kr": "결혼할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -3508,7 +3761,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんする よていです",
      "kr": "결혼할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -3516,7 +3770,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんするそうです",
      "kr": "결혼한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -3524,10 +3779,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "けっこんしそうです",
      "kr": "결혼할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h2"
   },
   {
    "cat": "3그룹 (불규칙)",
@@ -3544,84 +3801,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "出発します",
      "hira": "しゅっぱつします",
      "kr": "출발합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "出発しません",
      "hira": "しゅっぱつしません",
      "kr": "출발하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "出発しました",
      "hira": "しゅっぱつしました",
      "kr": "출발했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "出発しませんでした",
      "hira": "しゅっぱつしませんでした",
      "kr": "출발하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "出発したいです",
      "hira": "しゅっぱつしたいです",
      "kr": "출발하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "出発しに行きます",
      "hira": "しゅっぱつしにいきます",
      "kr": "출발하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "出発しましょう",
      "hira": "しゅっぱつしましょう",
      "kr": "출발합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "出発しませんか",
      "hira": "しゅっぱつしませんか",
      "kr": "출발하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "出発して",
      "hira": "しゅっぱつして",
      "kr": "출발하고 / 출발해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "出発しています",
      "hira": "しゅっぱつしています",
      "kr": "출발하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "出発してください",
      "hira": "しゅっぱつしてください",
      "kr": "출발해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "出発してから",
      "hira": "しゅっぱつしてから",
      "kr": "출발하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -3629,7 +3898,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしてみます",
      "kr": "출발해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -3637,7 +3907,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしておきます",
      "kr": "출발해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -3645,7 +3916,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしてしまいました",
      "kr": "출발해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -3653,7 +3925,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしてもいいです",
      "kr": "출발해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -3661,7 +3934,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしてはいけません",
      "kr": "출발해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -3669,7 +3943,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしてばかりいます",
      "kr": "출발하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -3677,7 +3952,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしたがっています",
      "kr": "출발하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -3685,7 +3961,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつした",
      "kr": "출발했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -3693,7 +3970,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしたことがあります",
      "kr": "출발한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -3701,7 +3979,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしたほうがいいです",
      "kr": "출발하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -3709,7 +3988,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしたばかりです",
      "kr": "막 출발했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -3717,7 +3997,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしたり します",
      "kr": "출발하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -3725,7 +4006,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつするかも しれません",
      "kr": "출발할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -3733,7 +4015,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつする まえに",
      "kr": "출발하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -3741,7 +4024,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつできる",
      "kr": "출발할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -3749,7 +4033,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつできます",
      "kr": "출발할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -3757,7 +4042,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつできません",
      "kr": "출발할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -3765,7 +4051,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつすることが できます",
      "kr": "출발할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -3773,7 +4060,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしない",
      "kr": "출발하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -3781,7 +4069,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしないで ください",
      "kr": "출발하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -3789,7 +4078,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしない ほうが いいです",
      "kr": "출발하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -3797,7 +4087,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしなければ なりません",
      "kr": "출발해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -3805,7 +4096,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしなくても いいです",
      "kr": "출발하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -3813,7 +4105,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしないで",
      "kr": "출발하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -3821,7 +4114,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしよう",
      "kr": "출발하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -3829,7 +4123,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしようと おもいます",
      "kr": "출발하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -3837,7 +4132,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつする つもりです",
      "kr": "출발할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -3845,7 +4141,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつする よていです",
      "kr": "출발할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -3853,7 +4150,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつするそうです",
      "kr": "출발한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -3861,10 +4159,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "しゅっぱつしそうです",
      "kr": "출발할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h8"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -3880,84 +4180,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "見ます",
      "hira": "みます",
      "kr": "봅니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "見ません",
      "hira": "みません",
      "kr": "보지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "見ました",
      "hira": "みました",
      "kr": "봤습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "見ませんでした",
      "hira": "みませんでした",
      "kr": "보지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "見たいです",
      "hira": "みたいです",
      "kr": "보고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "見に行きます",
      "hira": "みにいきます",
      "kr": "보러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "見ましょう",
      "hira": "みましょう",
      "kr": "봅시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "見ませんか",
      "hira": "みませんか",
      "kr": "보지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "見て",
      "hira": "みて",
      "kr": "보고 / 봐서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "見ています",
      "hira": "みています",
      "kr": "보고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "見てください",
      "hira": "みてください",
      "kr": "봐 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "見てから",
      "hira": "みてから",
      "kr": "보고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -3965,7 +4277,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みてみます",
      "kr": "봐 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -3973,7 +4286,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みておきます",
      "kr": "봐 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -3981,7 +4295,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みてしまいました",
      "kr": "봐 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -3989,7 +4304,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みてもいいです",
      "kr": "봐도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -3997,7 +4313,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みてはいけません",
      "kr": "봐서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -4005,7 +4322,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みてばかりいます",
      "kr": "보고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -4013,7 +4331,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みたがっています",
      "kr": "보고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -4021,7 +4340,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みた",
      "kr": "봤다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -4029,7 +4349,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みたことがあります",
      "kr": "본 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -4037,7 +4358,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みたほうがいいです",
      "kr": "보는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -4045,7 +4367,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みたばかりです",
      "kr": "막 봤습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -4053,7 +4376,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みたり します",
      "kr": "보기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -4061,7 +4385,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みるかも しれません",
      "kr": "볼지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -4069,7 +4394,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みる まえに",
      "kr": "보기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -4077,7 +4403,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みられる",
      "kr": "볼 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -4085,7 +4412,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みられます",
      "kr": "볼 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -4093,7 +4421,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みられません",
      "kr": "볼 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -4101,7 +4430,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みることが できます",
      "kr": "볼 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -4109,7 +4439,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みない",
      "kr": "보지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -4117,7 +4448,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みないで ください",
      "kr": "보지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -4125,7 +4457,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みない ほうが いいです",
      "kr": "보지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -4133,7 +4466,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みなければ なりません",
      "kr": "봐야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -4141,7 +4475,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みなくても いいです",
      "kr": "보지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -4149,7 +4484,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みないで",
      "kr": "보지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -4157,7 +4493,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みよう",
      "kr": "보자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -4165,7 +4502,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みようと おもいます",
      "kr": "보려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -4173,7 +4511,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みる つもりです",
      "kr": "볼 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -4181,7 +4520,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みる よていです",
      "kr": "볼 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -4189,7 +4529,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "みるそうです",
      "kr": "본다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -4197,9 +4538,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "みそうです",
      "kr": "볼 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -4215,70 +4558,80 @@ window.LESSONS_DB["verb"] = {
      "ja": "起きます",
      "hira": "おきます",
      "kr": "일어납니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "起きません",
      "hira": "おきません",
      "kr": "일어나지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "起きました",
      "hira": "おきました",
      "kr": "일어났습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "起きませんでした",
      "hira": "おきませんでした",
      "kr": "일어나지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "起きたいです",
      "hira": "おきたいです",
      "kr": "일어나고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "起きましょう",
      "hira": "おきましょう",
      "kr": "일어납시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "起きて",
      "hira": "おきて",
      "kr": "일어나고 / 일어나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "起きています",
      "hira": "おきています",
      "kr": "일어나고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "起きてください",
      "hira": "おきてください",
      "kr": "일어나 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "起きてから",
      "hira": "おきてから",
      "kr": "일어나고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -4286,7 +4639,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきてみます",
      "kr": "일어나 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -4294,7 +4648,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきておきます",
      "kr": "일어나 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -4302,7 +4657,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきてしまいました",
      "kr": "일어나 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -4310,7 +4666,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきてもいいです",
      "kr": "일어나도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -4318,7 +4675,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきてはいけません",
      "kr": "일어나서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -4326,7 +4684,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきてばかりいます",
      "kr": "일어나고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -4334,7 +4693,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきたがっています",
      "kr": "일어나고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -4342,7 +4702,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきた",
      "kr": "일어났다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -4350,7 +4711,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきたことがあります",
      "kr": "일어난 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -4358,7 +4720,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきたほうがいいです",
      "kr": "일어나는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -4366,7 +4729,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきたばかりです",
      "kr": "막 일어났습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -4374,7 +4738,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきたり します",
      "kr": "일어나기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -4382,7 +4747,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきるかも しれません",
      "kr": "일어날지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -4390,7 +4756,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきる まえに",
      "kr": "일어나기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -4398,7 +4765,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきられる",
      "kr": "일어날 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -4406,7 +4774,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきられます",
      "kr": "일어날 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -4414,7 +4783,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきられません",
      "kr": "일어날 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -4422,7 +4792,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきることが できます",
      "kr": "일어날 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -4430,7 +4801,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきない",
      "kr": "일어나지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -4438,7 +4810,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきないで ください",
      "kr": "일어나지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -4446,7 +4819,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきない ほうが いいです",
      "kr": "일어나지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -4454,7 +4828,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきなければ なりません",
      "kr": "일어나야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -4462,7 +4837,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきなくても いいです",
      "kr": "일어나지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -4470,7 +4846,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきないで",
      "kr": "일어나지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -4478,7 +4855,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきよう",
      "kr": "일어나자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -4486,7 +4864,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきようと おもいます",
      "kr": "일어나려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -4494,7 +4873,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきる つもりです",
      "kr": "일어날 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -4502,7 +4882,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきる よていです",
      "kr": "일어날 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -4510,7 +4891,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきるそうです",
      "kr": "일어난다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -4518,9 +4900,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "おきそうです",
      "kr": "일어날 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -4536,84 +4920,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "食べます",
      "hira": "たべます",
      "kr": "먹습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "食べません",
      "hira": "たべません",
      "kr": "먹지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "食べました",
      "hira": "たべました",
      "kr": "먹었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "食べませんでした",
      "hira": "たべませんでした",
      "kr": "먹지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "食べたいです",
      "hira": "たべたいです",
      "kr": "먹고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "食べに行きます",
      "hira": "たべにいきます",
      "kr": "먹으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "食べましょう",
      "hira": "たべましょう",
      "kr": "먹읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "食べませんか",
      "hira": "たべませんか",
      "kr": "먹지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "食べて",
      "hira": "たべて",
      "kr": "먹고 / 먹어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "食べています",
      "hira": "たべています",
      "kr": "먹고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "食べてください",
      "hira": "たべてください",
      "kr": "먹어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "食べてから",
      "hira": "たべてから",
      "kr": "먹고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -4621,7 +5017,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべてみます",
      "kr": "먹어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -4629,7 +5026,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべておきます",
      "kr": "먹어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -4637,7 +5035,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべてしまいました",
      "kr": "먹어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -4645,7 +5044,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべてもいいです",
      "kr": "먹어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -4653,7 +5053,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべてはいけません",
      "kr": "먹어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -4661,7 +5062,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべてばかりいます",
      "kr": "먹고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -4669,7 +5071,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべたがっています",
      "kr": "먹고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -4677,7 +5080,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべた",
      "kr": "먹었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -4685,7 +5089,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべたことがあります",
      "kr": "먹은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -4693,7 +5098,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべたほうがいいです",
      "kr": "먹는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -4701,7 +5107,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべたばかりです",
      "kr": "막 먹었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -4709,7 +5116,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべたり します",
      "kr": "먹기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -4717,7 +5125,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべるかも しれません",
      "kr": "먹을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -4725,7 +5134,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべる まえに",
      "kr": "먹기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -4733,7 +5143,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべられる",
      "kr": "먹을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -4741,7 +5152,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべられます",
      "kr": "먹을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -4749,7 +5161,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべられません",
      "kr": "먹을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -4757,7 +5170,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべることが できます",
      "kr": "먹을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -4765,7 +5179,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべない",
      "kr": "먹지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -4773,7 +5188,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべないで ください",
      "kr": "먹지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -4781,7 +5197,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべない ほうが いいです",
      "kr": "먹지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -4789,7 +5206,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべなければ なりません",
      "kr": "먹어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -4797,7 +5215,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべなくても いいです",
      "kr": "먹지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -4805,7 +5224,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべないで",
      "kr": "먹지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -4813,7 +5233,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべよう",
      "kr": "먹자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -4821,7 +5242,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべようと おもいます",
      "kr": "먹으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -4829,7 +5251,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべる つもりです",
      "kr": "먹을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -4837,7 +5260,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべる よていです",
      "kr": "먹을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -4845,7 +5269,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべるそうです",
      "kr": "먹는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -4853,9 +5278,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "たべそうです",
      "kr": "먹을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -4871,70 +5298,80 @@ window.LESSONS_DB["verb"] = {
      "ja": "教えます",
      "hira": "おしえます",
      "kr": "가르칩니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "教えません",
      "hira": "おしえません",
      "kr": "가르치지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "教えました",
      "hira": "おしえました",
      "kr": "가르쳤습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "教えませんでした",
      "hira": "おしえませんでした",
      "kr": "가르치지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "教えたいです",
      "hira": "おしえたいです",
      "kr": "가르치고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "教えましょう",
      "hira": "おしえましょう",
      "kr": "가르쳐 줍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "教えて",
      "hira": "おしえて",
      "kr": "가르치고 / 가르쳐서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "教えています",
      "hira": "おしえています",
      "kr": "가르치고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "教えてください",
      "hira": "おしえてください",
      "kr": "가르쳐 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "教えてから",
      "hira": "おしえてから",
      "kr": "가르치고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -4942,7 +5379,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえてみます",
      "kr": "가르쳐 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -4950,7 +5388,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえておきます",
      "kr": "가르쳐 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -4958,7 +5397,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえてしまいました",
      "kr": "가르쳐 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -4966,7 +5406,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえてもいいです",
      "kr": "가르쳐도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -4974,7 +5415,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえてはいけません",
      "kr": "가르쳐서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -4982,7 +5424,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえてばかりいます",
      "kr": "가르치고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -4990,7 +5433,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえたがっています",
      "kr": "가르치고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -4998,7 +5442,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえた",
      "kr": "가르쳤다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -5006,7 +5451,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえたことがあります",
      "kr": "가르친 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -5014,7 +5460,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえたほうがいいです",
      "kr": "가르치는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -5022,7 +5469,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえたばかりです",
      "kr": "막 가르쳤습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -5030,7 +5478,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえたり します",
      "kr": "가르치기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -5038,7 +5487,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえるかも しれません",
      "kr": "가르칠지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -5046,7 +5496,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえる まえに",
      "kr": "가르치기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -5054,7 +5505,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえられる",
      "kr": "가르칠 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -5062,7 +5514,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえられます",
      "kr": "가르칠 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -5070,7 +5523,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえられません",
      "kr": "가르칠 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -5078,7 +5532,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえることが できます",
      "kr": "가르칠 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -5086,7 +5541,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえない",
      "kr": "가르치지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -5094,7 +5550,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえないで ください",
      "kr": "가르치지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -5102,7 +5559,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえない ほうが いいです",
      "kr": "가르치지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -5110,7 +5568,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえなければ なりません",
      "kr": "가르쳐야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -5118,7 +5577,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえなくても いいです",
      "kr": "가르치지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -5126,7 +5586,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえないで",
      "kr": "가르치지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -5134,7 +5595,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえよう",
      "kr": "가르치자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -5142,7 +5604,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえようと おもいます",
      "kr": "가르치려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -5150,7 +5613,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえる つもりです",
      "kr": "가르칠 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -5158,7 +5622,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえる よていです",
      "kr": "가르칠 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -5166,7 +5631,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえるそうです",
      "kr": "가르친다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -5174,9 +5640,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "おしえそうです",
      "kr": "가르칠 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -5192,70 +5660,80 @@ window.LESSONS_DB["verb"] = {
      "ja": "寝ます",
      "hira": "ねます",
      "kr": "잡니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "寝ません",
      "hira": "ねません",
      "kr": "자지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "寝ました",
      "hira": "ねました",
      "kr": "잤습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "寝ませんでした",
      "hira": "ねませんでした",
      "kr": "자지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "寝たいです",
      "hira": "ねたいです",
      "kr": "자고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "寝ましょう",
      "hira": "ねましょう",
      "kr": "잡시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "寝て",
      "hira": "ねて",
      "kr": "자고 / 자서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "寝ています",
      "hira": "ねています",
      "kr": "자고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "寝てください",
      "hira": "ねてください",
      "kr": "자 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "寝てから",
      "hira": "ねてから",
      "kr": "자고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -5263,7 +5741,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねてみます",
      "kr": "자 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -5271,7 +5750,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねておきます",
      "kr": "자 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -5279,7 +5759,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねてしまいました",
      "kr": "자 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -5287,7 +5768,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねてもいいです",
      "kr": "자도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -5295,7 +5777,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねてはいけません",
      "kr": "자서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -5303,7 +5786,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねてばかりいます",
      "kr": "자고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -5311,7 +5795,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねたがっています",
      "kr": "자고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -5319,7 +5804,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねた",
      "kr": "잤다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -5327,7 +5813,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねたことがあります",
      "kr": "잔 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -5335,7 +5822,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねたほうがいいです",
      "kr": "자는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -5343,7 +5831,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねたばかりです",
      "kr": "막 잤습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -5351,7 +5840,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねたり します",
      "kr": "자기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -5359,7 +5849,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねるかも しれません",
      "kr": "잘지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -5367,7 +5858,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねる まえに",
      "kr": "자기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -5375,7 +5867,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねられる",
      "kr": "잘 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -5383,7 +5876,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねられます",
      "kr": "잘 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -5391,7 +5885,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねられません",
      "kr": "잘 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -5399,7 +5894,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねることが できます",
      "kr": "잘 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -5407,7 +5903,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねない",
      "kr": "자지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -5415,7 +5912,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねないで ください",
      "kr": "자지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -5423,7 +5921,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねない ほうが いいです",
      "kr": "자지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -5431,7 +5930,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねなければ なりません",
      "kr": "자야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -5439,7 +5939,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねなくても いいです",
      "kr": "자지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -5447,7 +5948,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねないで",
      "kr": "자지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -5455,7 +5957,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねよう",
      "kr": "자자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -5463,7 +5966,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねようと おもいます",
      "kr": "자려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -5471,7 +5975,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねる つもりです",
      "kr": "잘 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -5479,7 +5984,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねる よていです",
      "kr": "잘 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -5487,7 +5993,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねるそうです",
      "kr": "잔다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -5495,9 +6002,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "ねそうです",
      "kr": "잘 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -5514,84 +6023,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "開けます",
      "hira": "あけます",
      "kr": "엽니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "開けません",
      "hira": "あけません",
      "kr": "열지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "開けました",
      "hira": "あけました",
      "kr": "열었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "開けませんでした",
      "hira": "あけませんでした",
      "kr": "열지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "開けたいです",
      "hira": "あけたいです",
      "kr": "열고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "開けに行きます",
      "hira": "あけにいきます",
      "kr": "열러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "開けましょう",
      "hira": "あけましょう",
      "kr": "엽시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "開けませんか",
      "hira": "あけませんか",
      "kr": "열지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "開けて",
      "hira": "あけて",
      "kr": "열고 / 열어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "開けています",
      "hira": "あけています",
      "kr": "열고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "開けてください",
      "hira": "あけてください",
      "kr": "열어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "開けてから",
      "hira": "あけてから",
      "kr": "열고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -5599,7 +6120,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけてみます",
      "kr": "열어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -5607,7 +6129,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけておきます",
      "kr": "열어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -5615,7 +6138,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけてしまいました",
      "kr": "열어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -5623,7 +6147,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけてもいいです",
      "kr": "열어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -5631,7 +6156,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけてはいけません",
      "kr": "열어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -5639,7 +6165,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけてばかりいます",
      "kr": "열고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -5647,7 +6174,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけたがっています",
      "kr": "열고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -5655,7 +6183,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけた",
      "kr": "열었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -5663,7 +6192,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけたことがあります",
      "kr": "연 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -5671,7 +6201,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけたほうがいいです",
      "kr": "여는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -5679,7 +6210,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけたばかりです",
      "kr": "막 열었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -5687,7 +6219,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけたり します",
      "kr": "열기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -5695,7 +6228,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけるかも しれません",
      "kr": "열지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -5703,7 +6237,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あける まえに",
      "kr": "열기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -5711,7 +6246,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけられる",
      "kr": "열 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -5719,7 +6255,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけられます",
      "kr": "열 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -5727,7 +6264,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけられません",
      "kr": "열 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -5735,7 +6273,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけることが できます",
      "kr": "열 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -5743,7 +6282,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけない",
      "kr": "열지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -5751,7 +6291,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけないで ください",
      "kr": "열지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -5759,7 +6300,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけない ほうが いいです",
      "kr": "열지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -5767,7 +6309,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけなければ なりません",
      "kr": "열어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -5775,7 +6318,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけなくても いいです",
      "kr": "열지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -5783,7 +6327,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけないで",
      "kr": "열지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -5791,7 +6336,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけよう",
      "kr": "열자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -5799,7 +6345,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけようと おもいます",
      "kr": "열려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -5807,7 +6354,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あける つもりです",
      "kr": "열 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -5815,7 +6363,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あける よていです",
      "kr": "열 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -5823,7 +6372,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけるそうです",
      "kr": "연다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -5831,9 +6381,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "あけそうです",
      "kr": "열 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "15"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -5850,84 +6402,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "つけます",
      "hira": "つけます",
      "kr": "켭니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "つけません",
      "hira": "つけません",
      "kr": "켜지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "つけました",
      "hira": "つけました",
      "kr": "켰습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "つけませんでした",
      "hira": "つけませんでした",
      "kr": "켜지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "つけたいです",
      "hira": "つけたいです",
      "kr": "켜고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "つけに行きます",
      "hira": "つけにいきます",
      "kr": "켜러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "つけましょう",
      "hira": "つけましょう",
      "kr": "켭시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "つけませんか",
      "hira": "つけませんか",
      "kr": "켜지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "つけて",
      "hira": "つけて",
      "kr": "켜고 / 켜서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "つけています",
      "hira": "つけています",
      "kr": "켜고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "つけてください",
      "hira": "つけてください",
      "kr": "켜 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "つけてから",
      "hira": "つけてから",
      "kr": "켜고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -5935,7 +6499,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけてみます",
      "kr": "켜 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -5943,7 +6508,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけておきます",
      "kr": "켜 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -5951,7 +6517,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけてしまいました",
      "kr": "켜 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -5959,7 +6526,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけてもいいです",
      "kr": "켜도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -5967,7 +6535,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけてはいけません",
      "kr": "켜서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -5975,7 +6544,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけてばかりいます",
      "kr": "켜고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -5983,7 +6553,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけたがっています",
      "kr": "켜고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -5991,7 +6562,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけた",
      "kr": "켰다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -5999,7 +6571,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけたことがあります",
      "kr": "켠 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -6007,7 +6580,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけたほうがいいです",
      "kr": "켜는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -6015,7 +6589,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけたばかりです",
      "kr": "막 켰습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -6023,7 +6598,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけたり します",
      "kr": "켜기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -6031,7 +6607,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけるかも しれません",
      "kr": "켤지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -6039,7 +6616,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つける まえに",
      "kr": "켜기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -6047,7 +6625,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけられる",
      "kr": "켤 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -6055,7 +6634,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけられます",
      "kr": "켤 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -6063,7 +6643,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけられません",
      "kr": "켤 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -6071,7 +6652,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけることが できます",
      "kr": "켤 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -6079,7 +6661,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけない",
      "kr": "켜지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -6087,7 +6670,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけないで ください",
      "kr": "켜지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -6095,7 +6679,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけない ほうが いいです",
      "kr": "켜지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -6103,7 +6688,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけなければ なりません",
      "kr": "켜야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -6111,7 +6697,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけなくても いいです",
      "kr": "켜지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -6119,7 +6706,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけないで",
      "kr": "켜지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -6127,7 +6715,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけよう",
      "kr": "켜자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -6135,7 +6724,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけようと おもいます",
      "kr": "켜려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -6143,7 +6733,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つける つもりです",
      "kr": "켤 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -6151,7 +6742,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つける よていです",
      "kr": "켤 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -6159,7 +6751,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけるそうです",
      "kr": "켠다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -6167,9 +6760,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけそうです",
      "kr": "켤 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -6186,84 +6781,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "かけます",
      "hira": "かけます",
      "kr": "씁니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "かけません",
      "hira": "かけません",
      "kr": "쓰지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "かけました",
      "hira": "かけました",
      "kr": "썼습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "かけませんでした",
      "hira": "かけませんでした",
      "kr": "쓰지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "かけたいです",
      "hira": "かけたいです",
      "kr": "쓰고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "かけに行きます",
      "hira": "かけにいきます",
      "kr": "쓰러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "かけましょう",
      "hira": "かけましょう",
      "kr": "씁시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "かけませんか",
      "hira": "かけませんか",
      "kr": "쓰지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "かけて",
      "hira": "かけて",
      "kr": "쓰고 / 써서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "かけています",
      "hira": "かけています",
      "kr": "쓰고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "かけてください",
      "hira": "かけてください",
      "kr": "써 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "かけてから",
      "hira": "かけてから",
      "kr": "쓰고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -6271,7 +6878,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけてみます",
      "kr": "써 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -6279,7 +6887,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけておきます",
      "kr": "써 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -6287,7 +6896,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけてしまいました",
      "kr": "써 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -6295,7 +6905,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけてもいいです",
      "kr": "써도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -6303,7 +6914,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけてはいけません",
      "kr": "써서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -6311,7 +6923,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけてばかりいます",
      "kr": "쓰고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -6319,7 +6932,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけたがっています",
      "kr": "쓰고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -6327,7 +6941,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけた",
      "kr": "썼다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -6335,7 +6950,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけたことがあります",
      "kr": "쓴 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -6343,7 +6959,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけたほうがいいです",
      "kr": "쓰는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -6351,7 +6968,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけたばかりです",
      "kr": "막 썼습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -6359,7 +6977,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけたり します",
      "kr": "쓰기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -6367,7 +6986,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけるかも しれません",
      "kr": "쓸지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -6375,7 +6995,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かける まえに",
      "kr": "쓰기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -6383,7 +7004,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけられる",
      "kr": "쓸 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -6391,7 +7013,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけられます",
      "kr": "쓸 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -6399,7 +7022,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけられません",
      "kr": "쓸 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -6407,7 +7031,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけることが できます",
      "kr": "쓸 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -6415,7 +7040,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけない",
      "kr": "쓰지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -6423,7 +7049,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけないで ください",
      "kr": "쓰지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -6431,7 +7058,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけない ほうが いいです",
      "kr": "쓰지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -6439,7 +7067,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけなければ なりません",
      "kr": "써야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -6447,7 +7076,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけなくても いいです",
      "kr": "쓰지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -6455,7 +7085,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけないで",
      "kr": "쓰지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -6463,7 +7094,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけよう",
      "kr": "쓰자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -6471,7 +7103,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけようと おもいます",
      "kr": "쓰려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -6479,7 +7112,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かける つもりです",
      "kr": "쓸 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -6487,7 +7121,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かける よていです",
      "kr": "쓸 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -6495,7 +7130,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけるそうです",
      "kr": "쓴다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -6503,9 +7139,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけそうです",
      "kr": "쓸 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h2"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -6522,84 +7160,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "しめます",
      "hira": "しめます",
      "kr": "맵니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "しめません",
      "hira": "しめません",
      "kr": "매지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "しめました",
      "hira": "しめました",
      "kr": "맸습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "しめませんでした",
      "hira": "しめませんでした",
      "kr": "매지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "しめたいです",
      "hira": "しめたいです",
      "kr": "매고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "しめに行きます",
      "hira": "しめにいきます",
      "kr": "매러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "しめましょう",
      "hira": "しめましょう",
      "kr": "맵시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "しめませんか",
      "hira": "しめませんか",
      "kr": "매지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "しめて",
      "hira": "しめて",
      "kr": "매고 / 매서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "しめています",
      "hira": "しめています",
      "kr": "매고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "しめてください",
      "hira": "しめてください",
      "kr": "매 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "しめてから",
      "hira": "しめてから",
      "kr": "매고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -6607,7 +7257,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめてみます",
      "kr": "매 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -6615,7 +7266,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめておきます",
      "kr": "매 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -6623,7 +7275,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめてしまいました",
      "kr": "매 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -6631,7 +7284,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめてもいいです",
      "kr": "매도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -6639,7 +7293,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめてはいけません",
      "kr": "매서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -6647,7 +7302,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめてばかりいます",
      "kr": "매고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -6655,7 +7311,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめたがっています",
      "kr": "매고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -6663,7 +7320,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめた",
      "kr": "맸다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -6671,7 +7329,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめたことがあります",
      "kr": "맨 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -6679,7 +7338,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめたほうがいいです",
      "kr": "매는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -6687,7 +7347,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめたばかりです",
      "kr": "막 맸습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -6695,7 +7356,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめたり します",
      "kr": "매기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -6703,7 +7365,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめるかも しれません",
      "kr": "맬지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -6711,7 +7374,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめる まえに",
      "kr": "매기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -6719,7 +7383,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめられる",
      "kr": "맬 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -6727,7 +7392,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめられます",
      "kr": "맬 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -6735,7 +7401,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめられません",
      "kr": "맬 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -6743,7 +7410,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめることが できます",
      "kr": "맬 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -6751,7 +7419,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめない",
      "kr": "매지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -6759,7 +7428,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめないで ください",
      "kr": "매지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -6767,7 +7437,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめない ほうが いいです",
      "kr": "매지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -6775,7 +7446,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめなければ なりません",
      "kr": "매야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -6783,7 +7455,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめなくても いいです",
      "kr": "매지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -6791,7 +7464,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめないで",
      "kr": "매지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -6799,7 +7473,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめよう",
      "kr": "매자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -6807,7 +7482,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめようと おもいます",
      "kr": "매려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -6815,7 +7491,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめる つもりです",
      "kr": "맬 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -6823,7 +7500,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめる よていです",
      "kr": "맬 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -6831,7 +7509,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめるそうです",
      "kr": "맨다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -6839,9 +7518,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "しめそうです",
      "kr": "맬 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h2"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -6858,84 +7539,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "着ます",
      "hira": "きます",
      "kr": "입습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "着ません",
      "hira": "きません",
      "kr": "입지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "着ました",
      "hira": "きました",
      "kr": "입었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "着ませんでした",
      "hira": "きませんでした",
      "kr": "입지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "着たいです",
      "hira": "きたいです",
      "kr": "입고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "着に行きます",
      "hira": "きにいきます",
      "kr": "입으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "着ましょう",
      "hira": "きましょう",
      "kr": "입읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "着ませんか",
      "hira": "きませんか",
      "kr": "입지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "着て",
      "hira": "きて",
      "kr": "입고 / 입어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "着ています",
      "hira": "きています",
      "kr": "입고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "着てください",
      "hira": "きてください",
      "kr": "입어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "着てから",
      "hira": "きてから",
      "kr": "입고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -6943,7 +7636,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きてみます",
      "kr": "입어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -6951,7 +7645,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きておきます",
      "kr": "입어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -6959,7 +7654,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きてしまいました",
      "kr": "입어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -6967,7 +7663,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きてもいいです",
      "kr": "입어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -6975,7 +7672,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きてはいけません",
      "kr": "입어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -6983,7 +7681,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きてばかりいます",
      "kr": "입고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -6991,7 +7690,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きたがっています",
      "kr": "입고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -6999,7 +7699,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きた",
      "kr": "입었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -7007,7 +7708,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きたことがあります",
      "kr": "입은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -7015,7 +7717,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きたほうがいいです",
      "kr": "입는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -7023,7 +7726,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きたばかりです",
      "kr": "막 입었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -7031,7 +7735,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きたり します",
      "kr": "입기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -7039,7 +7744,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きるかも しれません",
      "kr": "입을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -7047,7 +7753,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きる まえに",
      "kr": "입기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -7055,7 +7762,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きられる",
      "kr": "입을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -7063,7 +7771,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きられます",
      "kr": "입을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -7071,7 +7780,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きられません",
      "kr": "입을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -7079,7 +7789,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きることが できます",
      "kr": "입을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -7087,7 +7798,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きない",
      "kr": "입지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -7095,7 +7807,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きないで ください",
      "kr": "입지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -7103,7 +7816,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きない ほうが いいです",
      "kr": "입지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -7111,7 +7825,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きなければ なりません",
      "kr": "입어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -7119,7 +7834,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きなくても いいです",
      "kr": "입지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -7127,7 +7843,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きないで",
      "kr": "입지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -7135,7 +7852,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きよう",
      "kr": "입자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -7143,7 +7861,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きようと おもいます",
      "kr": "입으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -7151,7 +7870,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きる つもりです",
      "kr": "입을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -7159,7 +7879,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きる よていです",
      "kr": "입을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -7167,7 +7888,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きるそうです",
      "kr": "입는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -7175,9 +7897,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "きそうです",
      "kr": "입을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h2"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -7194,84 +7918,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "忘れます",
      "hira": "わすれます",
      "kr": "잊습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "忘れません",
      "hira": "わすれません",
      "kr": "잊지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "忘れました",
      "hira": "わすれました",
      "kr": "잊었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "忘れませんでした",
      "hira": "わすれませんでした",
      "kr": "잊지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "忘れたいです",
      "hira": "わすれたいです",
      "kr": "잊고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "忘れに行きます",
      "hira": "わすれにいきます",
      "kr": "잊으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "忘れましょう",
      "hira": "わすれましょう",
      "kr": "잊읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "忘れませんか",
      "hira": "わすれませんか",
      "kr": "잊지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "忘れて",
      "hira": "わすれて",
      "kr": "잊고 / 잊어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "忘れています",
      "hira": "わすれています",
      "kr": "잊고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "忘れてください",
      "hira": "わすれてください",
      "kr": "잊어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "忘れてから",
      "hira": "わすれてから",
      "kr": "잊고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -7279,7 +8015,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれてみます",
      "kr": "잊어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -7287,7 +8024,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれておきます",
      "kr": "잊어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -7295,7 +8033,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれてしまいました",
      "kr": "잊어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -7303,7 +8042,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれてもいいです",
      "kr": "잊어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -7311,7 +8051,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれてはいけません",
      "kr": "잊어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -7319,7 +8060,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれてばかりいます",
      "kr": "잊고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -7327,7 +8069,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれたがっています",
      "kr": "잊고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -7335,7 +8078,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれた",
      "kr": "잊었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -7343,7 +8087,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれたことがあります",
      "kr": "잊은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -7351,7 +8096,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれたほうがいいです",
      "kr": "잊는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -7359,7 +8105,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれたばかりです",
      "kr": "막 잊었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -7367,7 +8114,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれたり します",
      "kr": "잊기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -7375,7 +8123,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれるかも しれません",
      "kr": "잊을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -7383,7 +8132,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれる まえに",
      "kr": "잊기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -7391,7 +8141,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれられる",
      "kr": "잊을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -7399,7 +8150,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれられます",
      "kr": "잊을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -7407,7 +8159,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれられません",
      "kr": "잊을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -7415,7 +8168,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれることが できます",
      "kr": "잊을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -7423,7 +8177,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれない",
      "kr": "잊지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -7431,7 +8186,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれないで ください",
      "kr": "잊지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -7439,7 +8195,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれない ほうが いいです",
      "kr": "잊지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -7447,7 +8204,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれなければ なりません",
      "kr": "잊어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -7455,7 +8213,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれなくても いいです",
      "kr": "잊지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -7463,7 +8222,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれないで",
      "kr": "잊지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -7471,7 +8231,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれよう",
      "kr": "잊자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -7479,7 +8240,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれようと おもいます",
      "kr": "잊으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -7487,7 +8249,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれる つもりです",
      "kr": "잊을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -7495,7 +8258,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれる よていです",
      "kr": "잊을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -7503,7 +8267,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれるそうです",
      "kr": "잊는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -7511,10 +8276,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "わすれそうです",
      "kr": "잊을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -7531,84 +8298,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "止めます",
      "hira": "とめます",
      "kr": "세웁니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "止めません",
      "hira": "とめません",
      "kr": "세우지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "止めました",
      "hira": "とめました",
      "kr": "세웠습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "止めませんでした",
      "hira": "とめませんでした",
      "kr": "세우지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "止めたいです",
      "hira": "とめたいです",
      "kr": "세우고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "止めに行きます",
      "hira": "とめにいきます",
      "kr": "세우러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "止めましょう",
      "hira": "とめましょう",
      "kr": "세웁시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "止めませんか",
      "hira": "とめませんか",
      "kr": "세우지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "止めて",
      "hira": "とめて",
      "kr": "세우고 / 세워서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "止めています",
      "hira": "とめています",
      "kr": "세우고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "止めてください",
      "hira": "とめてください",
      "kr": "세워 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "止めてから",
      "hira": "とめてから",
      "kr": "세우고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -7616,7 +8395,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめてみます",
      "kr": "세워 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -7624,7 +8404,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめておきます",
      "kr": "세워 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -7632,7 +8413,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめてしまいました",
      "kr": "세워 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -7640,7 +8422,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめてもいいです",
      "kr": "세워도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -7648,7 +8431,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめてはいけません",
      "kr": "세워서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -7656,7 +8440,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめてばかりいます",
      "kr": "세우고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -7664,7 +8449,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめたがっています",
      "kr": "세우고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -7672,7 +8458,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめた",
      "kr": "세웠다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -7680,7 +8467,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめたことがあります",
      "kr": "세운 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -7688,7 +8476,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめたほうがいいです",
      "kr": "세우는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -7696,7 +8485,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめたばかりです",
      "kr": "막 세웠습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -7704,7 +8494,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめたり します",
      "kr": "세우기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -7712,7 +8503,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめるかも しれません",
      "kr": "세울지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -7720,7 +8512,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめる まえに",
      "kr": "세우기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -7728,7 +8521,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめられる",
      "kr": "세울 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -7736,7 +8530,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめられます",
      "kr": "세울 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -7744,7 +8539,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめられません",
      "kr": "세울 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -7752,7 +8548,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめることが できます",
      "kr": "세울 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -7760,7 +8557,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめない",
      "kr": "세우지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -7768,7 +8566,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめないで ください",
      "kr": "세우지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -7776,7 +8575,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめない ほうが いいです",
      "kr": "세우지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -7784,7 +8584,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめなければ なりません",
      "kr": "세워야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -7792,7 +8593,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめなくても いいです",
      "kr": "세우지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -7800,7 +8602,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめないで",
      "kr": "세우지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -7808,7 +8611,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめよう",
      "kr": "세우자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -7816,7 +8620,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめようと おもいます",
      "kr": "세우려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -7824,7 +8629,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめる つもりです",
      "kr": "세울 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -7832,7 +8638,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめる よていです",
      "kr": "세울 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -7840,7 +8647,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめるそうです",
      "kr": "세운다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -7848,10 +8656,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "とめそうです",
      "kr": "세울 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -7868,84 +8678,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "つれます",
      "hira": "つれます",
      "kr": "데려갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "つれません",
      "hira": "つれません",
      "kr": "데려가지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "つれました",
      "hira": "つれました",
      "kr": "데려갔습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "つれませんでした",
      "hira": "つれませんでした",
      "kr": "데려가지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "つれたいです",
      "hira": "つれたいです",
      "kr": "데려가고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "つれに行きます",
      "hira": "つれにいきます",
      "kr": "데려가러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "つれましょう",
      "hira": "つれましょう",
      "kr": "데려갑시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "つれませんか",
      "hira": "つれませんか",
      "kr": "데려가지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "つれて",
      "hira": "つれて",
      "kr": "데려가고 / 데려가서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "つれています",
      "hira": "つれています",
      "kr": "데려가고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "つれてください",
      "hira": "つれてください",
      "kr": "데려가 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "つれてから",
      "hira": "つれてから",
      "kr": "데려가고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -7953,7 +8775,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれてみます",
      "kr": "데려가 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -7961,7 +8784,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれておきます",
      "kr": "데려가 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -7969,7 +8793,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれてしまいました",
      "kr": "데려가 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -7977,7 +8802,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれてもいいです",
      "kr": "데려가도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -7985,7 +8811,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれてはいけません",
      "kr": "데려가서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -7993,7 +8820,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれてばかりいます",
      "kr": "데려가고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -8001,7 +8829,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれたがっています",
      "kr": "데려가고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -8009,7 +8838,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれた",
      "kr": "데려갔다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -8017,7 +8847,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれたことがあります",
      "kr": "데려간 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -8025,7 +8856,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれたほうがいいです",
      "kr": "데려가는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -8033,7 +8865,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれたばかりです",
      "kr": "막 데려갔습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -8041,7 +8874,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれたり します",
      "kr": "데려가기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -8049,7 +8883,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれるかも しれません",
      "kr": "데려갈지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -8057,7 +8892,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれる まえに",
      "kr": "데려가기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -8065,7 +8901,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれられる",
      "kr": "데려갈 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -8073,7 +8910,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれられます",
      "kr": "데려갈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -8081,7 +8919,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれられません",
      "kr": "데려갈 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -8089,7 +8928,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれることが できます",
      "kr": "데려갈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -8097,7 +8937,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれない",
      "kr": "데려가지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -8105,7 +8946,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれないで ください",
      "kr": "데려가지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -8113,7 +8955,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれない ほうが いいです",
      "kr": "데려가지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -8121,7 +8964,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれなければ なりません",
      "kr": "데려가야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -8129,7 +8973,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれなくても いいです",
      "kr": "데려가지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -8137,7 +8982,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれないで",
      "kr": "데려가지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -8145,7 +8991,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれよう",
      "kr": "데려가자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -8153,7 +9000,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれようと おもいます",
      "kr": "데려가려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -8161,7 +9009,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれる つもりです",
      "kr": "데려갈 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -8169,7 +9018,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれる よていです",
      "kr": "데려갈 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -8177,7 +9027,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれるそうです",
      "kr": "데려간다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -8185,10 +9036,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "つれそうです",
      "kr": "데려갈 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -8205,56 +9058,64 @@ window.LESSONS_DB["verb"] = {
      "ja": "やせます",
      "hira": "やせます",
      "kr": "살이 빠집니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "やせません",
      "hira": "やせません",
      "kr": "살이 빠지지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "やせました",
      "hira": "やせました",
      "kr": "살이 빠졌습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "やせませんでした",
      "hira": "やせませんでした",
      "kr": "살이 빠지지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "やせたいです",
      "hira": "やせたいです",
      "kr": "살이 빠지고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "やせて",
      "hira": "やせて",
      "kr": "살이 빠지고 / 살이 빠져서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "やせています",
      "hira": "やせています",
      "kr": "말랐습니다 (마른 상태)",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "やせてから",
      "hira": "やせてから",
      "kr": "살이 빠지고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -8262,7 +9123,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせてしまいました",
      "kr": "살이 빠져 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -8270,7 +9132,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせてもいいです",
      "kr": "살이 빠져도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -8278,7 +9141,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせてはいけません",
      "kr": "살이 빠져서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -8286,7 +9150,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせたがっています",
      "kr": "살이 빠지고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -8294,7 +9159,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせた",
      "kr": "살이 빠졌다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -8302,7 +9168,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせたことがあります",
      "kr": "살이 빠진 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -8310,7 +9177,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせたばかりです",
      "kr": "막 살이 빠졌습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -8318,7 +9186,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせたり します",
      "kr": "살이 빠지기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -8326,7 +9195,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせるかも しれません",
      "kr": "살이 빠질지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -8334,7 +9204,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせる まえに",
      "kr": "살이 빠지기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -8342,7 +9213,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせられる",
      "kr": "살이 빠질 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -8350,7 +9222,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせられます",
      "kr": "살이 빠질 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -8358,7 +9231,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせられません",
      "kr": "살이 빠질 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -8366,7 +9240,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせることが できます",
      "kr": "살이 빠질 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -8374,7 +9249,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせない",
      "kr": "살이 빠지지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -8382,7 +9258,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせないで ください",
      "kr": "살이 빠지지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -8390,7 +9267,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせない ほうが いいです",
      "kr": "살이 빠지지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -8398,7 +9276,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせなければ なりません",
      "kr": "살이 빠져야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -8406,7 +9285,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせなくても いいです",
      "kr": "살이 빠지지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -8414,7 +9294,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせないで",
      "kr": "살이 빠지지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -8422,7 +9303,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせよう",
      "kr": "살이 빠지자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -8430,7 +9312,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせようと おもいます",
      "kr": "살이 빠지려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -8438,7 +9321,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせる つもりです",
      "kr": "살이 빠질 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -8446,7 +9330,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせる よていです",
      "kr": "살이 빠질 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -8454,7 +9339,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせるそうです",
      "kr": "살이 빠진다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -8462,10 +9348,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "やせそうです",
      "kr": "살이 빠질 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -8482,84 +9370,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "始めます",
      "hira": "はじめます",
      "kr": "시작합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "始めません",
      "hira": "はじめません",
      "kr": "시작하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "始めました",
      "hira": "はじめました",
      "kr": "시작했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "始めませんでした",
      "hira": "はじめませんでした",
      "kr": "시작하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "始めたいです",
      "hira": "はじめたいです",
      "kr": "시작하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "始めに行きます",
      "hira": "はじめにいきます",
      "kr": "시작하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "始めましょう",
      "hira": "はじめましょう",
      "kr": "시작합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "始めませんか",
      "hira": "はじめませんか",
      "kr": "시작하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "始めて",
      "hira": "はじめて",
      "kr": "시작하고 / 시작해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "始めています",
      "hira": "はじめています",
      "kr": "시작하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "始めてください",
      "hira": "はじめてください",
      "kr": "시작해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "始めてから",
      "hira": "はじめてから",
      "kr": "시작하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -8567,7 +9467,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめてみます",
      "kr": "시작해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -8575,7 +9476,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめておきます",
      "kr": "시작해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -8583,7 +9485,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめてしまいました",
      "kr": "시작해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -8591,7 +9494,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめてもいいです",
      "kr": "시작해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -8599,7 +9503,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめてはいけません",
      "kr": "시작해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -8607,7 +9512,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめてばかりいます",
      "kr": "시작하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -8615,7 +9521,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめたがっています",
      "kr": "시작하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -8623,7 +9530,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめた",
      "kr": "시작했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -8631,7 +9539,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめたことがあります",
      "kr": "시작한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -8639,7 +9548,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめたほうがいいです",
      "kr": "시작하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -8647,7 +9557,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめたばかりです",
      "kr": "막 시작했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -8655,7 +9566,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめたり します",
      "kr": "시작하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -8663,7 +9575,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめるかも しれません",
      "kr": "시작할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -8671,7 +9584,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめる まえに",
      "kr": "시작하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -8679,7 +9593,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめられる",
      "kr": "시작할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -8687,7 +9602,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめられます",
      "kr": "시작할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -8695,7 +9611,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめられません",
      "kr": "시작할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -8703,7 +9620,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめることが できます",
      "kr": "시작할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -8711,7 +9629,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめない",
      "kr": "시작하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -8719,7 +9638,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめないで ください",
      "kr": "시작하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -8727,7 +9647,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめない ほうが いいです",
      "kr": "시작하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -8735,7 +9656,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめなければ なりません",
      "kr": "시작해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -8743,7 +9665,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめなくても いいです",
      "kr": "시작하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -8751,7 +9674,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめないで",
      "kr": "시작하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -8759,7 +9683,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめよう",
      "kr": "시작하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -8767,7 +9692,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめようと おもいます",
      "kr": "시작하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -8775,7 +9701,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめる つもりです",
      "kr": "시작할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -8783,7 +9710,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめる よていです",
      "kr": "시작할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -8791,7 +9719,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめるそうです",
      "kr": "시작한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -8799,10 +9728,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "はじめそうです",
      "kr": "시작할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 5
+   "since": 5,
+   "fromLesson": "h4"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -8819,84 +9750,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "出ます",
      "hira": "でます",
      "kr": "나섭니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "出ません",
      "hira": "でません",
      "kr": "나서지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "出ました",
      "hira": "でました",
      "kr": "나섰습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "出ませんでした",
      "hira": "でませんでした",
      "kr": "나서지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "出たいです",
      "hira": "でたいです",
      "kr": "나서고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "出に行きます",
      "hira": "でにいきます",
      "kr": "나서러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "出ましょう",
      "hira": "でましょう",
      "kr": "나섭시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "出ませんか",
      "hira": "でませんか",
      "kr": "나서지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "出て",
      "hira": "でて",
      "kr": "나서고 / 나서서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "出ています",
      "hira": "でています",
      "kr": "나서고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "出てください",
      "hira": "でてください",
      "kr": "나서 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "出てから",
      "hira": "でてから",
      "kr": "나서고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -8904,7 +9847,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でてみます",
      "kr": "나서 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -8912,7 +9856,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でておきます",
      "kr": "나서 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -8920,7 +9865,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でてしまいました",
      "kr": "나서 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -8928,7 +9874,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でてもいいです",
      "kr": "나서도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -8936,7 +9883,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でてはいけません",
      "kr": "나서서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -8944,7 +9892,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でてばかりいます",
      "kr": "나서고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -8952,7 +9901,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でたがっています",
      "kr": "나서고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -8960,7 +9910,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でた",
      "kr": "나섰다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -8968,7 +9919,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でたことがあります",
      "kr": "나선 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -8976,7 +9928,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でたほうがいいです",
      "kr": "나서는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -8984,7 +9937,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でたばかりです",
      "kr": "막 나섰습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -8992,7 +9946,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でたり します",
      "kr": "나서기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -9000,7 +9955,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でるかも しれません",
      "kr": "나설지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -9008,7 +9964,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でる まえに",
      "kr": "나서기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -9016,7 +9973,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でられる",
      "kr": "나설 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -9024,7 +9982,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でられます",
      "kr": "나설 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -9032,7 +9991,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でられません",
      "kr": "나설 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -9040,7 +10000,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でることが できます",
      "kr": "나설 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -9048,7 +10009,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でない",
      "kr": "나서지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -9056,7 +10018,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でないで ください",
      "kr": "나서지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -9064,7 +10027,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でない ほうが いいです",
      "kr": "나서지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -9072,7 +10036,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でなければ なりません",
      "kr": "나서야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -9080,7 +10045,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でなくても いいです",
      "kr": "나서지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -9088,7 +10054,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でないで",
      "kr": "나서지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -9096,7 +10063,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でよう",
      "kr": "나서자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -9104,7 +10072,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でようと おもいます",
      "kr": "나서려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -9112,7 +10081,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でる つもりです",
      "kr": "나설 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -9120,7 +10090,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でる よていです",
      "kr": "나설 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -9128,7 +10099,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "でるそうです",
      "kr": "나선다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -9136,10 +10108,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "でそうです",
      "kr": "나설 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 5
+   "since": 5,
+   "fromLesson": "h4"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -9156,84 +10130,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "やめます",
      "hira": "やめます",
      "kr": "그만둡니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "やめません",
      "hira": "やめません",
      "kr": "그만두지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "やめました",
      "hira": "やめました",
      "kr": "그만뒀습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "やめませんでした",
      "hira": "やめませんでした",
      "kr": "그만두지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "やめたいです",
      "hira": "やめたいです",
      "kr": "그만두고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "やめに行きます",
      "hira": "やめにいきます",
      "kr": "그만두러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "やめましょう",
      "hira": "やめましょう",
      "kr": "그만둡시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "やめませんか",
      "hira": "やめませんか",
      "kr": "그만두지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "やめて",
      "hira": "やめて",
      "kr": "그만두고 / 그만둬서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "やめています",
      "hira": "やめています",
      "kr": "그만두고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "やめてください",
      "hira": "やめてください",
      "kr": "그만둬 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "やめてから",
      "hira": "やめてから",
      "kr": "그만두고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -9241,7 +10227,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめてみます",
      "kr": "그만둬 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -9249,7 +10236,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめておきます",
      "kr": "그만둬 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -9257,7 +10245,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめてしまいました",
      "kr": "그만둬 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -9265,7 +10254,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめてもいいです",
      "kr": "그만둬도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -9273,7 +10263,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめてはいけません",
      "kr": "그만둬서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -9281,7 +10272,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめてばかりいます",
      "kr": "그만두고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -9289,7 +10281,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめたがっています",
      "kr": "그만두고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -9297,7 +10290,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめた",
      "kr": "그만뒀다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -9305,7 +10299,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめたことがあります",
      "kr": "그만둔 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -9313,7 +10308,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめたほうがいいです",
      "kr": "그만두는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -9321,7 +10317,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめたばかりです",
      "kr": "막 그만뒀습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -9329,7 +10326,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめたり します",
      "kr": "그만두기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -9337,7 +10335,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめるかも しれません",
      "kr": "그만둘지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -9345,7 +10344,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめる まえに",
      "kr": "그만두기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -9353,7 +10353,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめられる",
      "kr": "그만둘 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -9361,7 +10362,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめられます",
      "kr": "그만둘 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -9369,7 +10371,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめられません",
      "kr": "그만둘 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -9377,7 +10380,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめることが できます",
      "kr": "그만둘 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -9385,7 +10389,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめない",
      "kr": "그만두지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -9393,7 +10398,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめないで ください",
      "kr": "그만두지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -9401,7 +10407,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめない ほうが いいです",
      "kr": "그만두지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -9409,7 +10416,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめなければ なりません",
      "kr": "그만둬야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -9417,7 +10425,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめなくても いいです",
      "kr": "그만두지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -9425,7 +10434,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめないで",
      "kr": "그만두지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -9433,7 +10443,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめよう",
      "kr": "그만두자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -9441,7 +10452,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめようと おもいます",
      "kr": "그만두려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -9449,7 +10461,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめる つもりです",
      "kr": "그만둘 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -9457,7 +10470,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめる よていです",
      "kr": "그만둘 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -9465,7 +10479,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめるそうです",
      "kr": "그만둔다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -9473,10 +10488,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "やめそうです",
      "kr": "그만둘 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 5
+   "since": 5,
+   "fromLesson": "h4"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -9493,84 +10510,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "できます",
      "hira": "できます",
      "kr": "생깁니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "できません",
      "hira": "できません",
      "kr": "생기지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "できました",
      "hira": "できました",
      "kr": "생겼습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "できませんでした",
      "hira": "できませんでした",
      "kr": "생기지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "できたいです",
      "hira": "できたいです",
      "kr": "생기고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "できに行きます",
      "hira": "できにいきます",
      "kr": "생기러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "できましょう",
      "hira": "できましょう",
      "kr": "생깁시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "できませんか",
      "hira": "できませんか",
      "kr": "생기지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "できて",
      "hira": "できて",
      "kr": "생기고 / 생겨서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "できています",
      "hira": "できています",
      "kr": "생기고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "できてください",
      "hira": "できてください",
      "kr": "생겨 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "できてから",
      "hira": "できてから",
      "kr": "생기고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -9578,7 +10607,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できてみます",
      "kr": "생겨 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -9586,7 +10616,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できておきます",
      "kr": "생겨 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -9594,7 +10625,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できてしまいました",
      "kr": "생겨 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -9602,7 +10634,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できてもいいです",
      "kr": "생겨도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -9610,7 +10643,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できてはいけません",
      "kr": "생겨서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -9618,7 +10652,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できてばかりいます",
      "kr": "생기고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -9626,7 +10661,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できたがっています",
      "kr": "생기고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -9634,7 +10670,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できた",
      "kr": "생겼다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -9642,7 +10679,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できたことがあります",
      "kr": "생긴 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -9650,7 +10688,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できたほうがいいです",
      "kr": "생기는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -9658,7 +10697,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できたばかりです",
      "kr": "막 생겼습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -9666,7 +10706,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できたり します",
      "kr": "생기기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -9674,7 +10715,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できるかも しれません",
      "kr": "생길지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -9682,7 +10724,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できる まえに",
      "kr": "생기기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -9690,7 +10733,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できない",
      "kr": "생기지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -9698,7 +10742,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できない ほうが いいです",
      "kr": "생기지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -9706,7 +10751,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できなくても いいです",
      "kr": "생기지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -9714,7 +10760,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できないで",
      "kr": "생기지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -9722,7 +10769,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "できるそうです",
      "kr": "생긴다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -9730,10 +10778,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "できそうです",
      "kr": "생길 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 5
+   "since": 5,
+   "fromLesson": "h4"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -9750,49 +10800,56 @@ window.LESSONS_DB["verb"] = {
      "ja": "晴れます",
      "hira": "はれます",
      "kr": "갭니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "晴れません",
      "hira": "はれません",
      "kr": "개지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "晴れました",
      "hira": "はれました",
      "kr": "갰습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "晴れませんでした",
      "hira": "はれませんでした",
      "kr": "개지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "晴れて",
      "hira": "はれて",
      "kr": "개고 / 개서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "晴れています",
      "hira": "はれています",
      "kr": "개고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "晴れてから",
      "hira": "はれてから",
      "kr": "개고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -9800,7 +10857,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれてしまいました",
      "kr": "개 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -9808,7 +10866,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれてもいいです",
      "kr": "개도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -9816,7 +10875,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれてばかりいます",
      "kr": "개고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -9824,7 +10884,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれた",
      "kr": "갰다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -9832,7 +10893,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれたことがあります",
      "kr": "갠 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -9840,7 +10902,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれたばかりです",
      "kr": "막 갰습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -9848,7 +10911,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれたり します",
      "kr": "개기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -9856,7 +10920,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれるかも しれません",
      "kr": "갤지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -9864,7 +10929,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれる まえに",
      "kr": "개기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -9872,7 +10938,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれない",
      "kr": "개지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -9880,7 +10947,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれるそうです",
      "kr": "갠다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -9888,10 +10956,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "はれそうです",
      "kr": "갤 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 6
+   "since": 6,
+   "fromLesson": "h5"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -9908,84 +10978,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "受けます",
      "hira": "うけます",
      "kr": "받습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "受けません",
      "hira": "うけません",
      "kr": "받지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "受けました",
      "hira": "うけました",
      "kr": "받았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "受けませんでした",
      "hira": "うけませんでした",
      "kr": "받지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "受けたいです",
      "hira": "うけたいです",
      "kr": "받고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "受けに行きます",
      "hira": "うけにいきます",
      "kr": "받으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "受けましょう",
      "hira": "うけましょう",
      "kr": "받읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "受けませんか",
      "hira": "うけませんか",
      "kr": "받지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "受けて",
      "hira": "うけて",
      "kr": "받고 / 받아서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "受けています",
      "hira": "うけています",
      "kr": "받고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "受けてください",
      "hira": "うけてください",
      "kr": "받아 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "受けてから",
      "hira": "うけてから",
      "kr": "받고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -9993,7 +11075,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけてみます",
      "kr": "받아 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -10001,7 +11084,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけておきます",
      "kr": "받아 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -10009,7 +11093,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけてしまいました",
      "kr": "받아 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -10017,7 +11102,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけてもいいです",
      "kr": "받아도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -10025,7 +11111,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけてはいけません",
      "kr": "받아서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -10033,7 +11120,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけてばかりいます",
      "kr": "받고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -10041,7 +11129,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけたがっています",
      "kr": "받고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -10049,7 +11138,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけた",
      "kr": "받았다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -10057,7 +11147,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけたことがあります",
      "kr": "받은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -10065,7 +11156,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけたほうがいいです",
      "kr": "받는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -10073,7 +11165,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけたばかりです",
      "kr": "막 받았습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -10081,7 +11174,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけたり します",
      "kr": "받기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -10089,7 +11183,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけるかも しれません",
      "kr": "받을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -10097,7 +11192,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うける まえに",
      "kr": "받기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -10105,7 +11201,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけられる",
      "kr": "받을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -10113,7 +11210,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけられます",
      "kr": "받을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -10121,7 +11219,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけられません",
      "kr": "받을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -10129,7 +11228,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけることが できます",
      "kr": "받을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -10137,7 +11237,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけない",
      "kr": "받지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -10145,7 +11246,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけないで ください",
      "kr": "받지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -10153,7 +11255,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけない ほうが いいです",
      "kr": "받지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -10161,7 +11264,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけなければ なりません",
      "kr": "받아야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -10169,7 +11273,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけなくても いいです",
      "kr": "받지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -10177,7 +11282,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけないで",
      "kr": "받지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -10185,7 +11291,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけよう",
      "kr": "받자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -10193,7 +11300,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけようと おもいます",
      "kr": "받으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -10201,7 +11309,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うける つもりです",
      "kr": "받을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -10209,7 +11318,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うける よていです",
      "kr": "받을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -10217,7 +11327,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけるそうです",
      "kr": "받는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -10225,10 +11336,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "うけそうです",
      "kr": "받을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h7"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -10245,84 +11358,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "覚えます",
      "hira": "おぼえます",
      "kr": "외웁니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "覚えません",
      "hira": "おぼえません",
      "kr": "외우지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "覚えました",
      "hira": "おぼえました",
      "kr": "외웠습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "覚えませんでした",
      "hira": "おぼえませんでした",
      "kr": "외우지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "覚えたいです",
      "hira": "おぼえたいです",
      "kr": "외우고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "覚えに行きます",
      "hira": "おぼえにいきます",
      "kr": "외우러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "覚えましょう",
      "hira": "おぼえましょう",
      "kr": "외웁시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "覚えませんか",
      "hira": "おぼえませんか",
      "kr": "외우지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "覚えて",
      "hira": "おぼえて",
      "kr": "외우고 / 외워서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "覚えています",
      "hira": "おぼえています",
      "kr": "외우고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "覚えてください",
      "hira": "おぼえてください",
      "kr": "외워 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "覚えてから",
      "hira": "おぼえてから",
      "kr": "외우고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -10330,7 +11455,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえてみます",
      "kr": "외워 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -10338,7 +11464,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえておきます",
      "kr": "외워 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -10346,7 +11473,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえてしまいました",
      "kr": "외워 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -10354,7 +11482,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえてもいいです",
      "kr": "외워도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -10362,7 +11491,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえてはいけません",
      "kr": "외워서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -10370,7 +11500,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえてばかりいます",
      "kr": "외우고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -10378,7 +11509,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえたがっています",
      "kr": "외우고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -10386,7 +11518,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえた",
      "kr": "외웠다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -10394,7 +11527,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえたことがあります",
      "kr": "외운 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -10402,7 +11536,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえたほうがいいです",
      "kr": "외우는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -10410,7 +11545,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえたばかりです",
      "kr": "막 외웠습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -10418,7 +11554,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえたり します",
      "kr": "외우기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -10426,7 +11563,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえるかも しれません",
      "kr": "외울지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -10434,7 +11572,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえる まえに",
      "kr": "외우기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -10442,7 +11581,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえられる",
      "kr": "외울 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -10450,7 +11590,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえられます",
      "kr": "외울 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -10458,7 +11599,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえられません",
      "kr": "외울 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -10466,7 +11608,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえることが できます",
      "kr": "외울 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -10474,7 +11617,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえない",
      "kr": "외우지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -10482,7 +11626,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえないで ください",
      "kr": "외우지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -10490,7 +11635,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえない ほうが いいです",
      "kr": "외우지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -10498,7 +11644,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえなければ なりません",
      "kr": "외워야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -10506,7 +11653,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえなくても いいです",
      "kr": "외우지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -10514,7 +11662,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえないで",
      "kr": "외우지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -10522,7 +11671,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえよう",
      "kr": "외우자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -10530,7 +11680,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえようと おもいます",
      "kr": "외우려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -10538,7 +11689,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえる つもりです",
      "kr": "외울 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -10546,7 +11698,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえる よていです",
      "kr": "외울 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -10554,7 +11707,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえるそうです",
      "kr": "외운다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -10562,10 +11716,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "おぼえそうです",
      "kr": "외울 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "15"
   },
   {
    "cat": "2그룹 (1단 동사)",
@@ -10582,84 +11738,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "落ちます",
      "hira": "おちます",
      "kr": "떨어집니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "落ちません",
      "hira": "おちません",
      "kr": "떨어지지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "落ちました",
      "hira": "おちました",
      "kr": "떨어졌습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "落ちませんでした",
      "hira": "おちませんでした",
      "kr": "떨어지지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "落ちたいです",
      "hira": "おちたいです",
      "kr": "떨어지고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "落ちに行きます",
      "hira": "おちにいきます",
      "kr": "떨어지러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "落ちましょう",
      "hira": "おちましょう",
      "kr": "떨어집시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "落ちませんか",
      "hira": "おちませんか",
      "kr": "떨어지지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "落ちて",
      "hira": "おちて",
      "kr": "떨어지고 / 떨어져서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "落ちています",
      "hira": "おちています",
      "kr": "떨어지고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "落ちてください",
      "hira": "おちてください",
      "kr": "떨어져 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "落ちてから",
      "hira": "おちてから",
      "kr": "떨어지고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -10667,7 +11835,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちてみます",
      "kr": "떨어져 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -10675,7 +11844,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちておきます",
      "kr": "떨어져 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -10683,7 +11853,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちてしまいました",
      "kr": "떨어져 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -10691,7 +11862,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちてもいいです",
      "kr": "떨어져도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -10699,7 +11871,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちてはいけません",
      "kr": "떨어져서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -10707,7 +11880,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちてばかりいます",
      "kr": "떨어지고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -10715,7 +11889,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちたがっています",
      "kr": "떨어지고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -10723,7 +11898,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちた",
      "kr": "떨어졌다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -10731,7 +11907,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちたことがあります",
      "kr": "떨어진 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -10739,7 +11916,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちたほうがいいです",
      "kr": "떨어지는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -10747,7 +11925,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちたばかりです",
      "kr": "막 떨어졌습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -10755,7 +11934,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちたり します",
      "kr": "떨어지기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -10763,7 +11943,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちるかも しれません",
      "kr": "떨어질지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -10771,7 +11952,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちる まえに",
      "kr": "떨어지기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -10779,7 +11961,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちられる",
      "kr": "떨어질 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -10787,7 +11970,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちられます",
      "kr": "떨어질 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -10795,7 +11979,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちられません",
      "kr": "떨어질 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -10803,7 +11988,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちることが できます",
      "kr": "떨어질 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -10811,7 +11997,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちない",
      "kr": "떨어지지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -10819,7 +12006,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちないで ください",
      "kr": "떨어지지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -10827,7 +12015,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちない ほうが いいです",
      "kr": "떨어지지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -10835,7 +12024,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちなければ なりません",
      "kr": "떨어져야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -10843,7 +12033,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちなくても いいです",
      "kr": "떨어지지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -10851,7 +12042,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちないで",
      "kr": "떨어지지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -10859,7 +12051,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちよう",
      "kr": "떨어지자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -10867,7 +12060,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちようと おもいます",
      "kr": "떨어지려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -10875,7 +12069,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちる つもりです",
      "kr": "떨어질 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -10883,7 +12078,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちる よていです",
      "kr": "떨어질 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -10891,7 +12087,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちるそうです",
      "kr": "떨어진다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -10899,10 +12096,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "おちそうです",
      "kr": "떨어질 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h8"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -10918,84 +12117,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "買います",
      "hira": "かいます",
      "kr": "삽니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "買いません",
      "hira": "かいません",
      "kr": "사지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "買いました",
      "hira": "かいました",
      "kr": "샀습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "買いませんでした",
      "hira": "かいませんでした",
      "kr": "사지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "買いたいです",
      "hira": "かいたいです",
      "kr": "사고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "買いに行きます",
      "hira": "かいにいきます",
      "kr": "사러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "買いましょう",
      "hira": "かいましょう",
      "kr": "삽시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "買いませんか",
      "hira": "かいませんか",
      "kr": "사지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "買って",
      "hira": "かって",
      "kr": "사고 / 사서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "買っています",
      "hira": "かっています",
      "kr": "사고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "買ってください",
      "hira": "かってください",
      "kr": "사 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "買ってから",
      "hira": "かってから",
      "kr": "사고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -11003,7 +12214,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かってみます",
      "kr": "사 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -11011,7 +12223,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かっておきます",
      "kr": "사 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -11019,7 +12232,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かってしまいました",
      "kr": "사 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -11027,7 +12241,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かってもいいです",
      "kr": "사도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -11035,7 +12250,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かってはいけません",
      "kr": "사서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -11043,7 +12259,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かってばかりいます",
      "kr": "사고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -11051,7 +12268,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいたがっています",
      "kr": "사고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -11059,7 +12277,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かった",
      "kr": "샀다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -11067,7 +12286,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かったことがあります",
      "kr": "산 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -11075,7 +12295,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かったほうがいいです",
      "kr": "사는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -11083,7 +12304,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かったばかりです",
      "kr": "막 샀습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -11091,7 +12313,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かったり します",
      "kr": "사기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -11099,7 +12322,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かうかも しれません",
      "kr": "살지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -11107,7 +12331,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かう まえに",
      "kr": "사기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -11115,7 +12340,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえる",
      "kr": "살 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -11123,7 +12349,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえます",
      "kr": "살 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -11131,7 +12358,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえません",
      "kr": "살 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -11139,7 +12367,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かうことが できます",
      "kr": "살 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -11147,7 +12376,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かわない",
      "kr": "사지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -11155,7 +12385,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かわないで ください",
      "kr": "사지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -11163,7 +12394,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かわない ほうが いいです",
      "kr": "사지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -11171,7 +12403,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かわなければ なりません",
      "kr": "사야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -11179,7 +12412,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かわなくても いいです",
      "kr": "사지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -11187,7 +12421,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かわないで",
      "kr": "사지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -11195,7 +12430,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かおう",
      "kr": "사자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -11203,7 +12439,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かおうと おもいます",
      "kr": "사려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -11211,7 +12448,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かう つもりです",
      "kr": "살 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -11219,7 +12457,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かう よていです",
      "kr": "살 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -11227,7 +12466,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かうそうです",
      "kr": "산다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -11235,9 +12475,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいそうです",
      "kr": "살 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -11253,84 +12495,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "会います",
      "hira": "あいます",
      "kr": "만납니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "会いません",
      "hira": "あいません",
      "kr": "만나지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "会いました",
      "hira": "あいました",
      "kr": "만났습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "会いませんでした",
      "hira": "あいませんでした",
      "kr": "만나지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "会いたいです",
      "hira": "あいたいです",
      "kr": "만나고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "会いに行きます",
      "hira": "あいにいきます",
      "kr": "만나러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "会いましょう",
      "hira": "あいましょう",
      "kr": "만납시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "会いませんか",
      "hira": "あいませんか",
      "kr": "만나지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "会って",
      "hira": "あって",
      "kr": "만나고 / 만나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "会っています",
      "hira": "あっています",
      "kr": "만나고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "会ってください",
      "hira": "あってください",
      "kr": "만나 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "会ってから",
      "hira": "あってから",
      "kr": "만나고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -11338,7 +12592,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あってみます",
      "kr": "만나 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -11346,7 +12601,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あっておきます",
      "kr": "만나 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -11354,7 +12610,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あってしまいました",
      "kr": "만나 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -11362,7 +12619,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あってもいいです",
      "kr": "만나도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -11370,7 +12628,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あってはいけません",
      "kr": "만나서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -11378,7 +12637,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あってばかりいます",
      "kr": "만나고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -11386,7 +12646,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あいたがっています",
      "kr": "만나고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -11394,7 +12655,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あった",
      "kr": "만났다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -11402,7 +12664,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あったことがあります",
      "kr": "만난 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -11410,7 +12673,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あったほうがいいです",
      "kr": "만나는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -11418,7 +12682,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あったばかりです",
      "kr": "막 만났습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -11426,7 +12691,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あったり します",
      "kr": "만나기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -11434,7 +12700,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あうかも しれません",
      "kr": "만날지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -11442,7 +12709,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あう まえに",
      "kr": "만나기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -11450,7 +12718,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あえる",
      "kr": "만날 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -11458,7 +12727,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あえます",
      "kr": "만날 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -11466,7 +12736,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あえません",
      "kr": "만날 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -11474,7 +12745,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あうことが できます",
      "kr": "만날 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -11482,7 +12754,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あわない",
      "kr": "만나지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -11490,7 +12763,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あわないで ください",
      "kr": "만나지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -11498,7 +12772,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あわない ほうが いいです",
      "kr": "만나지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -11506,7 +12781,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あわなければ なりません",
      "kr": "만나야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -11514,7 +12790,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あわなくても いいです",
      "kr": "만나지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -11522,7 +12799,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あわないで",
      "kr": "만나지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -11530,7 +12808,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あおう",
      "kr": "만나자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -11538,7 +12817,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あおうと おもいます",
      "kr": "만나려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -11546,7 +12826,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あう つもりです",
      "kr": "만날 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -11554,7 +12835,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あう よていです",
      "kr": "만날 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -11562,7 +12844,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あうそうです",
      "kr": "만난다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -11570,9 +12853,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "あいそうです",
      "kr": "만날 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -11588,77 +12873,88 @@ window.LESSONS_DB["verb"] = {
      "ja": "行きます",
      "hira": "いきます",
      "kr": "갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "行きません",
      "hira": "いきません",
      "kr": "가지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "行きました",
      "hira": "いきました",
      "kr": "갔습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "行きませんでした",
      "hira": "いきませんでした",
      "kr": "가지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "行きたいです",
      "hira": "いきたいです",
      "kr": "가고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "行きましょう",
      "hira": "いきましょう",
      "kr": "갑시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "行きませんか",
      "hira": "いきませんか",
      "kr": "가지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "行って",
      "hira": "いって",
      "kr": "가고 / 가서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "行っています",
      "hira": "いっています",
      "kr": "가고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "行ってください",
      "hira": "いってください",
      "kr": "가 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "行ってから",
      "hira": "いってから",
      "kr": "가고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -11666,7 +12962,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いってみます",
      "kr": "가 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -11674,7 +12971,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いっておきます",
      "kr": "가 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -11682,7 +12980,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いってしまいました",
      "kr": "가 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -11690,7 +12989,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いってもいいです",
      "kr": "가도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -11698,7 +12998,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いってはいけません",
      "kr": "가서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -11706,7 +13007,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いってばかりいます",
      "kr": "가고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -11714,7 +13016,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いきたがっています",
      "kr": "가고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -11722,7 +13025,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いった",
      "kr": "갔다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -11730,7 +13034,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いったことがあります",
      "kr": "간 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -11738,7 +13043,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いったほうがいいです",
      "kr": "가는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -11746,7 +13052,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いったばかりです",
      "kr": "막 갔습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -11754,7 +13061,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いったり します",
      "kr": "가기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -11762,7 +13070,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いくかも しれません",
      "kr": "갈지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -11770,7 +13079,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いく まえに",
      "kr": "가기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -11778,7 +13088,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いける",
      "kr": "갈 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -11786,7 +13097,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いけます",
      "kr": "갈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -11794,7 +13106,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いけません",
      "kr": "갈 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -11802,7 +13115,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いくことが できます",
      "kr": "갈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -11810,7 +13124,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いかない",
      "kr": "가지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -11818,7 +13133,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いかないで ください",
      "kr": "가지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -11826,7 +13142,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いかない ほうが いいです",
      "kr": "가지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -11834,7 +13151,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いかなければ なりません",
      "kr": "가야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -11842,7 +13160,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いかなくても いいです",
      "kr": "가지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -11850,7 +13169,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いかないで",
      "kr": "가지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -11858,7 +13178,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いこう",
      "kr": "가자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -11866,7 +13187,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いこうと おもいます",
      "kr": "가려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -11874,7 +13196,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いく つもりです",
      "kr": "갈 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -11882,7 +13205,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いく よていです",
      "kr": "갈 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -11890,7 +13214,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いくそうです",
      "kr": "간다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -11898,9 +13223,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "いきそうです",
      "kr": "갈 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -11916,70 +13243,80 @@ window.LESSONS_DB["verb"] = {
      "ja": "書きます",
      "hira": "かきます",
      "kr": "씁니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "書きません",
      "hira": "かきません",
      "kr": "쓰지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "書きました",
      "hira": "かきました",
      "kr": "썼습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "書きませんでした",
      "hira": "かきませんでした",
      "kr": "쓰지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "書きたいです",
      "hira": "かきたいです",
      "kr": "쓰고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "書きましょう",
      "hira": "かきましょう",
      "kr": "씁시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "書いて",
      "hira": "かいて",
      "kr": "쓰고 / 써서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "書いています",
      "hira": "かいています",
      "kr": "쓰고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "書いてください",
      "hira": "かいてください",
      "kr": "써 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "書いてから",
      "hira": "かいてから",
      "kr": "쓰고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -11987,7 +13324,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいてみます",
      "kr": "써 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -11995,7 +13333,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいておきます",
      "kr": "써 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -12003,7 +13342,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいてしまいました",
      "kr": "써 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -12011,7 +13351,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいてもいいです",
      "kr": "써도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -12019,7 +13360,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいてはいけません",
      "kr": "써서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -12027,7 +13369,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいてばかりいます",
      "kr": "쓰고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -12035,7 +13378,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かきたがっています",
      "kr": "쓰고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -12043,7 +13387,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいた",
      "kr": "썼다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -12051,7 +13396,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいたことがあります",
      "kr": "쓴 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -12059,7 +13405,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいたほうがいいです",
      "kr": "쓰는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -12067,7 +13414,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいたばかりです",
      "kr": "막 썼습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -12075,7 +13423,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かいたり します",
      "kr": "쓰기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -12083,7 +13432,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かくかも しれません",
      "kr": "쓸지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -12091,7 +13441,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かく まえに",
      "kr": "쓰기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -12099,7 +13450,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かける",
      "kr": "쓸 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -12107,7 +13459,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけます",
      "kr": "쓸 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -12115,7 +13468,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かけません",
      "kr": "쓸 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -12123,7 +13477,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かくことが できます",
      "kr": "쓸 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -12131,7 +13486,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かかない",
      "kr": "쓰지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -12139,7 +13495,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かかないで ください",
      "kr": "쓰지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -12147,7 +13504,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かかない ほうが いいです",
      "kr": "쓰지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -12155,7 +13513,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かかなければ なりません",
      "kr": "써야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -12163,7 +13522,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かかなくても いいです",
      "kr": "쓰지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -12171,7 +13531,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かかないで",
      "kr": "쓰지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -12179,7 +13540,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かこう",
      "kr": "쓰자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -12187,7 +13549,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かこうと おもいます",
      "kr": "쓰려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -12195,7 +13558,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かく つもりです",
      "kr": "쓸 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -12203,7 +13567,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かく よていです",
      "kr": "쓸 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -12211,7 +13576,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かくそうです",
      "kr": "쓴다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -12219,9 +13585,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "かきそうです",
      "kr": "쓸 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -12237,77 +13605,88 @@ window.LESSONS_DB["verb"] = {
      "ja": "聞きます",
      "hira": "ききます",
      "kr": "듣습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "聞きません",
      "hira": "ききません",
      "kr": "듣지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "聞きました",
      "hira": "ききました",
      "kr": "들었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "聞きませんでした",
      "hira": "ききませんでした",
      "kr": "듣지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "聞きたいです",
      "hira": "ききたいです",
      "kr": "듣고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "聞きましょう",
      "hira": "ききましょう",
      "kr": "들읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "聞きませんか",
      "hira": "ききませんか",
      "kr": "듣지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "聞いて",
      "hira": "きいて",
      "kr": "듣고 / 들어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "聞いています",
      "hira": "きいています",
      "kr": "듣고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "聞いてください",
      "hira": "きいてください",
      "kr": "들어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "聞いてから",
      "hira": "きいてから",
      "kr": "듣고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -12315,7 +13694,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいてみます",
      "kr": "들어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -12323,7 +13703,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいておきます",
      "kr": "들어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -12331,7 +13712,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいてしまいました",
      "kr": "들어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -12339,7 +13721,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいてもいいです",
      "kr": "들어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -12347,7 +13730,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいてはいけません",
      "kr": "들어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -12355,7 +13739,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいてばかりいます",
      "kr": "듣고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -12363,7 +13748,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ききたがっています",
      "kr": "듣고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -12371,7 +13757,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいた",
      "kr": "들었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -12379,7 +13766,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいたことがあります",
      "kr": "들은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -12387,7 +13775,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいたほうがいいです",
      "kr": "듣는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -12395,7 +13784,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいたばかりです",
      "kr": "막 들었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -12403,7 +13793,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きいたり します",
      "kr": "듣기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -12411,7 +13802,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きくかも しれません",
      "kr": "들을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -12419,7 +13811,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きく まえに",
      "kr": "듣기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -12427,7 +13820,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きける",
      "kr": "들을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -12435,7 +13829,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きけます",
      "kr": "들을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -12443,7 +13838,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きけません",
      "kr": "들을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -12451,7 +13847,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きくことが できます",
      "kr": "들을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -12459,7 +13856,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きかない",
      "kr": "듣지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -12467,7 +13865,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きかないで ください",
      "kr": "듣지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -12475,7 +13874,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きかない ほうが いいです",
      "kr": "듣지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -12483,7 +13883,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きかなければ なりません",
      "kr": "들어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -12491,7 +13892,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きかなくても いいです",
      "kr": "듣지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -12499,7 +13901,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きかないで",
      "kr": "듣지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -12507,7 +13910,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きこう",
      "kr": "듣자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -12515,7 +13919,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きこうと おもいます",
      "kr": "들으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -12523,7 +13928,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きく つもりです",
      "kr": "들을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -12531,7 +13937,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きく よていです",
      "kr": "들을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -12539,7 +13946,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "きくそうです",
      "kr": "듣는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -12547,9 +13955,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "ききそうです",
      "kr": "들을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -12565,77 +13975,88 @@ window.LESSONS_DB["verb"] = {
      "ja": "話します",
      "hira": "はなします",
      "kr": "이야기합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "話しません",
      "hira": "はなしません",
      "kr": "이야기하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "話しました",
      "hira": "はなしました",
      "kr": "이야기했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "話しませんでした",
      "hira": "はなしませんでした",
      "kr": "이야기하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "話したいです",
      "hira": "はなしたいです",
      "kr": "이야기하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "話しましょう",
      "hira": "はなしましょう",
      "kr": "이야기합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "話しませんか",
      "hira": "はなしませんか",
      "kr": "이야기하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "話して",
      "hira": "はなして",
      "kr": "이야기하고 / 이야기해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "話しています",
      "hira": "はなしています",
      "kr": "이야기하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "話してください",
      "hira": "はなしてください",
      "kr": "이야기해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "話してから",
      "hira": "はなしてから",
      "kr": "이야기하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -12643,7 +14064,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしてみます",
      "kr": "이야기해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -12651,7 +14073,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしておきます",
      "kr": "이야기해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -12659,7 +14082,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしてしまいました",
      "kr": "이야기해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -12667,7 +14091,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしてもいいです",
      "kr": "이야기해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -12675,7 +14100,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしてはいけません",
      "kr": "이야기해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -12683,7 +14109,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしてばかりいます",
      "kr": "이야기하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -12691,7 +14118,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしたがっています",
      "kr": "이야기하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -12699,7 +14127,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなした",
      "kr": "이야기했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -12707,7 +14136,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしたことがあります",
      "kr": "이야기한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -12715,7 +14145,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしたほうがいいです",
      "kr": "이야기하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -12723,7 +14154,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしたばかりです",
      "kr": "막 이야기했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -12731,7 +14163,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしたり します",
      "kr": "이야기하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -12739,7 +14172,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなすかも しれません",
      "kr": "이야기할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -12747,7 +14181,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなす まえに",
      "kr": "이야기하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -12755,7 +14190,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなせる",
      "kr": "이야기할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -12763,7 +14199,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなせます",
      "kr": "이야기할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -12771,7 +14208,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなせません",
      "kr": "이야기할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -12779,7 +14217,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなすことが できます",
      "kr": "이야기할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -12787,7 +14226,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなさない",
      "kr": "이야기하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -12795,7 +14235,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなさないで ください",
      "kr": "이야기하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -12803,7 +14244,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなさない ほうが いいです",
      "kr": "이야기하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -12811,7 +14253,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなさなければ なりません",
      "kr": "이야기해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -12819,7 +14262,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなさなくても いいです",
      "kr": "이야기하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -12827,7 +14271,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなさないで",
      "kr": "이야기하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -12835,7 +14280,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなそう",
      "kr": "이야기하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -12843,7 +14289,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなそうと おもいます",
      "kr": "이야기하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -12851,7 +14298,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなす つもりです",
      "kr": "이야기할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -12859,7 +14307,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなす よていです",
      "kr": "이야기할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -12867,7 +14316,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなすそうです",
      "kr": "이야기한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -12875,9 +14325,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "はなしそうです",
      "kr": "이야기할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -12893,84 +14345,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "飲みます",
      "hira": "のみます",
      "kr": "마십니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "飲みません",
      "hira": "のみません",
      "kr": "마시지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "飲みました",
      "hira": "のみました",
      "kr": "마셨습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "飲みませんでした",
      "hira": "のみませんでした",
      "kr": "마시지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "飲みたいです",
      "hira": "のみたいです",
      "kr": "마시고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "飲みに行きます",
      "hira": "のみにいきます",
      "kr": "마시러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "飲みましょう",
      "hira": "のみましょう",
      "kr": "마십시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "飲みませんか",
      "hira": "のみませんか",
      "kr": "마시지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "飲んで",
      "hira": "のんで",
      "kr": "마시고 / 마셔서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "飲んでいます",
      "hira": "のんでいます",
      "kr": "마시고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "飲んでください",
      "hira": "のんでください",
      "kr": "마셔 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "飲んでから",
      "hira": "のんでから",
      "kr": "마시고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -12978,7 +14442,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんでみます",
      "kr": "마셔 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -12986,7 +14451,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんでおきます",
      "kr": "마셔 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -12994,7 +14460,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんでしまいました",
      "kr": "마셔 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -13002,7 +14469,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんでもいいです",
      "kr": "마셔도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -13010,7 +14478,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんではいけません",
      "kr": "마셔서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -13018,7 +14487,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんでばかりいます",
      "kr": "마시고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -13026,7 +14496,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のみたがっています",
      "kr": "마시고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -13034,7 +14505,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんだ",
      "kr": "마셨다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -13042,7 +14514,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんだことがあります",
      "kr": "마신 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -13050,7 +14523,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんだほうがいいです",
      "kr": "마시는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -13058,7 +14532,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんだばかりです",
      "kr": "막 마셨습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -13066,7 +14541,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のんだり します",
      "kr": "마시기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -13074,7 +14550,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のむかも しれません",
      "kr": "마실지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -13082,7 +14559,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のむ まえに",
      "kr": "마시기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -13090,7 +14568,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のめる",
      "kr": "마실 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -13098,7 +14577,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のめます",
      "kr": "마실 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -13106,7 +14586,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のめません",
      "kr": "마실 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -13114,7 +14595,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のむことが できます",
      "kr": "마실 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -13122,7 +14604,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のまない",
      "kr": "마시지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -13130,7 +14613,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のまないで ください",
      "kr": "마시지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -13138,7 +14622,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のまない ほうが いいです",
      "kr": "마시지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -13146,7 +14631,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のまなければ なりません",
      "kr": "마셔야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -13154,7 +14640,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のまなくても いいです",
      "kr": "마시지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -13162,7 +14649,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のまないで",
      "kr": "마시지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -13170,7 +14658,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のもう",
      "kr": "마시자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -13178,7 +14667,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のもうと おもいます",
      "kr": "마시려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -13186,7 +14676,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のむ つもりです",
      "kr": "마실 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -13194,7 +14685,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のむ よていです",
      "kr": "마실 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -13202,7 +14694,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のむそうです",
      "kr": "마신다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -13210,9 +14703,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "のみそうです",
      "kr": "마실 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -13228,70 +14723,80 @@ window.LESSONS_DB["verb"] = {
      "ja": "読みます",
      "hira": "よみます",
      "kr": "읽습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "読みません",
      "hira": "よみません",
      "kr": "읽지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "読みました",
      "hira": "よみました",
      "kr": "읽었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "読みませんでした",
      "hira": "よみませんでした",
      "kr": "읽지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "読みたいです",
      "hira": "よみたいです",
      "kr": "읽고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "読みましょう",
      "hira": "よみましょう",
      "kr": "읽읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "読んで",
      "hira": "よんで",
      "kr": "읽고 / 읽어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "読んでいます",
      "hira": "よんでいます",
      "kr": "읽고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "読んでください",
      "hira": "よんでください",
      "kr": "읽어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "読んでから",
      "hira": "よんでから",
      "kr": "읽고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -13299,7 +14804,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんでみます",
      "kr": "읽어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -13307,7 +14813,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんでおきます",
      "kr": "읽어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -13315,7 +14822,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんでしまいました",
      "kr": "읽어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -13323,7 +14831,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんでもいいです",
      "kr": "읽어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -13331,7 +14840,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんではいけません",
      "kr": "읽어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -13339,7 +14849,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんでばかりいます",
      "kr": "읽고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -13347,7 +14858,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よみたがっています",
      "kr": "읽고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -13355,7 +14867,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんだ",
      "kr": "읽었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -13363,7 +14876,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんだことがあります",
      "kr": "읽은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -13371,7 +14885,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんだほうがいいです",
      "kr": "읽는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -13379,7 +14894,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんだばかりです",
      "kr": "막 읽었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -13387,7 +14903,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よんだり します",
      "kr": "읽기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -13395,7 +14912,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よむかも しれません",
      "kr": "읽을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -13403,7 +14921,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よむ まえに",
      "kr": "읽기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -13411,7 +14930,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よめる",
      "kr": "읽을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -13419,7 +14939,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よめます",
      "kr": "읽을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -13427,7 +14948,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よめません",
      "kr": "읽을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -13435,7 +14957,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よむことが できます",
      "kr": "읽을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -13443,7 +14966,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よまない",
      "kr": "읽지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -13451,7 +14975,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よまないで ください",
      "kr": "읽지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -13459,7 +14984,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よまない ほうが いいです",
      "kr": "읽지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -13467,7 +14993,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よまなければ なりません",
      "kr": "읽어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -13475,7 +15002,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よまなくても いいです",
      "kr": "읽지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -13483,7 +15011,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よまないで",
      "kr": "읽지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -13491,7 +15020,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よもう",
      "kr": "읽자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -13499,7 +15029,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よもうと おもいます",
      "kr": "읽으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -13507,7 +15038,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よむ つもりです",
      "kr": "읽을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -13515,7 +15047,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よむ よていです",
      "kr": "읽을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -13523,7 +15056,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "よむそうです",
      "kr": "읽는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -13531,9 +15065,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "よみそうです",
      "kr": "읽을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -13549,70 +15085,80 @@ window.LESSONS_DB["verb"] = {
      "ja": "作ります",
      "hira": "つくります",
      "kr": "만듭니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "作りません",
      "hira": "つくりません",
      "kr": "만들지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "作りました",
      "hira": "つくりました",
      "kr": "만들었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "作りませんでした",
      "hira": "つくりませんでした",
      "kr": "만들지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "作りたいです",
      "hira": "つくりたいです",
      "kr": "만들고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "作りましょう",
      "hira": "つくりましょう",
      "kr": "만듭시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "作って",
      "hira": "つくって",
      "kr": "만들고 / 만들어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "作っています",
      "hira": "つくっています",
      "kr": "만들고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "作ってください",
      "hira": "つくってください",
      "kr": "만들어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "作ってから",
      "hira": "つくってから",
      "kr": "만들고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -13620,7 +15166,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくってみます",
      "kr": "만들어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -13628,7 +15175,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくっておきます",
      "kr": "만들어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -13636,7 +15184,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくってしまいました",
      "kr": "만들어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -13644,7 +15193,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくってもいいです",
      "kr": "만들어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -13652,7 +15202,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくってはいけません",
      "kr": "만들어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -13660,7 +15211,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくってばかりいます",
      "kr": "만들고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -13668,7 +15220,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくりたがっています",
      "kr": "만들고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -13676,7 +15229,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくった",
      "kr": "만들었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -13684,7 +15238,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくったことがあります",
      "kr": "만든 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -13692,7 +15247,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくったほうがいいです",
      "kr": "만드는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -13700,7 +15256,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくったばかりです",
      "kr": "막 만들었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -13708,7 +15265,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくったり します",
      "kr": "만들기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -13716,7 +15274,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくるかも しれません",
      "kr": "만들지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -13724,7 +15283,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくる まえに",
      "kr": "만들기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -13732,7 +15292,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくれる",
      "kr": "만들 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -13740,7 +15301,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくれます",
      "kr": "만들 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -13748,7 +15310,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくれません",
      "kr": "만들 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -13756,7 +15319,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくることが できます",
      "kr": "만들 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -13764,7 +15328,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくらない",
      "kr": "만들지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -13772,7 +15337,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくらないで ください",
      "kr": "만들지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -13780,7 +15346,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくらない ほうが いいです",
      "kr": "만들지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -13788,7 +15355,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくらなければ なりません",
      "kr": "만들어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -13796,7 +15364,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくらなくても いいです",
      "kr": "만들지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -13804,7 +15373,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくらないで",
      "kr": "만들지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -13812,7 +15382,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくろう",
      "kr": "만들자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -13820,7 +15391,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくろうと おもいます",
      "kr": "만들려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -13828,7 +15400,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくる つもりです",
      "kr": "만들 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -13836,7 +15409,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくる よていです",
      "kr": "만들 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -13844,7 +15418,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくるそうです",
      "kr": "만든다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -13852,9 +15427,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくりそうです",
      "kr": "만들 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -13870,70 +15447,80 @@ window.LESSONS_DB["verb"] = {
      "ja": "乗ります",
      "hira": "のります",
      "kr": "탑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "乗りません",
      "hira": "のりません",
      "kr": "타지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "乗りました",
      "hira": "のりました",
      "kr": "탔습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "乗りませんでした",
      "hira": "のりませんでした",
      "kr": "타지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "乗りたいです",
      "hira": "のりたいです",
      "kr": "타고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "乗りましょう",
      "hira": "のりましょう",
      "kr": "탑시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "乗って",
      "hira": "のって",
      "kr": "타고 / 타서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "乗っています",
      "hira": "のっています",
      "kr": "타고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "乗ってください",
      "hira": "のってください",
      "kr": "타 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "乗ってから",
      "hira": "のってから",
      "kr": "타고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -13941,7 +15528,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のってみます",
      "kr": "타 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -13949,7 +15537,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のっておきます",
      "kr": "타 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -13957,7 +15546,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のってしまいました",
      "kr": "타 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -13965,7 +15555,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のってもいいです",
      "kr": "타도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -13973,7 +15564,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のってはいけません",
      "kr": "타서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -13981,7 +15573,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のってばかりいます",
      "kr": "타고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -13989,7 +15582,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のりたがっています",
      "kr": "타고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -13997,7 +15591,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のった",
      "kr": "탔다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -14005,7 +15600,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のったことがあります",
      "kr": "탄 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -14013,7 +15609,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のったほうがいいです",
      "kr": "타는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -14021,7 +15618,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のったばかりです",
      "kr": "막 탔습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -14029,7 +15627,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のったり します",
      "kr": "타기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -14037,7 +15636,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のるかも しれません",
      "kr": "탈지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -14045,7 +15645,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のる まえに",
      "kr": "타기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -14053,7 +15654,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のれる",
      "kr": "탈 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -14061,7 +15663,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のれます",
      "kr": "탈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -14069,7 +15672,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のれません",
      "kr": "탈 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -14077,7 +15681,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のることが できます",
      "kr": "탈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -14085,7 +15690,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のらない",
      "kr": "타지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -14093,7 +15699,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のらないで ください",
      "kr": "타지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -14101,7 +15708,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のらない ほうが いいです",
      "kr": "타지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -14109,7 +15717,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のらなければ なりません",
      "kr": "타야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -14117,7 +15726,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のらなくても いいです",
      "kr": "타지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -14125,7 +15735,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のらないで",
      "kr": "타지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -14133,7 +15744,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のろう",
      "kr": "타자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -14141,7 +15753,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のろうと おもいます",
      "kr": "타려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -14149,7 +15762,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のる つもりです",
      "kr": "탈 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -14157,7 +15771,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のる よていです",
      "kr": "탈 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -14165,7 +15780,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のるそうです",
      "kr": "탄다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -14173,9 +15789,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "のりそうです",
      "kr": "탈 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -14192,84 +15810,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "待ちます",
      "hira": "まちます",
      "kr": "기다립니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "待ちません",
      "hira": "まちません",
      "kr": "기다리지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "待ちました",
      "hira": "まちました",
      "kr": "기다렸습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "待ちませんでした",
      "hira": "まちませんでした",
      "kr": "기다리지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "待ちたいです",
      "hira": "まちたいです",
      "kr": "기다리고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "待ちに行きます",
      "hira": "まちにいきます",
      "kr": "기다리러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "待ちましょう",
      "hira": "まちましょう",
      "kr": "기다립시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "待ちませんか",
      "hira": "まちませんか",
      "kr": "기다리지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "待って",
      "hira": "まって",
      "kr": "기다리고 / 기다려서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "待っています",
      "hira": "まっています",
      "kr": "기다리고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "待ってください",
      "hira": "まってください",
      "kr": "기다려 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "待ってから",
      "hira": "まってから",
      "kr": "기다리고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -14277,7 +15907,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まってみます",
      "kr": "기다려 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -14285,7 +15916,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まっておきます",
      "kr": "기다려 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -14293,7 +15925,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まってしまいました",
      "kr": "기다려 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -14301,7 +15934,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まってもいいです",
      "kr": "기다려도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -14309,7 +15943,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まってはいけません",
      "kr": "기다려서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -14317,7 +15952,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まってばかりいます",
      "kr": "기다리고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -14325,7 +15961,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まちたがっています",
      "kr": "기다리고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -14333,7 +15970,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まった",
      "kr": "기다렸다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -14341,7 +15979,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まったことがあります",
      "kr": "기다린 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -14349,7 +15988,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まったほうがいいです",
      "kr": "기다리는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -14357,7 +15997,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まったばかりです",
      "kr": "막 기다렸습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -14365,7 +16006,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まったり します",
      "kr": "기다리기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -14373,7 +16015,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まつかも しれません",
      "kr": "기다릴지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -14381,7 +16024,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まつ まえに",
      "kr": "기다리기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -14389,7 +16033,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まてる",
      "kr": "기다릴 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -14397,7 +16042,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まてます",
      "kr": "기다릴 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -14405,7 +16051,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まてません",
      "kr": "기다릴 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -14413,7 +16060,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まつことが できます",
      "kr": "기다릴 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -14421,7 +16069,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "またない",
      "kr": "기다리지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -14429,7 +16078,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "またないで ください",
      "kr": "기다리지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -14437,7 +16087,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "またない ほうが いいです",
      "kr": "기다리지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -14445,7 +16096,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "またなければ なりません",
      "kr": "기다려야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -14453,7 +16105,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "またなくても いいです",
      "kr": "기다리지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -14461,7 +16114,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "またないで",
      "kr": "기다리지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -14469,7 +16123,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まとう",
      "kr": "기다리자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -14477,7 +16132,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まとうと おもいます",
      "kr": "기다리려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -14485,7 +16141,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まつ つもりです",
      "kr": "기다릴 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -14493,7 +16150,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まつ よていです",
      "kr": "기다릴 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -14501,7 +16159,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "まつそうです",
      "kr": "기다린다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -14509,9 +16168,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "まちそうです",
      "kr": "기다릴 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h1"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -14528,77 +16189,88 @@ window.LESSONS_DB["verb"] = {
      "ja": "終わります",
      "hira": "おわります",
      "kr": "끝납니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "終わりません",
      "hira": "おわりません",
      "kr": "끝나지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "終わりました",
      "hira": "おわりました",
      "kr": "끝났습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "終わりませんでした",
      "hira": "おわりませんでした",
      "kr": "끝나지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "終わりたいです",
      "hira": "おわりたいです",
      "kr": "끝나고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "終わりに行きます",
      "hira": "おわりにいきます",
      "kr": "끝나러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "終わりましょう",
      "hira": "おわりましょう",
      "kr": "끝납시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "終わりませんか",
      "hira": "おわりませんか",
      "kr": "끝나지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "終わって",
      "hira": "おわって",
      "kr": "끝나고 / 끝나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "終わっています",
      "hira": "おわっています",
      "kr": "끝나 있습니다 (결과 상태)",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "終わってから",
      "hira": "おわってから",
      "kr": "끝나고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -14606,7 +16278,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわってしまいました",
      "kr": "끝나 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -14614,7 +16287,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわってもいいです",
      "kr": "끝나도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -14622,7 +16296,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわってばかりいます",
      "kr": "끝나고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -14630,7 +16305,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわった",
      "kr": "끝났다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -14638,7 +16314,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわったことがあります",
      "kr": "끝난 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -14646,7 +16323,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわったばかりです",
      "kr": "막 끝났습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -14654,7 +16332,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわったり します",
      "kr": "끝나기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -14662,7 +16341,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわるかも しれません",
      "kr": "끝날지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -14670,7 +16350,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわる まえに",
      "kr": "끝나기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -14678,7 +16359,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわらない",
      "kr": "끝나지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -14686,7 +16368,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわらないで ください",
      "kr": "끝나지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -14694,7 +16377,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわらない ほうが いいです",
      "kr": "끝나지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -14702,7 +16386,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわらなければ なりません",
      "kr": "끝나야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -14710,7 +16395,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわらなくても いいです",
      "kr": "끝나지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -14718,7 +16404,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわらないで",
      "kr": "끝나지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -14726,7 +16413,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわる よていです",
      "kr": "끝날 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -14734,7 +16422,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわるそうです",
      "kr": "끝난다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -14742,9 +16431,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "おわりそうです",
      "kr": "끝날 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h1"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -14761,84 +16452,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "遊びます",
      "hira": "あそびます",
      "kr": "놉니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "遊びません",
      "hira": "あそびません",
      "kr": "놀지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "遊びました",
      "hira": "あそびました",
      "kr": "놀았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "遊びませんでした",
      "hira": "あそびませんでした",
      "kr": "놀지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "遊びたいです",
      "hira": "あそびたいです",
      "kr": "놀고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "遊びに行きます",
      "hira": "あそびにいきます",
      "kr": "놀러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "遊びましょう",
      "hira": "あそびましょう",
      "kr": "놉시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "遊びませんか",
      "hira": "あそびませんか",
      "kr": "놀지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "遊んで",
      "hira": "あそんで",
      "kr": "놀고 / 놀아서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "遊んでいます",
      "hira": "あそんでいます",
      "kr": "놀고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "遊んでください",
      "hira": "あそんでください",
      "kr": "놀아 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "遊んでから",
      "hira": "あそんでから",
      "kr": "놀고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -14846,7 +16549,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんでみます",
      "kr": "놀아 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -14854,7 +16558,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんでおきます",
      "kr": "놀아 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -14862,7 +16567,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんでしまいました",
      "kr": "놀아 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -14870,7 +16576,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんでもいいです",
      "kr": "놀아도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -14878,7 +16585,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんではいけません",
      "kr": "놀아서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -14886,7 +16594,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんでばかりいます",
      "kr": "놀고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -14894,7 +16603,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそびたがっています",
      "kr": "놀고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -14902,7 +16612,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんだ",
      "kr": "놀았다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -14910,7 +16621,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんだことがあります",
      "kr": "논 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -14918,7 +16630,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんだほうがいいです",
      "kr": "노는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -14926,7 +16639,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんだばかりです",
      "kr": "막 놀았습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -14934,7 +16648,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそんだり します",
      "kr": "놀기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -14942,7 +16657,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそぶかも しれません",
      "kr": "놀지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -14950,7 +16666,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそぶ まえに",
      "kr": "놀기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -14958,7 +16675,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそべる",
      "kr": "놀 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -14966,7 +16684,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそべます",
      "kr": "놀 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -14974,7 +16693,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそべません",
      "kr": "놀 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -14982,7 +16702,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそぶことが できます",
      "kr": "놀 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -14990,7 +16711,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそばない",
      "kr": "놀지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -14998,7 +16720,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそばないで ください",
      "kr": "놀지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -15006,7 +16729,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそばない ほうが いいです",
      "kr": "놀지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -15014,7 +16738,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそばなければ なりません",
      "kr": "놀아야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -15022,7 +16747,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそばなくても いいです",
      "kr": "놀지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -15030,7 +16756,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそばないで",
      "kr": "놀지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -15038,7 +16765,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそぼう",
      "kr": "놀자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -15046,7 +16774,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそぼうと おもいます",
      "kr": "놀려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -15054,7 +16783,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそぶ つもりです",
      "kr": "놀 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -15062,7 +16792,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそぶ よていです",
      "kr": "놀 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -15070,7 +16801,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそぶそうです",
      "kr": "논다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -15078,9 +16810,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "あそびそうです",
      "kr": "놀 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "14"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -15097,84 +16831,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "歩きます",
      "hira": "あるきます",
      "kr": "걷습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "歩きません",
      "hira": "あるきません",
      "kr": "걷지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "歩きました",
      "hira": "あるきました",
      "kr": "걸었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "歩きませんでした",
      "hira": "あるきませんでした",
      "kr": "걷지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "歩きたいです",
      "hira": "あるきたいです",
      "kr": "걷고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "歩きに行きます",
      "hira": "あるきにいきます",
      "kr": "걸으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "歩きましょう",
      "hira": "あるきましょう",
      "kr": "걸읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "歩きませんか",
      "hira": "あるきませんか",
      "kr": "걷지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "歩いて",
      "hira": "あるいて",
      "kr": "걷고 / 걸어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "歩いています",
      "hira": "あるいています",
      "kr": "걷고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "歩いてください",
      "hira": "あるいてください",
      "kr": "걸어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "歩いてから",
      "hira": "あるいてから",
      "kr": "걷고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -15182,7 +16928,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいてみます",
      "kr": "걸어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -15190,7 +16937,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいておきます",
      "kr": "걸어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -15198,7 +16946,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいてしまいました",
      "kr": "걸어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -15206,7 +16955,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいてもいいです",
      "kr": "걸어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -15214,7 +16964,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいてはいけません",
      "kr": "걸어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -15222,7 +16973,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいてばかりいます",
      "kr": "걷고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -15230,7 +16982,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるきたがっています",
      "kr": "걷고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -15238,7 +16991,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいた",
      "kr": "걸었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -15246,7 +17000,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいたことがあります",
      "kr": "걸은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -15254,7 +17009,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいたほうがいいです",
      "kr": "걷는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -15262,7 +17018,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいたばかりです",
      "kr": "막 걸었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -15270,7 +17027,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるいたり します",
      "kr": "걷기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -15278,7 +17036,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるくかも しれません",
      "kr": "걸을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -15286,7 +17045,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるく まえに",
      "kr": "걷기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -15294,7 +17054,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるける",
      "kr": "걸을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -15302,7 +17063,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるけます",
      "kr": "걸을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -15310,7 +17072,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるけません",
      "kr": "걸을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -15318,7 +17081,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるくことが できます",
      "kr": "걸을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -15326,7 +17090,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるかない",
      "kr": "걷지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -15334,7 +17099,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるかないで ください",
      "kr": "걷지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -15342,7 +17108,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるかない ほうが いいです",
      "kr": "걷지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -15350,7 +17117,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるかなければ なりません",
      "kr": "걸어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -15358,7 +17126,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるかなくても いいです",
      "kr": "걷지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -15366,7 +17135,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるかないで",
      "kr": "걷지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -15374,7 +17144,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるこう",
      "kr": "걷자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -15382,7 +17153,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるこうと おもいます",
      "kr": "걸으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -15390,7 +17162,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるく つもりです",
      "kr": "걸을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -15398,7 +17171,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるく よていです",
      "kr": "걸을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -15406,7 +17180,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるくそうです",
      "kr": "걷는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -15414,9 +17189,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "あるきそうです",
      "kr": "걸을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "15"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -15433,84 +17210,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "弾きます",
      "hira": "ひきます",
      "kr": "칩니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "弾きません",
      "hira": "ひきません",
      "kr": "치지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "弾きました",
      "hira": "ひきました",
      "kr": "쳤습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "弾きませんでした",
      "hira": "ひきませんでした",
      "kr": "치지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "弾きたいです",
      "hira": "ひきたいです",
      "kr": "치고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "弾きに行きます",
      "hira": "ひきにいきます",
      "kr": "치러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "弾きましょう",
      "hira": "ひきましょう",
      "kr": "칩시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "弾きませんか",
      "hira": "ひきませんか",
      "kr": "치지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "弾いて",
      "hira": "ひいて",
      "kr": "치고 / 쳐서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "弾いています",
      "hira": "ひいています",
      "kr": "치고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "弾いてください",
      "hira": "ひいてください",
      "kr": "쳐 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "弾いてから",
      "hira": "ひいてから",
      "kr": "치고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -15518,7 +17307,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいてみます",
      "kr": "쳐 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -15526,7 +17316,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいておきます",
      "kr": "쳐 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -15534,7 +17325,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいてしまいました",
      "kr": "쳐 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -15542,7 +17334,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいてもいいです",
      "kr": "쳐도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -15550,7 +17343,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいてはいけません",
      "kr": "쳐서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -15558,7 +17352,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいてばかりいます",
      "kr": "치고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -15566,7 +17361,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひきたがっています",
      "kr": "치고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -15574,7 +17370,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいた",
      "kr": "쳤다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -15582,7 +17379,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいたことがあります",
      "kr": "친 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -15590,7 +17388,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいたほうがいいです",
      "kr": "치는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -15598,7 +17397,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいたばかりです",
      "kr": "막 쳤습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -15606,7 +17406,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひいたり します",
      "kr": "치기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -15614,7 +17415,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひくかも しれません",
      "kr": "칠지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -15622,7 +17424,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひく まえに",
      "kr": "치기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -15630,7 +17433,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひける",
      "kr": "칠 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -15638,7 +17442,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひけます",
      "kr": "칠 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -15646,7 +17451,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひけません",
      "kr": "칠 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -15654,7 +17460,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひくことが できます",
      "kr": "칠 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -15662,7 +17469,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひかない",
      "kr": "치지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -15670,7 +17478,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひかないで ください",
      "kr": "치지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -15678,7 +17487,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひかない ほうが いいです",
      "kr": "치지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -15686,7 +17496,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひかなければ なりません",
      "kr": "쳐야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -15694,7 +17505,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひかなくても いいです",
      "kr": "치지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -15702,7 +17514,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひかないで",
      "kr": "치지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -15710,7 +17523,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひこう",
      "kr": "치자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -15718,7 +17532,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひこうと おもいます",
      "kr": "치려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -15726,7 +17541,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひく つもりです",
      "kr": "칠 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -15734,7 +17550,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひく よていです",
      "kr": "칠 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -15742,7 +17559,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひくそうです",
      "kr": "친다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -15750,9 +17568,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "ひきそうです",
      "kr": "칠 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "15"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -15769,84 +17589,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "洗います",
      "hira": "あらいます",
      "kr": "씻습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "洗いません",
      "hira": "あらいません",
      "kr": "씻지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "洗いました",
      "hira": "あらいました",
      "kr": "씻었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "洗いませんでした",
      "hira": "あらいませんでした",
      "kr": "씻지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "洗いたいです",
      "hira": "あらいたいです",
      "kr": "씻고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "洗いに行きます",
      "hira": "あらいにいきます",
      "kr": "씻으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "洗いましょう",
      "hira": "あらいましょう",
      "kr": "씻읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "洗いませんか",
      "hira": "あらいませんか",
      "kr": "씻지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "洗って",
      "hira": "あらって",
      "kr": "씻고 / 씻어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "洗っています",
      "hira": "あらっています",
      "kr": "씻고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "洗ってください",
      "hira": "あらってください",
      "kr": "씻어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "洗ってから",
      "hira": "あらってから",
      "kr": "씻고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -15854,7 +17686,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらってみます",
      "kr": "씻어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -15862,7 +17695,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらっておきます",
      "kr": "씻어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -15870,7 +17704,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらってしまいました",
      "kr": "씻어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -15878,7 +17713,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらってもいいです",
      "kr": "씻어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -15886,7 +17722,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらってはいけません",
      "kr": "씻어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -15894,7 +17731,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらってばかりいます",
      "kr": "씻고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -15902,7 +17740,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらいたがっています",
      "kr": "씻고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -15910,7 +17749,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらった",
      "kr": "씻었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -15918,7 +17758,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらったことがあります",
      "kr": "씻은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -15926,7 +17767,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらったほうがいいです",
      "kr": "씻는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -15934,7 +17776,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらったばかりです",
      "kr": "막 씻었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -15942,7 +17785,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらったり します",
      "kr": "씻기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -15950,7 +17794,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらうかも しれません",
      "kr": "씻을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -15958,7 +17803,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらう まえに",
      "kr": "씻기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -15966,7 +17812,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらえる",
      "kr": "씻을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -15974,7 +17821,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらえます",
      "kr": "씻을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -15982,7 +17830,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらえません",
      "kr": "씻을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -15990,7 +17839,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらうことが できます",
      "kr": "씻을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -15998,7 +17848,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらわない",
      "kr": "씻지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -16006,7 +17857,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらわないで ください",
      "kr": "씻지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -16014,7 +17866,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらわない ほうが いいです",
      "kr": "씻지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -16022,7 +17875,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらわなければ なりません",
      "kr": "씻어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -16030,7 +17884,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらわなくても いいです",
      "kr": "씻지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -16038,7 +17893,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらわないで",
      "kr": "씻지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -16046,7 +17902,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらおう",
      "kr": "씻자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -16054,7 +17911,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらおうと おもいます",
      "kr": "씻으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -16062,7 +17920,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらう つもりです",
      "kr": "씻을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -16070,7 +17929,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらう よていです",
      "kr": "씻을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -16078,7 +17938,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらうそうです",
      "kr": "씻는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -16086,9 +17947,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "あらいそうです",
      "kr": "씻을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h1"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -16105,84 +17968,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "習います",
      "hira": "ならいます",
      "kr": "배웁니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "習いません",
      "hira": "ならいません",
      "kr": "배우지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "習いました",
      "hira": "ならいました",
      "kr": "배웠습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "習いませんでした",
      "hira": "ならいませんでした",
      "kr": "배우지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "習いたいです",
      "hira": "ならいたいです",
      "kr": "배우고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "習いに行きます",
      "hira": "ならいにいきます",
      "kr": "배우러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "習いましょう",
      "hira": "ならいましょう",
      "kr": "배웁시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "習いませんか",
      "hira": "ならいませんか",
      "kr": "배우지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "習って",
      "hira": "ならって",
      "kr": "배우고 / 배워서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "習っています",
      "hira": "ならっています",
      "kr": "배우고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "習ってください",
      "hira": "ならってください",
      "kr": "배워 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "習ってから",
      "hira": "ならってから",
      "kr": "배우고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -16190,7 +18065,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならってみます",
      "kr": "배워 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -16198,7 +18074,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならっておきます",
      "kr": "배워 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -16206,7 +18083,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならってしまいました",
      "kr": "배워 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -16214,7 +18092,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならってもいいです",
      "kr": "배워도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -16222,7 +18101,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならってはいけません",
      "kr": "배워서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -16230,7 +18110,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならってばかりいます",
      "kr": "배우고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -16238,7 +18119,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならいたがっています",
      "kr": "배우고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -16246,7 +18128,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならった",
      "kr": "배웠다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -16254,7 +18137,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならったことがあります",
      "kr": "배운 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -16262,7 +18146,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならったほうがいいです",
      "kr": "배우는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -16270,7 +18155,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならったばかりです",
      "kr": "막 배웠습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -16278,7 +18164,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならったり します",
      "kr": "배우기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -16286,7 +18173,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならうかも しれません",
      "kr": "배울지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -16294,7 +18182,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならう まえに",
      "kr": "배우기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -16302,7 +18191,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならえる",
      "kr": "배울 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -16310,7 +18200,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならえます",
      "kr": "배울 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -16318,7 +18209,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならえません",
      "kr": "배울 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -16326,7 +18218,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならうことが できます",
      "kr": "배울 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -16334,7 +18227,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならわない",
      "kr": "배우지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -16342,7 +18236,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならわないで ください",
      "kr": "배우지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -16350,7 +18245,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならわない ほうが いいです",
      "kr": "배우지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -16358,7 +18254,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならわなければ なりません",
      "kr": "배워야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -16366,7 +18263,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならわなくても いいです",
      "kr": "배우지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -16374,7 +18272,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならわないで",
      "kr": "배우지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -16382,7 +18281,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならおう",
      "kr": "배우자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -16390,7 +18290,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならおうと おもいます",
      "kr": "배우려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -16398,7 +18299,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならう つもりです",
      "kr": "배울 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -16406,7 +18308,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならう よていです",
      "kr": "배울 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -16414,7 +18317,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならうそうです",
      "kr": "배운다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -16422,9 +18326,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "ならいそうです",
      "kr": "배울 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "15"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -16441,84 +18347,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "撮ります",
      "hira": "とります",
      "kr": "찍습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "撮りません",
      "hira": "とりません",
      "kr": "찍지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "撮りました",
      "hira": "とりました",
      "kr": "찍었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "撮りませんでした",
      "hira": "とりませんでした",
      "kr": "찍지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "撮りたいです",
      "hira": "とりたいです",
      "kr": "찍고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "撮りに行きます",
      "hira": "とりにいきます",
      "kr": "찍으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "撮りましょう",
      "hira": "とりましょう",
      "kr": "찍읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "撮りませんか",
      "hira": "とりませんか",
      "kr": "찍지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "撮って",
      "hira": "とって",
      "kr": "찍고 / 찍어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "撮っています",
      "hira": "とっています",
      "kr": "찍고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "撮ってください",
      "hira": "とってください",
      "kr": "찍어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "撮ってから",
      "hira": "とってから",
      "kr": "찍고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -16526,7 +18444,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とってみます",
      "kr": "찍어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -16534,7 +18453,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とっておきます",
      "kr": "찍어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -16542,7 +18462,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とってしまいました",
      "kr": "찍어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -16550,7 +18471,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とってもいいです",
      "kr": "찍어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -16558,7 +18480,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とってはいけません",
      "kr": "찍어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -16566,7 +18489,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とってばかりいます",
      "kr": "찍고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -16574,7 +18498,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とりたがっています",
      "kr": "찍고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -16582,7 +18507,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とった",
      "kr": "찍었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -16590,7 +18516,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とったことがあります",
      "kr": "찍은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -16598,7 +18525,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とったほうがいいです",
      "kr": "찍는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -16606,7 +18534,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とったばかりです",
      "kr": "막 찍었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -16614,7 +18543,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とったり します",
      "kr": "찍기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -16622,7 +18552,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とるかも しれません",
      "kr": "찍을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -16630,7 +18561,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とる まえに",
      "kr": "찍기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -16638,7 +18570,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とれる",
      "kr": "찍을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -16646,7 +18579,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とれます",
      "kr": "찍을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -16654,7 +18588,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とれません",
      "kr": "찍을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -16662,7 +18597,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とることが できます",
      "kr": "찍을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -16670,7 +18606,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とらない",
      "kr": "찍지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -16678,7 +18615,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とらないで ください",
      "kr": "찍지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -16686,7 +18624,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とらない ほうが いいです",
      "kr": "찍지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -16694,7 +18633,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とらなければ なりません",
      "kr": "찍어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -16702,7 +18642,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とらなくても いいです",
      "kr": "찍지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -16710,7 +18651,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とらないで",
      "kr": "찍지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -16718,7 +18660,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とろう",
      "kr": "찍자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -16726,7 +18669,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とろうと おもいます",
      "kr": "찍으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -16734,7 +18678,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とる つもりです",
      "kr": "찍을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -16742,7 +18687,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とる よていです",
      "kr": "찍을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -16750,7 +18696,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "とるそうです",
      "kr": "찍는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -16758,9 +18705,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "とりそうです",
      "kr": "찍을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h1"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -16777,84 +18726,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "泳ぎます",
      "hira": "およぎます",
      "kr": "수영합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "泳ぎません",
      "hira": "およぎません",
      "kr": "수영하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "泳ぎました",
      "hira": "およぎました",
      "kr": "수영했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "泳ぎませんでした",
      "hira": "およぎませんでした",
      "kr": "수영하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "泳ぎたいです",
      "hira": "およぎたいです",
      "kr": "수영하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "泳ぎに行きます",
      "hira": "およぎにいきます",
      "kr": "수영하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "泳ぎましょう",
      "hira": "およぎましょう",
      "kr": "수영합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "泳ぎませんか",
      "hira": "およぎませんか",
      "kr": "수영하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "泳いで",
      "hira": "およいで",
      "kr": "수영하고 / 수영해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "泳いでいます",
      "hira": "およいでいます",
      "kr": "수영하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "泳いでください",
      "hira": "およいでください",
      "kr": "수영해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "泳いでから",
      "hira": "およいでから",
      "kr": "수영하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -16862,7 +18823,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいでみます",
      "kr": "수영해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -16870,7 +18832,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいでおきます",
      "kr": "수영해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -16878,7 +18841,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいでしまいました",
      "kr": "수영해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -16886,7 +18850,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいでもいいです",
      "kr": "수영해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -16894,7 +18859,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいではいけません",
      "kr": "수영해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -16902,7 +18868,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいでばかりいます",
      "kr": "수영하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -16910,7 +18877,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およぎたがっています",
      "kr": "수영하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -16918,7 +18886,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいだ",
      "kr": "수영했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -16926,7 +18895,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいだことがあります",
      "kr": "수영한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -16934,7 +18904,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいだほうがいいです",
      "kr": "수영하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -16942,7 +18913,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいだばかりです",
      "kr": "막 수영했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -16950,7 +18922,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およいだり します",
      "kr": "수영하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -16958,7 +18931,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およぐかも しれません",
      "kr": "수영할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -16966,7 +18940,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およぐ まえに",
      "kr": "수영하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -16974,7 +18949,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およげる",
      "kr": "수영할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -16982,7 +18958,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およげます",
      "kr": "수영할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -16990,7 +18967,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およげません",
      "kr": "수영할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -16998,7 +18976,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およぐことが できます",
      "kr": "수영할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -17006,7 +18985,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およがない",
      "kr": "수영하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -17014,7 +18994,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およがないで ください",
      "kr": "수영하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -17022,7 +19003,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およがない ほうが いいです",
      "kr": "수영하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -17030,7 +19012,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およがなければ なりません",
      "kr": "수영해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -17038,7 +19021,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およがなくても いいです",
      "kr": "수영하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -17046,7 +19030,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およがないで",
      "kr": "수영하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -17054,7 +19039,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およごう",
      "kr": "수영하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -17062,7 +19048,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およごうと おもいます",
      "kr": "수영하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -17070,7 +19057,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およぐ つもりです",
      "kr": "수영할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -17078,7 +19066,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およぐ よていです",
      "kr": "수영할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -17086,7 +19075,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "およぐそうです",
      "kr": "수영한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -17094,9 +19084,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "およぎそうです",
      "kr": "수영할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h1"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -17113,49 +19105,56 @@ window.LESSONS_DB["verb"] = {
      "ja": "降ります",
      "hira": "ふります",
      "kr": "내립니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "降りません",
      "hira": "ふりません",
      "kr": "내리지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "降りました",
      "hira": "ふりました",
      "kr": "내렸습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "降りませんでした",
      "hira": "ふりませんでした",
      "kr": "내리지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "降って",
      "hira": "ふって",
      "kr": "내리고 / 내려서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "降っています",
      "hira": "ふっています",
      "kr": "내리고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "降ってから",
      "hira": "ふってから",
      "kr": "내리고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -17163,7 +19162,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふってしまいました",
      "kr": "내려 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -17171,7 +19171,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふってもいいです",
      "kr": "내려도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -17179,7 +19180,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふってばかりいます",
      "kr": "내리고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -17187,7 +19189,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふった",
      "kr": "내렸다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -17195,7 +19198,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふったことがあります",
      "kr": "내린 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -17203,7 +19207,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふったばかりです",
      "kr": "막 내렸습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -17211,7 +19216,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふったり します",
      "kr": "내리기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -17219,7 +19225,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふるかも しれません",
      "kr": "내릴지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -17227,7 +19234,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふる まえに",
      "kr": "내리기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -17235,7 +19243,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふらない",
      "kr": "내리지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -17243,7 +19252,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふるそうです",
      "kr": "내린다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -17251,9 +19261,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふりそうです",
      "kr": "내릴 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h2"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -17270,49 +19282,56 @@ window.LESSONS_DB["verb"] = {
      "ja": "吹きます",
      "hira": "ふきます",
      "kr": "붑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "吹きません",
      "hira": "ふきません",
      "kr": "불지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "吹きました",
      "hira": "ふきました",
      "kr": "불었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "吹きませんでした",
      "hira": "ふきませんでした",
      "kr": "불지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "吹いて",
      "hira": "ふいて",
      "kr": "불고 / 불어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "吹いています",
      "hira": "ふいています",
      "kr": "불고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "吹いてから",
      "hira": "ふいてから",
      "kr": "불고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -17320,7 +19339,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふいてしまいました",
      "kr": "불어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -17328,7 +19348,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふいてもいいです",
      "kr": "불어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -17336,7 +19357,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふいてばかりいます",
      "kr": "불고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -17344,7 +19366,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふいた",
      "kr": "불었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -17352,7 +19375,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふいたことがあります",
      "kr": "분 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -17360,7 +19384,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふいたばかりです",
      "kr": "막 불었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -17368,7 +19393,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふいたり します",
      "kr": "불기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -17376,7 +19402,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふくかも しれません",
      "kr": "불지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -17384,7 +19411,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふく まえに",
      "kr": "불기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -17392,7 +19420,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふかない",
      "kr": "불지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -17400,7 +19429,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふくそうです",
      "kr": "분다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -17408,9 +19438,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふきそうです",
      "kr": "불 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h2"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -17427,84 +19459,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "住みます",
      "hira": "すみます",
      "kr": "삽니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "住みません",
      "hira": "すみません",
      "kr": "살지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "住みました",
      "hira": "すみました",
      "kr": "살았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "住みませんでした",
      "hira": "すみませんでした",
      "kr": "살지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "住みたいです",
      "hira": "すみたいです",
      "kr": "살고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "住みに行きます",
      "hira": "すみにいきます",
      "kr": "살러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "住みましょう",
      "hira": "すみましょう",
      "kr": "삽시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "住みませんか",
      "hira": "すみませんか",
      "kr": "살지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "住んで",
      "hira": "すんで",
      "kr": "살고 / 살아서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "住んでいます",
      "hira": "すんでいます",
      "kr": "살고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "住んでください",
      "hira": "すんでください",
      "kr": "살아 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "住んでから",
      "hira": "すんでから",
      "kr": "살고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -17512,7 +19556,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんでみます",
      "kr": "살아 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -17520,7 +19565,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんでおきます",
      "kr": "살아 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -17528,7 +19574,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんでしまいました",
      "kr": "살아 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -17536,7 +19583,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんでもいいです",
      "kr": "살아도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -17544,7 +19592,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんではいけません",
      "kr": "살아서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -17552,7 +19601,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんでばかりいます",
      "kr": "살고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -17560,7 +19610,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すみたがっています",
      "kr": "살고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -17568,7 +19619,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんだ",
      "kr": "살았다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -17576,7 +19628,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんだことがあります",
      "kr": "산 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -17584,7 +19637,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんだほうがいいです",
      "kr": "사는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -17592,7 +19646,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんだばかりです",
      "kr": "막 살았습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -17600,7 +19655,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すんだり します",
      "kr": "살기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -17608,7 +19664,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すむかも しれません",
      "kr": "살지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -17616,7 +19673,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すむ まえに",
      "kr": "살기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -17624,7 +19682,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すめる",
      "kr": "살 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -17632,7 +19691,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すめます",
      "kr": "살 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -17640,7 +19700,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すめません",
      "kr": "살 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -17648,7 +19709,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すむことが できます",
      "kr": "살 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -17656,7 +19718,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すまない",
      "kr": "살지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -17664,7 +19727,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すまないで ください",
      "kr": "살지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -17672,7 +19736,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すまない ほうが いいです",
      "kr": "살지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -17680,7 +19745,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すまなければ なりません",
      "kr": "살아야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -17688,7 +19754,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すまなくても いいです",
      "kr": "살지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -17696,7 +19763,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すまないで",
      "kr": "살지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -17704,7 +19772,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すもう",
      "kr": "살자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -17712,7 +19781,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すもうと おもいます",
      "kr": "살려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -17720,7 +19790,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すむ つもりです",
      "kr": "살 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -17728,7 +19799,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すむ よていです",
      "kr": "살 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -17736,7 +19808,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すむそうです",
      "kr": "산다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -17744,9 +19817,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "すみそうです",
      "kr": "살 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h2"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -17763,84 +19838,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "持ちます",
      "hira": "もちます",
      "kr": "가집니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "持ちません",
      "hira": "もちません",
      "kr": "가지지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "持ちました",
      "hira": "もちました",
      "kr": "가졌습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "持ちませんでした",
      "hira": "もちませんでした",
      "kr": "가지지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "持ちたいです",
      "hira": "もちたいです",
      "kr": "가지고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "持ちに行きます",
      "hira": "もちにいきます",
      "kr": "가지러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "持ちましょう",
      "hira": "もちましょう",
      "kr": "가집시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "持ちませんか",
      "hira": "もちませんか",
      "kr": "가지지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "持って",
      "hira": "もって",
      "kr": "가지고 / 가져서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "持っています",
      "hira": "もっています",
      "kr": "가지고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "持ってください",
      "hira": "もってください",
      "kr": "가져 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "持ってから",
      "hira": "もってから",
      "kr": "가지고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -17848,7 +19935,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もってみます",
      "kr": "가져 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -17856,7 +19944,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もっておきます",
      "kr": "가져 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -17864,7 +19953,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もってしまいました",
      "kr": "가져 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -17872,7 +19962,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もってもいいです",
      "kr": "가져도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -17880,7 +19971,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もってはいけません",
      "kr": "가져서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -17888,7 +19980,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もってばかりいます",
      "kr": "가지고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -17896,7 +19989,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もちたがっています",
      "kr": "가지고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -17904,7 +19998,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もった",
      "kr": "가졌다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -17912,7 +20007,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もったことがあります",
      "kr": "가진 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -17920,7 +20016,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もったほうがいいです",
      "kr": "가지는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -17928,7 +20025,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もったばかりです",
      "kr": "막 가졌습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -17936,7 +20034,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もったり します",
      "kr": "가지기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -17944,7 +20043,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もつかも しれません",
      "kr": "가질지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -17952,7 +20052,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もつ まえに",
      "kr": "가지기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -17960,7 +20061,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もてる",
      "kr": "가질 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -17968,7 +20070,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もてます",
      "kr": "가질 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -17976,7 +20079,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もてません",
      "kr": "가질 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -17984,7 +20088,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もつことが できます",
      "kr": "가질 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -17992,7 +20097,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もたない",
      "kr": "가지지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -18000,7 +20106,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もたないで ください",
      "kr": "가지지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -18008,7 +20115,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もたない ほうが いいです",
      "kr": "가지지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -18016,7 +20124,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もたなければ なりません",
      "kr": "가져야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -18024,7 +20133,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もたなくても いいです",
      "kr": "가지지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -18032,7 +20142,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もたないで",
      "kr": "가지지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -18040,7 +20151,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もとう",
      "kr": "가지자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -18048,7 +20160,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もとうと おもいます",
      "kr": "가지려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -18056,7 +20169,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もつ つもりです",
      "kr": "가질 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -18064,7 +20178,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もつ よていです",
      "kr": "가질 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -18072,7 +20187,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "もつそうです",
      "kr": "가진다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -18080,9 +20196,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "もちそうです",
      "kr": "가질 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h2"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -18099,84 +20217,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "かぶります",
      "hira": "かぶります",
      "kr": "씁니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "かぶりません",
      "hira": "かぶりません",
      "kr": "쓰지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "かぶりました",
      "hira": "かぶりました",
      "kr": "썼습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "かぶりませんでした",
      "hira": "かぶりませんでした",
      "kr": "쓰지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "かぶりたいです",
      "hira": "かぶりたいです",
      "kr": "쓰고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "かぶりに行きます",
      "hira": "かぶりにいきます",
      "kr": "쓰러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "かぶりましょう",
      "hira": "かぶりましょう",
      "kr": "씁시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "かぶりませんか",
      "hira": "かぶりませんか",
      "kr": "쓰지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "かぶって",
      "hira": "かぶって",
      "kr": "쓰고 / 써서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "かぶっています",
      "hira": "かぶっています",
      "kr": "쓰고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "かぶってください",
      "hira": "かぶってください",
      "kr": "써 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "かぶってから",
      "hira": "かぶってから",
      "kr": "쓰고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -18184,7 +20314,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶってみます",
      "kr": "써 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -18192,7 +20323,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶっておきます",
      "kr": "써 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -18200,7 +20332,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶってしまいました",
      "kr": "써 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -18208,7 +20341,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶってもいいです",
      "kr": "써도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -18216,7 +20350,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶってはいけません",
      "kr": "써서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -18224,7 +20359,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶってばかりいます",
      "kr": "쓰고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -18232,7 +20368,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶりたがっています",
      "kr": "쓰고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -18240,7 +20377,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶった",
      "kr": "썼다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -18248,7 +20386,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶったことがあります",
      "kr": "쓴 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -18256,7 +20395,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶったほうがいいです",
      "kr": "쓰는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -18264,7 +20404,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶったばかりです",
      "kr": "막 썼습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -18272,7 +20413,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶったり します",
      "kr": "쓰기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -18280,7 +20422,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶるかも しれません",
      "kr": "쓸지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -18288,7 +20431,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶる まえに",
      "kr": "쓰기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -18296,7 +20440,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶれる",
      "kr": "쓸 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -18304,7 +20449,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶれます",
      "kr": "쓸 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -18312,7 +20458,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶれません",
      "kr": "쓸 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -18320,7 +20467,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶることが できます",
      "kr": "쓸 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -18328,7 +20476,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶらない",
      "kr": "쓰지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -18336,7 +20485,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶらないで ください",
      "kr": "쓰지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -18344,7 +20494,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶらない ほうが いいです",
      "kr": "쓰지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -18352,7 +20503,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶらなければ なりません",
      "kr": "써야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -18360,7 +20512,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶらなくても いいです",
      "kr": "쓰지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -18368,7 +20521,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶらないで",
      "kr": "쓰지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -18376,7 +20530,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶろう",
      "kr": "쓰자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -18384,7 +20539,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶろうと おもいます",
      "kr": "쓰려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -18392,7 +20548,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶる つもりです",
      "kr": "쓸 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -18400,7 +20557,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶる よていです",
      "kr": "쓸 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -18408,7 +20566,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶるそうです",
      "kr": "쓴다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -18416,9 +20575,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "かぶりそうです",
      "kr": "쓸 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h2"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -18435,84 +20596,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "はきます",
      "hira": "はきます",
      "kr": "신습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "はきません",
      "hira": "はきません",
      "kr": "신지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "はきました",
      "hira": "はきました",
      "kr": "신었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "はきませんでした",
      "hira": "はきませんでした",
      "kr": "신지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "はきたいです",
      "hira": "はきたいです",
      "kr": "신고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "はきに行きます",
      "hira": "はきにいきます",
      "kr": "신으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "はきましょう",
      "hira": "はきましょう",
      "kr": "신읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "はきませんか",
      "hira": "はきませんか",
      "kr": "신지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "はいて",
      "hira": "はいて",
      "kr": "신고 / 신어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "はいています",
      "hira": "はいています",
      "kr": "신고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "はいてください",
      "hira": "はいてください",
      "kr": "신어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "はいてから",
      "hira": "はいてから",
      "kr": "신고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -18520,7 +20693,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいてみます",
      "kr": "신어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -18528,7 +20702,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいておきます",
      "kr": "신어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -18536,7 +20711,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいてしまいました",
      "kr": "신어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -18544,7 +20720,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいてもいいです",
      "kr": "신어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -18552,7 +20729,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいてはいけません",
      "kr": "신어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -18560,7 +20738,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいてばかりいます",
      "kr": "신고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -18568,7 +20747,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はきたがっています",
      "kr": "신고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -18576,7 +20756,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいた",
      "kr": "신었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -18584,7 +20765,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいたことがあります",
      "kr": "신은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -18592,7 +20774,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいたほうがいいです",
      "kr": "신는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -18600,7 +20783,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいたばかりです",
      "kr": "막 신었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -18608,7 +20792,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいたり します",
      "kr": "신기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -18616,7 +20801,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はくかも しれません",
      "kr": "신을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -18624,7 +20810,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はく まえに",
      "kr": "신기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -18632,7 +20819,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はける",
      "kr": "신을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -18640,7 +20828,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はけます",
      "kr": "신을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -18648,7 +20837,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はけません",
      "kr": "신을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -18656,7 +20846,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はくことが できます",
      "kr": "신을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -18664,7 +20855,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はかない",
      "kr": "신지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -18672,7 +20864,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はかないで ください",
      "kr": "신지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -18680,7 +20873,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はかない ほうが いいです",
      "kr": "신지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -18688,7 +20882,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はかなければ なりません",
      "kr": "신어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -18696,7 +20891,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はかなくても いいです",
      "kr": "신지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -18704,7 +20900,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はかないで",
      "kr": "신지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -18712,7 +20909,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はこう",
      "kr": "신자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -18720,7 +20918,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はこうと おもいます",
      "kr": "신으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -18728,7 +20927,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はく つもりです",
      "kr": "신을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -18736,7 +20936,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はく よていです",
      "kr": "신을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -18744,7 +20945,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はくそうです",
      "kr": "신는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -18752,9 +20954,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "はきそうです",
      "kr": "신을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "h2"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -18771,84 +20975,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "座ります",
      "hira": "すわります",
      "kr": "앉습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "座りません",
      "hira": "すわりません",
      "kr": "앉지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "座りました",
      "hira": "すわりました",
      "kr": "앉았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "座りませんでした",
      "hira": "すわりませんでした",
      "kr": "앉지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "座りたいです",
      "hira": "すわりたいです",
      "kr": "앉고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "座りに行きます",
      "hira": "すわりにいきます",
      "kr": "앉으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "座りましょう",
      "hira": "すわりましょう",
      "kr": "앉읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "座りませんか",
      "hira": "すわりませんか",
      "kr": "앉지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "座って",
      "hira": "すわって",
      "kr": "앉고 / 앉아서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "座っています",
      "hira": "すわっています",
      "kr": "앉고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "座ってください",
      "hira": "すわってください",
      "kr": "앉아 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "座ってから",
      "hira": "すわってから",
      "kr": "앉고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -18856,7 +21072,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわってみます",
      "kr": "앉아 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -18864,7 +21081,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわっておきます",
      "kr": "앉아 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -18872,7 +21090,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわってしまいました",
      "kr": "앉아 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -18880,7 +21099,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわってもいいです",
      "kr": "앉아도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -18888,7 +21108,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわってはいけません",
      "kr": "앉아서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -18896,7 +21117,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわってばかりいます",
      "kr": "앉고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -18904,7 +21126,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわりたがっています",
      "kr": "앉고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -18912,7 +21135,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわった",
      "kr": "앉았다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -18920,7 +21144,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわったことがあります",
      "kr": "앉은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -18928,7 +21153,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわったほうがいいです",
      "kr": "앉는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -18936,7 +21162,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわったばかりです",
      "kr": "막 앉았습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -18944,7 +21171,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわったり します",
      "kr": "앉기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -18952,7 +21180,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわるかも しれません",
      "kr": "앉을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -18960,7 +21189,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわる まえに",
      "kr": "앉기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -18968,7 +21198,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわれる",
      "kr": "앉을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -18976,7 +21207,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわれます",
      "kr": "앉을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -18984,7 +21216,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわれません",
      "kr": "앉을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -18992,7 +21225,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわることが できます",
      "kr": "앉을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -19000,7 +21234,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわらない",
      "kr": "앉지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -19008,7 +21243,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわらないで ください",
      "kr": "앉지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -19016,7 +21252,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわらない ほうが いいです",
      "kr": "앉지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -19024,7 +21261,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわらなければ なりません",
      "kr": "앉아야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -19032,7 +21270,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわらなくても いいです",
      "kr": "앉지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -19040,7 +21279,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわらないで",
      "kr": "앉지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -19048,7 +21288,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわろう",
      "kr": "앉자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -19056,7 +21297,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわろうと おもいます",
      "kr": "앉으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -19064,7 +21306,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわる つもりです",
      "kr": "앉을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -19072,7 +21315,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわる よていです",
      "kr": "앉을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -19080,7 +21324,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわるそうです",
      "kr": "앉는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -19088,10 +21333,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわりそうです",
      "kr": "앉을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -19108,84 +21355,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "探します",
      "hira": "さがします",
      "kr": "찾습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "探しません",
      "hira": "さがしません",
      "kr": "찾지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "探しました",
      "hira": "さがしました",
      "kr": "찾았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "探しませんでした",
      "hira": "さがしませんでした",
      "kr": "찾지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "探したいです",
      "hira": "さがしたいです",
      "kr": "찾고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "探しに行きます",
      "hira": "さがしにいきます",
      "kr": "찾으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "探しましょう",
      "hira": "さがしましょう",
      "kr": "찾읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "探しませんか",
      "hira": "さがしませんか",
      "kr": "찾지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "探して",
      "hira": "さがして",
      "kr": "찾고 / 찾아서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "探しています",
      "hira": "さがしています",
      "kr": "찾고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "探してください",
      "hira": "さがしてください",
      "kr": "찾아 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "探してから",
      "hira": "さがしてから",
      "kr": "찾고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -19193,7 +21452,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしてみます",
      "kr": "찾아 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -19201,7 +21461,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしておきます",
      "kr": "찾아 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -19209,7 +21470,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしてしまいました",
      "kr": "찾아 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -19217,7 +21479,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしてもいいです",
      "kr": "찾아도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -19225,7 +21488,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしてはいけません",
      "kr": "찾아서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -19233,7 +21497,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしてばかりいます",
      "kr": "찾고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -19241,7 +21506,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしたがっています",
      "kr": "찾고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -19249,7 +21515,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがした",
      "kr": "찾았다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -19257,7 +21524,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしたことがあります",
      "kr": "찾은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -19265,7 +21533,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしたほうがいいです",
      "kr": "찾는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -19273,7 +21542,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしたばかりです",
      "kr": "막 찾았습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -19281,7 +21551,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしたり します",
      "kr": "찾기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -19289,7 +21560,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがすかも しれません",
      "kr": "찾을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -19297,7 +21569,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがす まえに",
      "kr": "찾기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -19305,7 +21578,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがせる",
      "kr": "찾을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -19313,7 +21587,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがせます",
      "kr": "찾을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -19321,7 +21596,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがせません",
      "kr": "찾을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -19329,7 +21605,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがすことが できます",
      "kr": "찾을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -19337,7 +21614,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがさない",
      "kr": "찾지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -19345,7 +21623,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがさないで ください",
      "kr": "찾지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -19353,7 +21632,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがさない ほうが いいです",
      "kr": "찾지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -19361,7 +21641,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがさなければ なりません",
      "kr": "찾아야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -19369,7 +21650,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがさなくても いいです",
      "kr": "찾지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -19377,7 +21659,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがさないで",
      "kr": "찾지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -19385,7 +21668,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがそう",
      "kr": "찾자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -19393,7 +21677,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがそうと おもいます",
      "kr": "찾으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -19401,7 +21686,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがす つもりです",
      "kr": "찾을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -19409,7 +21695,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがす よていです",
      "kr": "찾을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -19417,7 +21704,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがすそうです",
      "kr": "찾는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -19425,10 +21713,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "さがしそうです",
      "kr": "찾을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "15"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -19445,84 +21735,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "泣きます",
      "hira": "なきます",
      "kr": "웁니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "泣きません",
      "hira": "なきません",
      "kr": "울지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "泣きました",
      "hira": "なきました",
      "kr": "울었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "泣きませんでした",
      "hira": "なきませんでした",
      "kr": "울지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "泣きたいです",
      "hira": "なきたいです",
      "kr": "울고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "泣きに行きます",
      "hira": "なきにいきます",
      "kr": "울러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "泣きましょう",
      "hira": "なきましょう",
      "kr": "웁시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "泣きませんか",
      "hira": "なきませんか",
      "kr": "울지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "泣いて",
      "hira": "ないて",
      "kr": "울고 / 울어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "泣いています",
      "hira": "ないています",
      "kr": "울고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "泣いてください",
      "hira": "ないてください",
      "kr": "울어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "泣いてから",
      "hira": "ないてから",
      "kr": "울고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -19530,7 +21832,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないてみます",
      "kr": "울어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -19538,7 +21841,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないておきます",
      "kr": "울어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -19546,7 +21850,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないてしまいました",
      "kr": "울어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -19554,7 +21859,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないてもいいです",
      "kr": "울어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -19562,7 +21868,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないてはいけません",
      "kr": "울어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -19570,7 +21877,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないてばかりいます",
      "kr": "울고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -19578,7 +21886,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なきたがっています",
      "kr": "울고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -19586,7 +21895,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないた",
      "kr": "울었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -19594,7 +21904,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないたことがあります",
      "kr": "운 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -19602,7 +21913,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないたほうがいいです",
      "kr": "우는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -19610,7 +21922,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないたばかりです",
      "kr": "막 울었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -19618,7 +21931,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ないたり します",
      "kr": "울기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -19626,7 +21940,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なくかも しれません",
      "kr": "울지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -19634,7 +21949,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なく まえに",
      "kr": "울기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -19642,7 +21958,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なける",
      "kr": "울 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -19650,7 +21967,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なけます",
      "kr": "울 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -19658,7 +21976,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なけません",
      "kr": "울 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -19666,7 +21985,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なくことが できます",
      "kr": "울 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -19674,7 +21994,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なかない",
      "kr": "울지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -19682,7 +22003,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なかないで ください",
      "kr": "울지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -19690,7 +22012,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なかない ほうが いいです",
      "kr": "울지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -19698,7 +22021,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なかなければ なりません",
      "kr": "울어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -19706,7 +22030,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なかなくても いいです",
      "kr": "울지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -19714,7 +22039,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なかないで",
      "kr": "울지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -19722,7 +22048,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なこう",
      "kr": "울자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -19730,7 +22057,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なこうと おもいます",
      "kr": "울려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -19738,7 +22066,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なく つもりです",
      "kr": "울 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -19746,7 +22075,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なく よていです",
      "kr": "울 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -19754,7 +22084,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "なくそうです",
      "kr": "운다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -19762,10 +22093,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "なきそうです",
      "kr": "울 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -19782,84 +22115,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "働きます",
      "hira": "はたらきます",
      "kr": "일합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "働きません",
      "hira": "はたらきません",
      "kr": "일하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "働きました",
      "hira": "はたらきました",
      "kr": "일했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "働きませんでした",
      "hira": "はたらきませんでした",
      "kr": "일하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "働きたいです",
      "hira": "はたらきたいです",
      "kr": "일하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "働きに行きます",
      "hira": "はたらきにいきます",
      "kr": "일하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "働きましょう",
      "hira": "はたらきましょう",
      "kr": "일합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "働きませんか",
      "hira": "はたらきませんか",
      "kr": "일하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "働いて",
      "hira": "はたらいて",
      "kr": "일하고 / 일해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "働いています",
      "hira": "はたらいています",
      "kr": "일하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "働いてください",
      "hira": "はたらいてください",
      "kr": "일해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "働いてから",
      "hira": "はたらいてから",
      "kr": "일하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -19867,7 +22212,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいてみます",
      "kr": "일해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -19875,7 +22221,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいておきます",
      "kr": "일해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -19883,7 +22230,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいてしまいました",
      "kr": "일해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -19891,7 +22239,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいてもいいです",
      "kr": "일해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -19899,7 +22248,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいてはいけません",
      "kr": "일해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -19907,7 +22257,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいてばかりいます",
      "kr": "일하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -19915,7 +22266,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらきたがっています",
      "kr": "일하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -19923,7 +22275,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいた",
      "kr": "일했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -19931,7 +22284,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいたことがあります",
      "kr": "일한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -19939,7 +22293,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいたほうがいいです",
      "kr": "일하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -19947,7 +22302,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいたばかりです",
      "kr": "막 일했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -19955,7 +22311,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらいたり します",
      "kr": "일하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -19963,7 +22320,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらくかも しれません",
      "kr": "일할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -19971,7 +22329,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらく まえに",
      "kr": "일하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -19979,7 +22338,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらける",
      "kr": "일할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -19987,7 +22347,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらけます",
      "kr": "일할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -19995,7 +22356,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらけません",
      "kr": "일할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -20003,7 +22365,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらくことが できます",
      "kr": "일할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -20011,7 +22374,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらかない",
      "kr": "일하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -20019,7 +22383,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらかないで ください",
      "kr": "일하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -20027,7 +22392,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらかない ほうが いいです",
      "kr": "일하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -20035,7 +22401,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらかなければ なりません",
      "kr": "일해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -20043,7 +22410,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらかなくても いいです",
      "kr": "일하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -20051,7 +22419,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらかないで",
      "kr": "일하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -20059,7 +22428,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらこう",
      "kr": "일하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -20067,7 +22437,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらこうと おもいます",
      "kr": "일하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -20075,7 +22446,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらく つもりです",
      "kr": "일할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -20083,7 +22455,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらく よていです",
      "kr": "일할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -20091,7 +22464,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらくそうです",
      "kr": "일한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -20099,10 +22473,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "はたらきそうです",
      "kr": "일할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -20119,84 +22495,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "通います",
      "hira": "かよいます",
      "kr": "다닙니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "通いません",
      "hira": "かよいません",
      "kr": "다니지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "通いました",
      "hira": "かよいました",
      "kr": "다녔습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "通いませんでした",
      "hira": "かよいませんでした",
      "kr": "다니지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "通いたいです",
      "hira": "かよいたいです",
      "kr": "다니고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "通いに行きます",
      "hira": "かよいにいきます",
      "kr": "다니러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "通いましょう",
      "hira": "かよいましょう",
      "kr": "다닙시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "通いませんか",
      "hira": "かよいませんか",
      "kr": "다니지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "通って",
      "hira": "かよって",
      "kr": "다니고 / 다녀서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "通っています",
      "hira": "かよっています",
      "kr": "다니고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "通ってください",
      "hira": "かよってください",
      "kr": "다녀 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "通ってから",
      "hira": "かよってから",
      "kr": "다니고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -20204,7 +22592,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよってみます",
      "kr": "다녀 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -20212,7 +22601,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよっておきます",
      "kr": "다녀 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -20220,7 +22610,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよってしまいました",
      "kr": "다녀 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -20228,7 +22619,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよってもいいです",
      "kr": "다녀도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -20236,7 +22628,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよってはいけません",
      "kr": "다녀서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -20244,7 +22637,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよってばかりいます",
      "kr": "다니고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -20252,7 +22646,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよいたがっています",
      "kr": "다니고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -20260,7 +22655,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよった",
      "kr": "다녔다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -20268,7 +22664,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよったことがあります",
      "kr": "다닌 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -20276,7 +22673,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよったほうがいいです",
      "kr": "다니는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -20284,7 +22682,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよったばかりです",
      "kr": "막 다녔습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -20292,7 +22691,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよったり します",
      "kr": "다니기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -20300,7 +22700,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かようかも しれません",
      "kr": "다닐지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -20308,7 +22709,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよう まえに",
      "kr": "다니기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -20316,7 +22718,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよえる",
      "kr": "다닐 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -20324,7 +22727,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよえます",
      "kr": "다닐 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -20332,7 +22736,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよえません",
      "kr": "다닐 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -20340,7 +22745,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かようことが できます",
      "kr": "다닐 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -20348,7 +22754,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよわない",
      "kr": "다니지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -20356,7 +22763,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよわないで ください",
      "kr": "다니지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -20364,7 +22772,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよわない ほうが いいです",
      "kr": "다니지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -20372,7 +22781,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよわなければ なりません",
      "kr": "다녀야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -20380,7 +22790,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよわなくても いいです",
      "kr": "다니지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -20388,7 +22799,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよわないで",
      "kr": "다니지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -20396,7 +22808,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよおう",
      "kr": "다니자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -20404,7 +22817,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよおうと おもいます",
      "kr": "다니려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -20412,7 +22826,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよう つもりです",
      "kr": "다닐 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -20420,7 +22835,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよう よていです",
      "kr": "다닐 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -20428,7 +22844,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かようそうです",
      "kr": "다닌다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -20436,10 +22853,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "かよいそうです",
      "kr": "다닐 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -20456,84 +22875,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "頑張ります",
      "hira": "がんばります",
      "kr": "힘냅니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "頑張りません",
      "hira": "がんばりません",
      "kr": "힘내지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "頑張りました",
      "hira": "がんばりました",
      "kr": "힘냈습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "頑張りませんでした",
      "hira": "がんばりませんでした",
      "kr": "힘내지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "頑張りたいです",
      "hira": "がんばりたいです",
      "kr": "힘내고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "頑張りに行きます",
      "hira": "がんばりにいきます",
      "kr": "힘내러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "頑張りましょう",
      "hira": "がんばりましょう",
      "kr": "힘냅시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "頑張りませんか",
      "hira": "がんばりませんか",
      "kr": "힘내지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "頑張って",
      "hira": "がんばって",
      "kr": "힘내고 / 힘내서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "頑張っています",
      "hira": "がんばっています",
      "kr": "힘내고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "頑張ってください",
      "hira": "がんばってください",
      "kr": "힘내 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "頑張ってから",
      "hira": "がんばってから",
      "kr": "힘내고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -20541,7 +22972,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばってみます",
      "kr": "힘내 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -20549,7 +22981,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばっておきます",
      "kr": "힘내 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -20557,7 +22990,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばってしまいました",
      "kr": "힘내 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -20565,7 +22999,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばってもいいです",
      "kr": "힘내도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -20573,7 +23008,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばってはいけません",
      "kr": "힘내서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -20581,7 +23017,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばってばかりいます",
      "kr": "힘내고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -20589,7 +23026,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばりたがっています",
      "kr": "힘내고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -20597,7 +23035,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばった",
      "kr": "힘냈다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -20605,7 +23044,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばったことがあります",
      "kr": "힘낸 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -20613,7 +23053,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばったほうがいいです",
      "kr": "힘내는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -20621,7 +23062,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばったばかりです",
      "kr": "막 힘냈습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -20629,7 +23071,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばったり します",
      "kr": "힘내기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -20637,7 +23080,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばるかも しれません",
      "kr": "힘낼지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -20645,7 +23089,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばる まえに",
      "kr": "힘내기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -20653,7 +23098,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばれる",
      "kr": "힘낼 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -20661,7 +23107,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばれます",
      "kr": "힘낼 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -20669,7 +23116,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばれません",
      "kr": "힘낼 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -20677,7 +23125,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばることが できます",
      "kr": "힘낼 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -20685,7 +23134,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばらない",
      "kr": "힘내지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -20693,7 +23143,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばらないで ください",
      "kr": "힘내지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -20701,7 +23152,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばらない ほうが いいです",
      "kr": "힘내지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -20709,7 +23161,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばらなければ なりません",
      "kr": "힘내야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -20717,7 +23170,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばらなくても いいです",
      "kr": "힘내지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -20725,7 +23179,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばらないで",
      "kr": "힘내지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -20733,7 +23188,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばろう",
      "kr": "힘내자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -20741,7 +23197,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばろうと おもいます",
      "kr": "힘내려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -20749,7 +23206,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばる つもりです",
      "kr": "힘낼 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -20757,7 +23215,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばる よていです",
      "kr": "힘낼 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -20765,7 +23224,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばるそうです",
      "kr": "힘낸다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -20773,10 +23233,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "がんばりそうです",
      "kr": "힘낼 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -20793,56 +23255,64 @@ window.LESSONS_DB["verb"] = {
      "ja": "死にます",
      "hira": "しにます",
      "kr": "죽습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "死にません",
      "hira": "しにません",
      "kr": "죽지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "死にました",
      "hira": "しにました",
      "kr": "죽었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "死にませんでした",
      "hira": "しにませんでした",
      "kr": "죽지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "死にたいです",
      "hira": "しにたいです",
      "kr": "죽고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "死んで",
      "hira": "しんで",
      "kr": "죽고 / 죽어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "死んでいます",
      "hira": "しんでいます",
      "kr": "죽어 있습니다 (결과 상태)",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "死んでから",
      "hira": "しんでから",
      "kr": "죽고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -20850,7 +23320,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しんでしまいました",
      "kr": "죽어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -20858,7 +23329,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しんではいけません",
      "kr": "죽어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -20866,7 +23338,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しんだ",
      "kr": "죽었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -20874,7 +23347,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しぬかも しれません",
      "kr": "죽을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -20882,7 +23356,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しぬ まえに",
      "kr": "죽기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -20890,7 +23365,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しなない",
      "kr": "죽지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -20898,7 +23374,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しなないで ください",
      "kr": "죽지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -20906,7 +23383,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しなない ほうが いいです",
      "kr": "죽지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -20914,7 +23392,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しななくても いいです",
      "kr": "죽지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -20922,7 +23401,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しぬそうです",
      "kr": "죽는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -20930,10 +23410,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "しにそうです",
      "kr": "죽을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -20950,56 +23432,64 @@ window.LESSONS_DB["verb"] = {
      "ja": "太ります",
      "hira": "ふとります",
      "kr": "살찝니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "太りません",
      "hira": "ふとりません",
      "kr": "살찌지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "太りました",
      "hira": "ふとりました",
      "kr": "살쪘습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "太りませんでした",
      "hira": "ふとりませんでした",
      "kr": "살찌지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "太りたいです",
      "hira": "ふとりたいです",
      "kr": "살찌고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "太って",
      "hira": "ふとって",
      "kr": "살찌고 / 살쪄서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "太っています",
      "hira": "ふとっています",
      "kr": "살쪘습니다 (살찐 상태)",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "太ってから",
      "hira": "ふとってから",
      "kr": "살찌고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -21007,7 +23497,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとってしまいました",
      "kr": "살쪄 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -21015,7 +23506,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとってもいいです",
      "kr": "살쪄도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -21023,7 +23515,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとってはいけません",
      "kr": "살쪄서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -21031,7 +23524,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとりたがっています",
      "kr": "살찌고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -21039,7 +23533,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとった",
      "kr": "살쪘다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -21047,7 +23542,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとったことがあります",
      "kr": "살찐 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -21055,7 +23551,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとったばかりです",
      "kr": "막 살쪘습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -21063,7 +23560,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとったり します",
      "kr": "살찌기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -21071,7 +23569,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとるかも しれません",
      "kr": "살찔지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -21079,7 +23578,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとる まえに",
      "kr": "살찌기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -21087,7 +23587,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとれる",
      "kr": "살찔 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -21095,7 +23596,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとれます",
      "kr": "살찔 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -21103,7 +23605,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとれません",
      "kr": "살찔 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -21111,7 +23614,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとることが できます",
      "kr": "살찔 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -21119,7 +23623,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとらない",
      "kr": "살찌지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -21127,7 +23632,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとらないで ください",
      "kr": "살찌지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -21135,7 +23641,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとらない ほうが いいです",
      "kr": "살찌지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -21143,7 +23650,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとらなければ なりません",
      "kr": "살쪄야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -21151,7 +23659,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとらなくても いいです",
      "kr": "살찌지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -21159,7 +23668,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとらないで",
      "kr": "살찌지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -21167,7 +23677,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとろう",
      "kr": "살찌자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -21175,7 +23686,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとろうと おもいます",
      "kr": "살찌려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -21183,7 +23695,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとる つもりです",
      "kr": "살찔 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -21191,7 +23704,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとる よていです",
      "kr": "살찔 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -21199,7 +23713,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとるそうです",
      "kr": "살찐다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -21207,10 +23722,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "ふとりそうです",
      "kr": "살찔 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 4
+   "since": 4,
+   "fromLesson": "h3"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -21227,84 +23744,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "休みます",
      "hira": "やすみます",
      "kr": "쉽니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "休みません",
      "hira": "やすみません",
      "kr": "쉬지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "休みました",
      "hira": "やすみました",
      "kr": "쉬었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "休みませんでした",
      "hira": "やすみませんでした",
      "kr": "쉬지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "休みたいです",
      "hira": "やすみたいです",
      "kr": "쉬고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "休みに行きます",
      "hira": "やすみにいきます",
      "kr": "쉬러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "休みましょう",
      "hira": "やすみましょう",
      "kr": "쉽시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "休みませんか",
      "hira": "やすみませんか",
      "kr": "쉬지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "休んで",
      "hira": "やすんで",
      "kr": "쉬고 / 쉬어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "休んでいます",
      "hira": "やすんでいます",
      "kr": "쉬고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "休んでください",
      "hira": "やすんでください",
      "kr": "쉬어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "休んでから",
      "hira": "やすんでから",
      "kr": "쉬고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -21312,7 +23841,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんでみます",
      "kr": "쉬어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -21320,7 +23850,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんでおきます",
      "kr": "쉬어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -21328,7 +23859,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんでしまいました",
      "kr": "쉬어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -21336,7 +23868,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんでもいいです",
      "kr": "쉬어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -21344,7 +23877,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんではいけません",
      "kr": "쉬어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -21352,7 +23886,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんでばかりいます",
      "kr": "쉬고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -21360,7 +23895,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすみたがっています",
      "kr": "쉬고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -21368,7 +23904,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんだ",
      "kr": "쉬었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -21376,7 +23913,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんだことがあります",
      "kr": "쉰 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -21384,7 +23922,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんだほうがいいです",
      "kr": "쉬는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -21392,7 +23931,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんだばかりです",
      "kr": "막 쉬었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -21400,7 +23940,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすんだり します",
      "kr": "쉬기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -21408,7 +23949,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすむかも しれません",
      "kr": "쉴지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -21416,7 +23958,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすむ まえに",
      "kr": "쉬기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -21424,7 +23967,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすめる",
      "kr": "쉴 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -21432,7 +23976,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすめます",
      "kr": "쉴 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -21440,7 +23985,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすめません",
      "kr": "쉴 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -21448,7 +23994,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすむことが できます",
      "kr": "쉴 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -21456,7 +24003,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすまない",
      "kr": "쉬지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -21464,7 +24012,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすまないで ください",
      "kr": "쉬지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -21472,7 +24021,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすまない ほうが いいです",
      "kr": "쉬지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -21480,7 +24030,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすまなければ なりません",
      "kr": "쉬어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -21488,7 +24039,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすまなくても いいです",
      "kr": "쉬지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -21496,7 +24048,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすまないで",
      "kr": "쉬지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -21504,7 +24057,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすもう",
      "kr": "쉬자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -21512,7 +24066,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすもうと おもいます",
      "kr": "쉬려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -21520,7 +24075,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすむ つもりです",
      "kr": "쉴 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -21528,7 +24084,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすむ よていです",
      "kr": "쉴 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -21536,7 +24093,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすむそうです",
      "kr": "쉰다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -21544,10 +24102,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "やすみそうです",
      "kr": "쉴 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 5
+   "since": 5,
+   "fromLesson": "h4"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -21564,84 +24124,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "着きます",
      "hira": "つきます",
      "kr": "도착합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "着きません",
      "hira": "つきません",
      "kr": "도착하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "着きました",
      "hira": "つきました",
      "kr": "도착했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "着きませんでした",
      "hira": "つきませんでした",
      "kr": "도착하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "着きたいです",
      "hira": "つきたいです",
      "kr": "도착하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "着きに行きます",
      "hira": "つきにいきます",
      "kr": "도착하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "着きましょう",
      "hira": "つきましょう",
      "kr": "도착합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "着きませんか",
      "hira": "つきませんか",
      "kr": "도착하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "着いて",
      "hira": "ついて",
      "kr": "도착하고 / 도착해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "着いています",
      "hira": "ついています",
      "kr": "도착하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "着いてください",
      "hira": "ついてください",
      "kr": "도착해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "着いてから",
      "hira": "ついてから",
      "kr": "도착하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -21649,7 +24221,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついてみます",
      "kr": "도착해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -21657,7 +24230,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついておきます",
      "kr": "도착해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -21665,7 +24239,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついてしまいました",
      "kr": "도착해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -21673,7 +24248,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついてもいいです",
      "kr": "도착해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -21681,7 +24257,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついてはいけません",
      "kr": "도착해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -21689,7 +24266,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついてばかりいます",
      "kr": "도착하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -21697,7 +24275,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つきたがっています",
      "kr": "도착하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -21705,7 +24284,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついた",
      "kr": "도착했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -21713,7 +24293,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついたことがあります",
      "kr": "도착한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -21721,7 +24302,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついたほうがいいです",
      "kr": "도착하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -21729,7 +24311,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついたばかりです",
      "kr": "막 도착했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -21737,7 +24320,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "ついたり します",
      "kr": "도착하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -21745,7 +24329,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくかも しれません",
      "kr": "도착할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -21753,7 +24338,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つく まえに",
      "kr": "도착하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -21761,7 +24347,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つける",
      "kr": "도착할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -21769,7 +24356,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけます",
      "kr": "도착할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -21777,7 +24365,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つけません",
      "kr": "도착할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -21785,7 +24374,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくことが できます",
      "kr": "도착할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -21793,7 +24383,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかない",
      "kr": "도착하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -21801,7 +24392,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかないで ください",
      "kr": "도착하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -21809,7 +24401,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかない ほうが いいです",
      "kr": "도착하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -21817,7 +24410,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかなければ なりません",
      "kr": "도착해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -21825,7 +24419,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかなくても いいです",
      "kr": "도착하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -21833,7 +24428,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかないで",
      "kr": "도착하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -21841,7 +24437,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つこう",
      "kr": "도착하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -21849,7 +24446,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つこうと おもいます",
      "kr": "도착하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -21857,7 +24455,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つく つもりです",
      "kr": "도착할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -21865,7 +24464,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つく よていです",
      "kr": "도착할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -21873,7 +24473,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つくそうです",
      "kr": "도착한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -21881,10 +24482,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "つきそうです",
      "kr": "도착할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 5
+   "since": 5,
+   "fromLesson": "h4"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -21901,84 +24504,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "笑います",
      "hira": "わらいます",
      "kr": "웃습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "笑いません",
      "hira": "わらいません",
      "kr": "웃지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "笑いました",
      "hira": "わらいました",
      "kr": "웃었습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "笑いませんでした",
      "hira": "わらいませんでした",
      "kr": "웃지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "笑いたいです",
      "hira": "わらいたいです",
      "kr": "웃고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "笑いに行きます",
      "hira": "わらいにいきます",
      "kr": "웃으러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "笑いましょう",
      "hira": "わらいましょう",
      "kr": "웃읍시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "笑いませんか",
      "hira": "わらいませんか",
      "kr": "웃지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "笑って",
      "hira": "わらって",
      "kr": "웃고 / 웃어서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "笑っています",
      "hira": "わらっています",
      "kr": "웃고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "笑ってください",
      "hira": "わらってください",
      "kr": "웃어 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "笑ってから",
      "hira": "わらってから",
      "kr": "웃고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -21986,7 +24601,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらってみます",
      "kr": "웃어 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -21994,7 +24610,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらっておきます",
      "kr": "웃어 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -22002,7 +24619,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらってしまいました",
      "kr": "웃어 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -22010,7 +24628,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらってもいいです",
      "kr": "웃어도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -22018,7 +24637,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらってはいけません",
      "kr": "웃어서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -22026,7 +24646,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらってばかりいます",
      "kr": "웃고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -22034,7 +24655,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらいたがっています",
      "kr": "웃고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -22042,7 +24664,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらった",
      "kr": "웃었다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -22050,7 +24673,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらったことがあります",
      "kr": "웃은 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -22058,7 +24682,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらったほうがいいです",
      "kr": "웃는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -22066,7 +24691,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらったばかりです",
      "kr": "막 웃었습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -22074,7 +24700,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらったり します",
      "kr": "웃기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -22082,7 +24709,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらうかも しれません",
      "kr": "웃을지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -22090,7 +24718,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらう まえに",
      "kr": "웃기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -22098,7 +24727,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらえる",
      "kr": "웃을 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -22106,7 +24736,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらえます",
      "kr": "웃을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -22114,7 +24745,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらえません",
      "kr": "웃을 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -22122,7 +24754,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらうことが できます",
      "kr": "웃을 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -22130,7 +24763,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらわない",
      "kr": "웃지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -22138,7 +24772,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらわないで ください",
      "kr": "웃지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -22146,7 +24781,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらわない ほうが いいです",
      "kr": "웃지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -22154,7 +24790,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらわなければ なりません",
      "kr": "웃어야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -22162,7 +24799,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらわなくても いいです",
      "kr": "웃지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -22170,7 +24808,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらわないで",
      "kr": "웃지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -22178,7 +24817,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらおう",
      "kr": "웃자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -22186,7 +24826,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらおうと おもいます",
      "kr": "웃으려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -22194,7 +24835,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらう つもりです",
      "kr": "웃을 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -22202,7 +24844,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらう よていです",
      "kr": "웃을 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -22210,7 +24853,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらうそうです",
      "kr": "웃는다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -22218,10 +24862,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "わらいそうです",
      "kr": "웃을 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 6
+   "since": 6,
+   "fromLesson": "h5"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -22238,49 +24884,56 @@ window.LESSONS_DB["verb"] = {
      "ja": "曇ります",
      "hira": "くもります",
      "kr": "흐립니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "曇りません",
      "hira": "くもりません",
      "kr": "흐리지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "曇りました",
      "hira": "くもりました",
      "kr": "흐렸습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "曇りませんでした",
      "hira": "くもりませんでした",
      "kr": "흐리지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "曇って",
      "hira": "くもって",
      "kr": "흐리고 / 흐려서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "曇っています",
      "hira": "くもっています",
      "kr": "흐리고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "曇ってから",
      "hira": "くもってから",
      "kr": "흐리고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -22288,7 +24941,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもってしまいました",
      "kr": "흐려 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -22296,7 +24950,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもってもいいです",
      "kr": "흐려도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -22304,7 +24959,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもってばかりいます",
      "kr": "흐리고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -22312,7 +24968,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもった",
      "kr": "흐렸다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -22320,7 +24977,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもったことがあります",
      "kr": "흐린 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -22328,7 +24986,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもったばかりです",
      "kr": "막 흐렸습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -22336,7 +24995,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもったり します",
      "kr": "흐리기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -22344,7 +25004,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもるかも しれません",
      "kr": "흐릴지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -22352,7 +25013,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもる まえに",
      "kr": "흐리기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -22360,7 +25022,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもらない",
      "kr": "흐리지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -22368,7 +25031,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもるそうです",
      "kr": "흐린다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -22376,10 +25040,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "くもりそうです",
      "kr": "흐릴 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 6
+   "since": 6,
+   "fromLesson": "h5"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -22396,84 +25062,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "踊ります",
      "hira": "おどります",
      "kr": "춤춥니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "踊りません",
      "hira": "おどりません",
      "kr": "춤추지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "踊りました",
      "hira": "おどりました",
      "kr": "춤췄습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "踊りませんでした",
      "hira": "おどりませんでした",
      "kr": "춤추지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "踊りたいです",
      "hira": "おどりたいです",
      "kr": "춤추고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "踊りに行きます",
      "hira": "おどりにいきます",
      "kr": "춤추러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "踊りましょう",
      "hira": "おどりましょう",
      "kr": "춤춥시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "踊りませんか",
      "hira": "おどりませんか",
      "kr": "춤추지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "踊って",
      "hira": "おどって",
      "kr": "춤추고 / 춤춰서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "踊っています",
      "hira": "おどっています",
      "kr": "춤추고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "踊ってください",
      "hira": "おどってください",
      "kr": "춤춰 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "踊ってから",
      "hira": "おどってから",
      "kr": "춤추고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -22481,7 +25159,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどってみます",
      "kr": "춤춰 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -22489,7 +25168,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどっておきます",
      "kr": "춤춰 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -22497,7 +25177,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどってしまいました",
      "kr": "춤춰 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -22505,7 +25186,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどってもいいです",
      "kr": "춤춰도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -22513,7 +25195,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどってはいけません",
      "kr": "춤춰서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -22521,7 +25204,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどってばかりいます",
      "kr": "춤추고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -22529,7 +25213,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどりたがっています",
      "kr": "춤추고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -22537,7 +25222,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどった",
      "kr": "춤췄다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -22545,7 +25231,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどったことがあります",
      "kr": "춤춘 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -22553,7 +25240,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどったほうがいいです",
      "kr": "춤추는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -22561,7 +25249,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどったばかりです",
      "kr": "막 춤췄습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -22569,7 +25258,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどったり します",
      "kr": "춤추기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -22577,7 +25267,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどるかも しれません",
      "kr": "춤출지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -22585,7 +25276,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどる まえに",
      "kr": "춤추기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -22593,7 +25285,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどれる",
      "kr": "춤출 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -22601,7 +25294,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどれます",
      "kr": "춤출 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -22609,7 +25303,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどれません",
      "kr": "춤출 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -22617,7 +25312,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどることが できます",
      "kr": "춤출 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -22625,7 +25321,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどらない",
      "kr": "춤추지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -22633,7 +25330,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどらないで ください",
      "kr": "춤추지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -22641,7 +25339,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどらない ほうが いいです",
      "kr": "춤추지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -22649,7 +25348,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどらなければ なりません",
      "kr": "춤춰야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -22657,7 +25357,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどらなくても いいです",
      "kr": "춤추지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -22665,7 +25366,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどらないで",
      "kr": "춤추지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -22673,7 +25375,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどろう",
      "kr": "춤추자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -22681,7 +25384,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどろうと おもいます",
      "kr": "춤추려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -22689,7 +25393,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどる つもりです",
      "kr": "춤출 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -22697,7 +25402,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどる よていです",
      "kr": "춤출 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -22705,7 +25411,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどるそうです",
      "kr": "춤춘다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -22713,10 +25420,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "おどりそうです",
      "kr": "춤출 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 6
+   "since": 6,
+   "fromLesson": "h5"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -22733,84 +25442,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "やります",
      "hira": "やります",
      "kr": "합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "やりません",
      "hira": "やりません",
      "kr": "하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "やりました",
      "hira": "やりました",
      "kr": "했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "やりませんでした",
      "hira": "やりませんでした",
      "kr": "하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "やりたいです",
      "hira": "やりたいです",
      "kr": "하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "やりに行きます",
      "hira": "やりにいきます",
      "kr": "하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "やりましょう",
      "hira": "やりましょう",
      "kr": "합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "やりませんか",
      "hira": "やりませんか",
      "kr": "하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "やって",
      "hira": "やって",
      "kr": "하고 / 해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "やっています",
      "hira": "やっています",
      "kr": "하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "やってください",
      "hira": "やってください",
      "kr": "해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "やってから",
      "hira": "やってから",
      "kr": "하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -22818,7 +25539,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やってみます",
      "kr": "해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -22826,7 +25548,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やっておきます",
      "kr": "해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -22834,7 +25557,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やってしまいました",
      "kr": "해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -22842,7 +25566,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やってもいいです",
      "kr": "해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -22850,7 +25575,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やってはいけません",
      "kr": "해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -22858,7 +25584,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やってばかりいます",
      "kr": "하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -22866,7 +25593,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やりたがっています",
      "kr": "하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -22874,7 +25602,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やった",
      "kr": "했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -22882,7 +25611,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やったことがあります",
      "kr": "한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -22890,7 +25620,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やったほうがいいです",
      "kr": "하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -22898,7 +25629,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やったばかりです",
      "kr": "막 했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -22906,7 +25638,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やったり します",
      "kr": "하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -22914,7 +25647,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やるかも しれません",
      "kr": "할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -22922,7 +25656,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やる まえに",
      "kr": "하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -22930,7 +25665,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やれる",
      "kr": "할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -22938,7 +25674,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やれます",
      "kr": "할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -22946,7 +25683,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やれません",
      "kr": "할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -22954,7 +25692,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やることが できます",
      "kr": "할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -22962,7 +25701,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やらない",
      "kr": "하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -22970,7 +25710,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やらないで ください",
      "kr": "하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -22978,7 +25719,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やらない ほうが いいです",
      "kr": "하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -22986,7 +25728,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やらなければ なりません",
      "kr": "해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -22994,7 +25737,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やらなくても いいです",
      "kr": "하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -23002,7 +25746,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やらないで",
      "kr": "하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -23010,7 +25755,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やろう",
      "kr": "하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -23018,7 +25764,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やろうと おもいます",
      "kr": "하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -23026,7 +25773,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やる つもりです",
      "kr": "할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -23034,7 +25782,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やる よていです",
      "kr": "할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -23042,7 +25791,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "やるそうです",
      "kr": "한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -23050,10 +25800,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "やりそうです",
      "kr": "할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 6
+   "since": 6,
+   "fromLesson": "h5"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -23070,84 +25822,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "使います",
      "hira": "つかいます",
      "kr": "사용합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "使いません",
      "hira": "つかいません",
      "kr": "사용하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "使いました",
      "hira": "つかいました",
      "kr": "사용했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "使いませんでした",
      "hira": "つかいませんでした",
      "kr": "사용하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "使いたいです",
      "hira": "つかいたいです",
      "kr": "사용하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "使いに行きます",
      "hira": "つかいにいきます",
      "kr": "사용하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "使いましょう",
      "hira": "つかいましょう",
      "kr": "사용합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "使いませんか",
      "hira": "つかいませんか",
      "kr": "사용하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "使って",
      "hira": "つかって",
      "kr": "사용하고 / 사용해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "使っています",
      "hira": "つかっています",
      "kr": "사용하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "使ってください",
      "hira": "つかってください",
      "kr": "사용해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "使ってから",
      "hira": "つかってから",
      "kr": "사용하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -23155,7 +25919,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかってみます",
      "kr": "사용해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -23163,7 +25928,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかっておきます",
      "kr": "사용해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -23171,7 +25937,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかってしまいました",
      "kr": "사용해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -23179,7 +25946,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかってもいいです",
      "kr": "사용해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -23187,7 +25955,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかってはいけません",
      "kr": "사용해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -23195,7 +25964,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかってばかりいます",
      "kr": "사용하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -23203,7 +25973,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかいたがっています",
      "kr": "사용하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -23211,7 +25982,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかった",
      "kr": "사용했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -23219,7 +25991,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかったことがあります",
      "kr": "사용한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -23227,7 +26000,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかったほうがいいです",
      "kr": "사용하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -23235,7 +26009,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかったばかりです",
      "kr": "막 사용했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -23243,7 +26018,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかったり します",
      "kr": "사용하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -23251,7 +26027,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかうかも しれません",
      "kr": "사용할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -23259,7 +26036,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかう まえに",
      "kr": "사용하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -23267,7 +26045,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかえる",
      "kr": "사용할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -23275,7 +26054,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかえます",
      "kr": "사용할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -23283,7 +26063,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかえません",
      "kr": "사용할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -23291,7 +26072,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかうことが できます",
      "kr": "사용할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -23299,7 +26081,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかわない",
      "kr": "사용하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -23307,7 +26090,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかわないで ください",
      "kr": "사용하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -23315,7 +26099,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかわない ほうが いいです",
      "kr": "사용하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -23323,7 +26108,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかわなければ なりません",
      "kr": "사용해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -23331,7 +26117,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかわなくても いいです",
      "kr": "사용하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -23339,7 +26126,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかわないで",
      "kr": "사용하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -23347,7 +26135,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかおう",
      "kr": "사용하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -23355,7 +26144,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかおうと おもいます",
      "kr": "사용하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -23363,7 +26153,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかう つもりです",
      "kr": "사용할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -23371,7 +26162,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかう よていです",
      "kr": "사용할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -23379,7 +26171,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかうそうです",
      "kr": "사용한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -23387,10 +26180,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "つかいそうです",
      "kr": "사용할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 8
+   "since": 8,
+   "fromLesson": "15"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -23407,84 +26202,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "言います",
      "hira": "いいます",
      "kr": "말합니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "言いません",
      "hira": "いいません",
      "kr": "말하지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "言いました",
      "hira": "いいました",
      "kr": "말했습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "言いませんでした",
      "hira": "いいませんでした",
      "kr": "말하지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "言いたいです",
      "hira": "いいたいです",
      "kr": "말하고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "言いに行きます",
      "hira": "いいにいきます",
      "kr": "말하러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "言いましょう",
      "hira": "いいましょう",
      "kr": "말합시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "言いませんか",
      "hira": "いいませんか",
      "kr": "말하지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "言って",
      "hira": "いって",
      "kr": "말하고 / 말해서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "言っています",
      "hira": "いっています",
      "kr": "말하고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "言ってください",
      "hira": "いってください",
      "kr": "말해 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "言ってから",
      "hira": "いってから",
      "kr": "말하고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -23492,7 +26299,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いってみます",
      "kr": "말해 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -23500,7 +26308,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いっておきます",
      "kr": "말해 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -23508,7 +26317,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いってしまいました",
      "kr": "말해 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -23516,7 +26326,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いってもいいです",
      "kr": "말해도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -23524,7 +26335,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いってはいけません",
      "kr": "말해서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -23532,7 +26344,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いってばかりいます",
      "kr": "말하고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -23540,7 +26353,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いいたがっています",
      "kr": "말하고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -23548,7 +26362,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いった",
      "kr": "말했다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -23556,7 +26371,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いったことがあります",
      "kr": "말한 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -23564,7 +26380,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いったほうがいいです",
      "kr": "말하는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -23572,7 +26389,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いったばかりです",
      "kr": "막 말했습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -23580,7 +26398,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いったり します",
      "kr": "말하기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -23588,7 +26407,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いうかも しれません",
      "kr": "말할지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -23596,7 +26416,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いう まえに",
      "kr": "말하기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -23604,7 +26425,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いえる",
      "kr": "말할 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -23612,7 +26434,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いえます",
      "kr": "말할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -23620,7 +26443,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いえません",
      "kr": "말할 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -23628,7 +26452,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いうことが できます",
      "kr": "말할 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -23636,7 +26461,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いわない",
      "kr": "말하지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -23644,7 +26470,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いわないで ください",
      "kr": "말하지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -23652,7 +26479,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いわない ほうが いいです",
      "kr": "말하지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -23660,7 +26488,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いわなければ なりません",
      "kr": "말해야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -23668,7 +26497,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いわなくても いいです",
      "kr": "말하지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -23676,7 +26506,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いわないで",
      "kr": "말하지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -23684,7 +26515,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いおう",
      "kr": "말하자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -23692,7 +26524,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いおうと おもいます",
      "kr": "말하려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -23700,7 +26533,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いう つもりです",
      "kr": "말할 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -23708,7 +26542,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いう よていです",
      "kr": "말할 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -23716,7 +26551,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いうそうです",
      "kr": "말한다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -23724,10 +26560,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "いいそうです",
      "kr": "말할 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 8
+   "since": 8,
+   "fromLesson": "h6"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -23744,84 +26582,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "歌います",
      "hira": "うたいます",
      "kr": "부릅니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "歌いません",
      "hira": "うたいません",
      "kr": "부르지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "歌いました",
      "hira": "うたいました",
      "kr": "불렀습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "歌いませんでした",
      "hira": "うたいませんでした",
      "kr": "부르지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "歌いたいです",
      "hira": "うたいたいです",
      "kr": "부르고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "歌いに行きます",
      "hira": "うたいにいきます",
      "kr": "부르러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "歌いましょう",
      "hira": "うたいましょう",
      "kr": "부릅시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "歌いませんか",
      "hira": "うたいませんか",
      "kr": "부르지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "歌って",
      "hira": "うたって",
      "kr": "부르고 / 불러서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "歌っています",
      "hira": "うたっています",
      "kr": "부르고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "歌ってください",
      "hira": "うたってください",
      "kr": "불러 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "歌ってから",
      "hira": "うたってから",
      "kr": "부르고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -23829,7 +26679,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたってみます",
      "kr": "불러 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -23837,7 +26688,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたっておきます",
      "kr": "불러 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -23845,7 +26697,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたってしまいました",
      "kr": "불러 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -23853,7 +26706,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたってもいいです",
      "kr": "불러도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -23861,7 +26715,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたってはいけません",
      "kr": "불러서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -23869,7 +26724,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたってばかりいます",
      "kr": "부르고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -23877,7 +26733,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたいたがっています",
      "kr": "부르고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -23885,7 +26742,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたった",
      "kr": "불렀다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -23893,7 +26751,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたったことがあります",
      "kr": "부른 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -23901,7 +26760,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたったほうがいいです",
      "kr": "부르는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -23909,7 +26769,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたったばかりです",
      "kr": "막 불렀습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -23917,7 +26778,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたったり します",
      "kr": "부르기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -23925,7 +26787,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたうかも しれません",
      "kr": "부를지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -23933,7 +26796,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたう まえに",
      "kr": "부르기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -23941,7 +26805,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたえる",
      "kr": "부를 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -23949,7 +26814,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたえます",
      "kr": "부를 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -23957,7 +26823,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたえません",
      "kr": "부를 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -23965,7 +26832,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたうことが できます",
      "kr": "부를 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -23973,7 +26841,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたわない",
      "kr": "부르지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -23981,7 +26850,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたわないで ください",
      "kr": "부르지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -23989,7 +26859,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたわない ほうが いいです",
      "kr": "부르지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -23997,7 +26868,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたわなければ なりません",
      "kr": "불러야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -24005,7 +26877,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたわなくても いいです",
      "kr": "부르지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -24013,7 +26886,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたわないで",
      "kr": "부르지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -24021,7 +26895,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたおう",
      "kr": "부르자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -24029,7 +26904,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたおうと おもいます",
      "kr": "부르려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -24037,7 +26913,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたう つもりです",
      "kr": "부를 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -24045,7 +26922,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたう よていです",
      "kr": "부를 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -24053,7 +26931,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたうそうです",
      "kr": "부른다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -24061,10 +26940,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "うたいそうです",
      "kr": "부를 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 8
+   "since": 8,
+   "fromLesson": "h6"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -24081,84 +26962,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "吸います",
      "hira": "すいます",
      "kr": "피웁니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "吸いません",
      "hira": "すいません",
      "kr": "피우지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "吸いました",
      "hira": "すいました",
      "kr": "피웠습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "吸いませんでした",
      "hira": "すいませんでした",
      "kr": "피우지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "吸いたいです",
      "hira": "すいたいです",
      "kr": "피우고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "吸いに行きます",
      "hira": "すいにいきます",
      "kr": "피우러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "吸いましょう",
      "hira": "すいましょう",
      "kr": "피웁시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "吸いませんか",
      "hira": "すいませんか",
      "kr": "피우지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "吸って",
      "hira": "すって",
      "kr": "피우고 / 피워서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "吸っています",
      "hira": "すっています",
      "kr": "피우고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "吸ってください",
      "hira": "すってください",
      "kr": "피워 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "吸ってから",
      "hira": "すってから",
      "kr": "피우고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -24166,7 +27059,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すってみます",
      "kr": "피워 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -24174,7 +27068,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すっておきます",
      "kr": "피워 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -24182,7 +27077,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すってしまいました",
      "kr": "피워 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -24190,7 +27086,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すってもいいです",
      "kr": "피워도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -24198,7 +27095,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すってはいけません",
      "kr": "피워서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -24206,7 +27104,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すってばかりいます",
      "kr": "피우고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -24214,7 +27113,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すいたがっています",
      "kr": "피우고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -24222,7 +27122,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すった",
      "kr": "피웠다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -24230,7 +27131,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すったことがあります",
      "kr": "피운 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -24238,7 +27140,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すったほうがいいです",
      "kr": "피우는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -24246,7 +27149,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すったばかりです",
      "kr": "막 피웠습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -24254,7 +27158,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すったり します",
      "kr": "피우기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -24262,7 +27167,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すうかも しれません",
      "kr": "피울지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -24270,7 +27176,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すう まえに",
      "kr": "피우기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -24278,7 +27185,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すえる",
      "kr": "피울 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -24286,7 +27194,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すえます",
      "kr": "피울 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -24294,7 +27203,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すえません",
      "kr": "피울 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -24302,7 +27212,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すうことが できます",
      "kr": "피울 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -24310,7 +27221,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわない",
      "kr": "피우지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -24318,7 +27230,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわないで ください",
      "kr": "피우지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -24326,7 +27239,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわない ほうが いいです",
      "kr": "피우지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -24334,7 +27248,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわなければ なりません",
      "kr": "피워야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -24342,7 +27257,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわなくても いいです",
      "kr": "피우지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -24350,7 +27266,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すわないで",
      "kr": "피우지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -24358,7 +27275,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すおう",
      "kr": "피우자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -24366,7 +27284,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すおうと おもいます",
      "kr": "피우려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -24374,7 +27293,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すう つもりです",
      "kr": "피울 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -24382,7 +27302,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すう よていです",
      "kr": "피울 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -24390,7 +27311,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "すうそうです",
      "kr": "피운다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -24398,10 +27320,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "すいそうです",
      "kr": "피울 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h7"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -24418,84 +27342,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "払います",
      "hira": "はらいます",
      "kr": "냅니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "払いません",
      "hira": "はらいません",
      "kr": "내지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "払いました",
      "hira": "はらいました",
      "kr": "냈습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "払いませんでした",
      "hira": "はらいませんでした",
      "kr": "내지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "払いたいです",
      "hira": "はらいたいです",
      "kr": "내고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "払いに行きます",
      "hira": "はらいにいきます",
      "kr": "내러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "払いましょう",
      "hira": "はらいましょう",
      "kr": "냅시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "払いませんか",
      "hira": "はらいませんか",
      "kr": "내지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "払って",
      "hira": "はらって",
      "kr": "내고 / 내서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "払っています",
      "hira": "はらっています",
      "kr": "내고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "払ってください",
      "hira": "はらってください",
      "kr": "내 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "払ってから",
      "hira": "はらってから",
      "kr": "내고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -24503,7 +27439,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらってみます",
      "kr": "내 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -24511,7 +27448,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらっておきます",
      "kr": "내 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -24519,7 +27457,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらってしまいました",
      "kr": "내 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -24527,7 +27466,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらってもいいです",
      "kr": "내도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -24535,7 +27475,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらってはいけません",
      "kr": "내서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -24543,7 +27484,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらってばかりいます",
      "kr": "내고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -24551,7 +27493,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらいたがっています",
      "kr": "내고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -24559,7 +27502,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらった",
      "kr": "냈다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -24567,7 +27511,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらったことがあります",
      "kr": "낸 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -24575,7 +27520,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらったほうがいいです",
      "kr": "내는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -24583,7 +27529,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらったばかりです",
      "kr": "막 냈습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -24591,7 +27538,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらったり します",
      "kr": "내기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -24599,7 +27547,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらうかも しれません",
      "kr": "낼지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -24607,7 +27556,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらう まえに",
      "kr": "내기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -24615,7 +27565,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらえる",
      "kr": "낼 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -24623,7 +27574,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらえます",
      "kr": "낼 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -24631,7 +27583,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらえません",
      "kr": "낼 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -24639,7 +27592,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらうことが できます",
      "kr": "낼 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -24647,7 +27601,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらわない",
      "kr": "내지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -24655,7 +27610,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらわないで ください",
      "kr": "내지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -24663,7 +27619,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらわない ほうが いいです",
      "kr": "내지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -24671,7 +27628,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらわなければ なりません",
      "kr": "내야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -24679,7 +27637,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらわなくても いいです",
      "kr": "내지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -24687,7 +27646,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらわないで",
      "kr": "내지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -24695,7 +27655,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらおう",
      "kr": "내자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -24703,7 +27664,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらおうと おもいます",
      "kr": "내려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -24711,7 +27673,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらう つもりです",
      "kr": "낼 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -24719,7 +27682,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらう よていです",
      "kr": "낼 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -24727,7 +27691,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらうそうです",
      "kr": "낸다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -24735,10 +27700,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "はらいそうです",
      "kr": "낼 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h7"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -24755,84 +27722,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "触ります",
      "hira": "さわります",
      "kr": "손댑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "触りません",
      "hira": "さわりません",
      "kr": "손대지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "触りました",
      "hira": "さわりました",
      "kr": "손댔습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "触りませんでした",
      "hira": "さわりませんでした",
      "kr": "손대지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "触りたいです",
      "hira": "さわりたいです",
      "kr": "손대고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "触りに行きます",
      "hira": "さわりにいきます",
      "kr": "손대러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "触りましょう",
      "hira": "さわりましょう",
      "kr": "손댑시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "触りませんか",
      "hira": "さわりませんか",
      "kr": "손대지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "触って",
      "hira": "さわって",
      "kr": "손대고 / 손대서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "触っています",
      "hira": "さわっています",
      "kr": "손대고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "触ってください",
      "hira": "さわってください",
      "kr": "손대 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "触ってから",
      "hira": "さわってから",
      "kr": "손대고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -24840,7 +27819,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわってみます",
      "kr": "손대 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -24848,7 +27828,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわっておきます",
      "kr": "손대 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -24856,7 +27837,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわってしまいました",
      "kr": "손대 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -24864,7 +27846,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわってもいいです",
      "kr": "손대도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -24872,7 +27855,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわってはいけません",
      "kr": "손대서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -24880,7 +27864,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわってばかりいます",
      "kr": "손대고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -24888,7 +27873,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわりたがっています",
      "kr": "손대고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -24896,7 +27882,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわった",
      "kr": "손댔다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -24904,7 +27891,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわったことがあります",
      "kr": "손댄 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -24912,7 +27900,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわったほうがいいです",
      "kr": "손대는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -24920,7 +27909,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわったばかりです",
      "kr": "막 손댔습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -24928,7 +27918,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわったり します",
      "kr": "손대기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -24936,7 +27927,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわるかも しれません",
      "kr": "손댈지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -24944,7 +27936,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわる まえに",
      "kr": "손대기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -24952,7 +27945,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわれる",
      "kr": "손댈 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -24960,7 +27954,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわれます",
      "kr": "손댈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -24968,7 +27963,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわれません",
      "kr": "손댈 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -24976,7 +27972,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわることが できます",
      "kr": "손댈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -24984,7 +27981,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわらない",
      "kr": "손대지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -24992,7 +27990,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわらないで ください",
      "kr": "손대지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -25000,7 +27999,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわらない ほうが いいです",
      "kr": "손대지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -25008,7 +28008,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわらなければ なりません",
      "kr": "손대야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -25016,7 +28017,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわらなくても いいです",
      "kr": "손대지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -25024,7 +28026,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわらないで",
      "kr": "손대지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -25032,7 +28035,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわろう",
      "kr": "손대자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -25040,7 +28044,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわろうと おもいます",
      "kr": "손대려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -25048,7 +28053,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわる つもりです",
      "kr": "손댈 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -25056,7 +28062,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわる よていです",
      "kr": "손댈 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -25064,7 +28071,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわるそうです",
      "kr": "손댄다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -25072,10 +28080,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "さわりそうです",
      "kr": "손댈 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h7"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -25092,84 +28102,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "急ぎます",
      "hira": "いそぎます",
      "kr": "서두릅니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "急ぎません",
      "hira": "いそぎません",
      "kr": "서두르지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "急ぎました",
      "hira": "いそぎました",
      "kr": "서둘렀습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "急ぎませんでした",
      "hira": "いそぎませんでした",
      "kr": "서두르지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "急ぎたいです",
      "hira": "いそぎたいです",
      "kr": "서두르고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "急ぎに行きます",
      "hira": "いそぎにいきます",
      "kr": "서두르러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "急ぎましょう",
      "hira": "いそぎましょう",
      "kr": "서두릅시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "急ぎませんか",
      "hira": "いそぎませんか",
      "kr": "서두르지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "急いで",
      "hira": "いそいで",
      "kr": "서두르고 / 서둘러서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "急いでいます",
      "hira": "いそいでいます",
      "kr": "서두르고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "急いでください",
      "hira": "いそいでください",
      "kr": "서둘러 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "急いでから",
      "hira": "いそいでから",
      "kr": "서두르고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -25177,7 +28199,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいでみます",
      "kr": "서둘러 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -25185,7 +28208,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいでおきます",
      "kr": "서둘러 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -25193,7 +28217,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいでしまいました",
      "kr": "서둘러 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -25201,7 +28226,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいでもいいです",
      "kr": "서둘러도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -25209,7 +28235,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいではいけません",
      "kr": "서둘러서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -25217,7 +28244,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいでばかりいます",
      "kr": "서두르고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -25225,7 +28253,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそぎたがっています",
      "kr": "서두르고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -25233,7 +28262,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいだ",
      "kr": "서둘렀다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -25241,7 +28271,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいだことがあります",
      "kr": "서두른 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -25249,7 +28280,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいだほうがいいです",
      "kr": "서두르는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -25257,7 +28289,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいだばかりです",
      "kr": "막 서둘렀습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -25265,7 +28298,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそいだり します",
      "kr": "서두르기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -25273,7 +28307,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそぐかも しれません",
      "kr": "서두를지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -25281,7 +28316,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそぐ まえに",
      "kr": "서두르기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -25289,7 +28325,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそげる",
      "kr": "서두를 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -25297,7 +28334,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそげます",
      "kr": "서두를 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -25305,7 +28343,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそげません",
      "kr": "서두를 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -25313,7 +28352,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそぐことが できます",
      "kr": "서두를 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -25321,7 +28361,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそがない",
      "kr": "서두르지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -25329,7 +28370,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそがないで ください",
      "kr": "서두르지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -25337,7 +28379,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそがない ほうが いいです",
      "kr": "서두르지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -25345,7 +28388,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそがなければ なりません",
      "kr": "서둘러야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -25353,7 +28397,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそがなくても いいです",
      "kr": "서두르지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -25361,7 +28406,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそがないで",
      "kr": "서두르지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -25369,7 +28415,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそごう",
      "kr": "서두르자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -25377,7 +28424,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそごうと おもいます",
      "kr": "서두르려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -25385,7 +28433,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそぐ つもりです",
      "kr": "서두를 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -25393,7 +28442,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそぐ よていです",
      "kr": "서두를 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -25401,7 +28451,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそぐそうです",
      "kr": "서두른다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -25409,10 +28460,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "いそぎそうです",
      "kr": "서두를 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h7"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -25429,84 +28482,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "登ります",
      "hira": "のぼります",
      "kr": "오릅니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "登りません",
      "hira": "のぼりません",
      "kr": "오르지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "登りました",
      "hira": "のぼりました",
      "kr": "올랐습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "登りませんでした",
      "hira": "のぼりませんでした",
      "kr": "오르지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "登りたいです",
      "hira": "のぼりたいです",
      "kr": "오르고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "登りに行きます",
      "hira": "のぼりにいきます",
      "kr": "오르러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "登りましょう",
      "hira": "のぼりましょう",
      "kr": "오릅시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "登りませんか",
      "hira": "のぼりませんか",
      "kr": "오르지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "登って",
      "hira": "のぼって",
      "kr": "오르고 / 올라서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "登っています",
      "hira": "のぼっています",
      "kr": "오르고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "登ってください",
      "hira": "のぼってください",
      "kr": "올라 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "登ってから",
      "hira": "のぼってから",
      "kr": "오르고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -25514,7 +28579,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼってみます",
      "kr": "올라 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -25522,7 +28588,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼっておきます",
      "kr": "올라 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -25530,7 +28597,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼってしまいました",
      "kr": "올라 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -25538,7 +28606,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼってもいいです",
      "kr": "올라도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -25546,7 +28615,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼってはいけません",
      "kr": "올라서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -25554,7 +28624,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼってばかりいます",
      "kr": "오르고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -25562,7 +28633,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼりたがっています",
      "kr": "오르고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -25570,7 +28642,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼった",
      "kr": "올랐다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -25578,7 +28651,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼったことがあります",
      "kr": "오른 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -25586,7 +28660,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼったほうがいいです",
      "kr": "오르는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -25594,7 +28669,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼったばかりです",
      "kr": "막 올랐습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -25602,7 +28678,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼったり します",
      "kr": "오르기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -25610,7 +28687,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼるかも しれません",
      "kr": "오를지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -25618,7 +28696,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼる まえに",
      "kr": "오르기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -25626,7 +28705,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼれる",
      "kr": "오를 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -25634,7 +28714,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼれます",
      "kr": "오를 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -25642,7 +28723,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼれません",
      "kr": "오를 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -25650,7 +28732,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼることが できます",
      "kr": "오를 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -25658,7 +28741,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼらない",
      "kr": "오르지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -25666,7 +28750,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼらないで ください",
      "kr": "오르지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -25674,7 +28759,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼらない ほうが いいです",
      "kr": "오르지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -25682,7 +28768,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼらなければ なりません",
      "kr": "올라야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -25690,7 +28777,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼらなくても いいです",
      "kr": "오르지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -25698,7 +28786,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼらないで",
      "kr": "오르지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -25706,7 +28795,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼろう",
      "kr": "오르자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -25714,7 +28804,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼろうと おもいます",
      "kr": "오르려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -25722,7 +28813,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼる つもりです",
      "kr": "오를 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -25730,7 +28822,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼる よていです",
      "kr": "오를 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -25738,7 +28831,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼるそうです",
      "kr": "오른다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -25746,10 +28840,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "のぼりそうです",
      "kr": "오를 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h8"
   },
   {
    "cat": "1그룹 (5단 동사)",
@@ -25766,84 +28862,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "混みます",
      "hira": "こみます",
      "kr": "붐빕니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "混みません",
      "hira": "こみません",
      "kr": "붐비지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "混みました",
      "hira": "こみました",
      "kr": "붐볐습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "混みませんでした",
      "hira": "こみませんでした",
      "kr": "붐비지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "混みたいです",
      "hira": "こみたいです",
      "kr": "붐비고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "混みに行きます",
      "hira": "こみにいきます",
      "kr": "붐비러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "混みましょう",
      "hira": "こみましょう",
      "kr": "붐빕시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "混みませんか",
      "hira": "こみませんか",
      "kr": "붐비지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "混んで",
      "hira": "こんで",
      "kr": "붐비고 / 붐벼서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "混んでいます",
      "hira": "こんでいます",
      "kr": "붐비고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "混んでください",
      "hira": "こんでください",
      "kr": "붐벼 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "混んでから",
      "hira": "こんでから",
      "kr": "붐비고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -25851,7 +28959,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんでみます",
      "kr": "붐벼 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -25859,7 +28968,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんでおきます",
      "kr": "붐벼 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -25867,7 +28977,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんでしまいました",
      "kr": "붐벼 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -25875,7 +28986,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんでもいいです",
      "kr": "붐벼도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -25883,7 +28995,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんではいけません",
      "kr": "붐벼서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -25891,7 +29004,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんでばかりいます",
      "kr": "붐비고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -25899,7 +29013,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こみたがっています",
      "kr": "붐비고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -25907,7 +29022,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんだ",
      "kr": "붐볐다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -25915,7 +29031,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんだことがあります",
      "kr": "붐빈 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -25923,7 +29040,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんだほうがいいです",
      "kr": "붐비는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -25931,7 +29049,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんだばかりです",
      "kr": "막 붐볐습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -25939,7 +29058,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こんだり します",
      "kr": "붐비기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -25947,7 +29067,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こむかも しれません",
      "kr": "붐빌지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -25955,7 +29076,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こむ まえに",
      "kr": "붐비기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -25963,7 +29085,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こめる",
      "kr": "붐빌 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -25971,7 +29094,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こめます",
      "kr": "붐빌 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -25979,7 +29103,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こめません",
      "kr": "붐빌 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -25987,7 +29112,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こむことが できます",
      "kr": "붐빌 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -25995,7 +29121,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こまない",
      "kr": "붐비지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -26003,7 +29130,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こまないで ください",
      "kr": "붐비지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -26011,7 +29139,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こまない ほうが いいです",
      "kr": "붐비지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -26019,7 +29148,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こまなければ なりません",
      "kr": "붐벼야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -26027,7 +29157,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こまなくても いいです",
      "kr": "붐비지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -26035,7 +29166,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こまないで",
      "kr": "붐비지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -26043,7 +29175,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こもう",
      "kr": "붐비자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -26051,7 +29184,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こもうと おもいます",
      "kr": "붐비려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -26059,7 +29193,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こむ つもりです",
      "kr": "붐빌 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -26067,7 +29202,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こむ よていです",
      "kr": "붐빌 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -26075,7 +29211,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "こむそうです",
      "kr": "붐빈다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -26083,10 +29220,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "こみそうです",
      "kr": "붐빌 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h8"
   },
   {
    "cat": "예외 1그룹 (필수 암기)",
@@ -26102,70 +29241,80 @@ window.LESSONS_DB["verb"] = {
      "ja": "帰ります",
      "hira": "かえります",
      "kr": "돌아갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "帰りません",
      "hira": "かえりません",
      "kr": "돌아가지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "帰りました",
      "hira": "かえりました",
      "kr": "돌아갔습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "帰りませんでした",
      "hira": "かえりませんでした",
      "kr": "돌아가지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "帰りたいです",
      "hira": "かえりたいです",
      "kr": "돌아가고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "帰りましょう",
      "hira": "かえりましょう",
      "kr": "돌아갑시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "帰って",
      "hira": "かえって",
      "kr": "돌아가고 / 돌아가서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "帰っています",
      "hira": "かえっています",
      "kr": "돌아가고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "帰ってください",
      "hira": "かえってください",
      "kr": "돌아가 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "帰ってから",
      "hira": "かえってから",
      "kr": "돌아가고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -26173,7 +29322,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえってみます",
      "kr": "돌아가 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -26181,7 +29331,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえっておきます",
      "kr": "돌아가 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -26189,7 +29340,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえってしまいました",
      "kr": "돌아가 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -26197,7 +29349,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえってもいいです",
      "kr": "돌아가도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -26205,7 +29358,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえってはいけません",
      "kr": "돌아가서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -26213,7 +29367,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえってばかりいます",
      "kr": "돌아가고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -26221,7 +29376,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえりたがっています",
      "kr": "돌아가고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -26229,7 +29385,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえった",
      "kr": "돌아갔다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -26237,7 +29394,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえったことがあります",
      "kr": "돌아간 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -26245,7 +29403,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえったほうがいいです",
      "kr": "돌아가는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -26253,7 +29412,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえったばかりです",
      "kr": "막 돌아갔습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -26261,7 +29421,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえったり します",
      "kr": "돌아가기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -26269,7 +29430,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえるかも しれません",
      "kr": "돌아갈지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -26277,7 +29439,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえる まえに",
      "kr": "돌아가기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -26285,7 +29448,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえれる",
      "kr": "돌아갈 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -26293,7 +29457,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえれます",
      "kr": "돌아갈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -26301,7 +29466,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえれません",
      "kr": "돌아갈 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -26309,7 +29475,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえることが できます",
      "kr": "돌아갈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -26317,7 +29484,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえらない",
      "kr": "돌아가지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -26325,7 +29493,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえらないで ください",
      "kr": "돌아가지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -26333,7 +29502,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえらない ほうが いいです",
      "kr": "돌아가지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -26341,7 +29511,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえらなければ なりません",
      "kr": "돌아가야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -26349,7 +29520,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえらなくても いいです",
      "kr": "돌아가지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -26357,7 +29529,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえらないで",
      "kr": "돌아가지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -26365,7 +29538,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえろう",
      "kr": "돌아가자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -26373,7 +29547,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえろうと おもいます",
      "kr": "돌아가려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -26381,7 +29556,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえる つもりです",
      "kr": "돌아갈 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -26389,7 +29565,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえる よていです",
      "kr": "돌아갈 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -26397,7 +29574,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえるそうです",
      "kr": "돌아간다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -26405,9 +29583,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "かえりそうです",
      "kr": "돌아갈 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "예외 1그룹 (필수 암기)",
@@ -26423,56 +29603,64 @@ window.LESSONS_DB["verb"] = {
      "ja": "知ります",
      "hira": "しります",
      "kr": "압니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "知りません",
      "hira": "しりません",
      "kr": "모릅니다 (알지 못합니다)",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "知りました",
      "hira": "しりました",
      "kr": "알았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "知りませんでした",
      "hira": "しりませんでした",
      "kr": "몰랐습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "知りたいです",
      "hira": "しりたいです",
      "kr": "알고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "知って",
      "hira": "しって",
      "kr": "알고 / 알아서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "知っています",
      "hira": "しっています",
      "kr": "알고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "知ってから",
      "hira": "しってから",
      "kr": "알고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -26480,7 +29668,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しってみます",
      "kr": "알아 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -26488,7 +29677,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しっておきます",
      "kr": "알아 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -26496,7 +29686,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しってしまいました",
      "kr": "알아 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -26504,7 +29695,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しってもいいです",
      "kr": "알아도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -26512,7 +29704,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しってはいけません",
      "kr": "알아서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -26520,7 +29713,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しりたがっています",
      "kr": "알고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -26528,7 +29722,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しった",
      "kr": "알았다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -26536,7 +29731,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しったことがあります",
      "kr": "안 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -26544,7 +29740,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しったほうがいいです",
      "kr": "아는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -26552,7 +29749,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しったばかりです",
      "kr": "막 알았습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -26560,7 +29758,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しったり します",
      "kr": "알기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -26568,7 +29767,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しるかも しれません",
      "kr": "알지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -26576,7 +29776,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しる まえに",
      "kr": "알기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -26584,7 +29785,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しらない",
      "kr": "알지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -26592,7 +29794,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しらない ほうが いいです",
      "kr": "알지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -26600,7 +29803,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しらなければ なりません",
      "kr": "알아야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -26608,7 +29812,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しらなくても いいです",
      "kr": "알지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -26616,7 +29821,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "しらないで",
      "kr": "알지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -26624,9 +29830,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "しるそうです",
      "kr": "안다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "예외 1그룹 (필수 암기)",
@@ -26642,70 +29850,80 @@ window.LESSONS_DB["verb"] = {
      "ja": "入ります",
      "hira": "はいります",
      "kr": "들어갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "入りません",
      "hira": "はいりません",
      "kr": "들어가지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "入りました",
      "hira": "はいりました",
      "kr": "들어갔습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "入りませんでした",
      "hira": "はいりませんでした",
      "kr": "들어가지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "入りたいです",
      "hira": "はいりたいです",
      "kr": "들어가고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "入りましょう",
      "hira": "はいりましょう",
      "kr": "들어갑시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "入って",
      "hira": "はいって",
      "kr": "들어가고 / 들어가서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "入っています",
      "hira": "はいっています",
      "kr": "들어가 있습니다 (결과 상태)",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "入ってください",
      "hira": "はいってください",
      "kr": "들어가 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "入ってから",
      "hira": "はいってから",
      "kr": "들어가고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -26713,7 +29931,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいってみます",
      "kr": "들어가 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -26721,7 +29940,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいっておきます",
      "kr": "들어가 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -26729,7 +29949,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいってしまいました",
      "kr": "들어가 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -26737,7 +29958,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいってもいいです",
      "kr": "들어가도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -26745,7 +29967,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいってはいけません",
      "kr": "들어가서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -26753,7 +29976,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいってばかりいます",
      "kr": "들어가고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -26761,7 +29985,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいりたがっています",
      "kr": "들어가고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -26769,7 +29994,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいった",
      "kr": "들어갔다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -26777,7 +30003,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいったことがあります",
      "kr": "들어간 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -26785,7 +30012,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいったほうがいいです",
      "kr": "들어가는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -26793,7 +30021,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいったばかりです",
      "kr": "막 들어갔습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -26801,7 +30030,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいったり します",
      "kr": "들어가기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -26809,7 +30039,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいるかも しれません",
      "kr": "들어갈지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -26817,7 +30048,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいる まえに",
      "kr": "들어가기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -26825,7 +30057,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいれる",
      "kr": "들어갈 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -26833,7 +30066,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいれます",
      "kr": "들어갈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -26841,7 +30075,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいれません",
      "kr": "들어갈 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -26849,7 +30084,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいることが できます",
      "kr": "들어갈 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -26857,7 +30093,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいらない",
      "kr": "들어가지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -26865,7 +30102,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいらないで ください",
      "kr": "들어가지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -26873,7 +30111,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいらない ほうが いいです",
      "kr": "들어가지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -26881,7 +30120,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいらなければ なりません",
      "kr": "들어가야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -26889,7 +30129,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいらなくても いいです",
      "kr": "들어가지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -26897,7 +30138,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいらないで",
      "kr": "들어가지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -26905,7 +30147,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいろう",
      "kr": "들어가자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -26913,7 +30156,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいろうと おもいます",
      "kr": "들어가려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -26921,7 +30165,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいる つもりです",
      "kr": "들어갈 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -26929,7 +30174,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいる よていです",
      "kr": "들어갈 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -26937,7 +30183,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいるそうです",
      "kr": "들어간다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -26945,9 +30192,11 @@ window.LESSONS_DB["verb"] = {
      "hira": "はいりそうです",
      "kr": "들어갈 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
-   ]
+   ],
+   "fromLesson": "12"
   },
   {
    "cat": "예외 1그룹 (필수 암기)",
@@ -26964,84 +30213,96 @@ window.LESSONS_DB["verb"] = {
      "ja": "走ります",
      "hira": "はしります",
      "kr": "달립니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "현재 부정 (~ません)",
      "ja": "走りません",
      "hira": "はしりません",
      "kr": "달리지 않습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 긍정 (~ました)",
      "ja": "走りました",
      "hira": "はしりました",
      "kr": "달렸습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "과거 부정 (~ませんでした)",
      "ja": "走りませんでした",
      "hira": "はしりませんでした",
      "kr": "달리지 않았습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "희망 (~たいです)",
      "ja": "走りたいです",
      "hira": "はしりたいです",
      "kr": "달리고 싶습니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "목적 (~に行きます)",
      "ja": "走りに行きます",
      "hira": "はしりにいきます",
      "kr": "달리러 갑니다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "청유 (~ましょう)",
      "ja": "走りましょう",
      "hira": "はしりましょう",
      "kr": "달립시다",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "권유 (~ませんか)",
      "ja": "走りませんか",
      "hira": "はしりませんか",
      "kr": "달리지 않을래요?",
-     "fam": "ます형"
+     "fam": "ます형",
+     "fromLesson": "12"
     },
     {
      "label": "て형 (~て: ~하고/~해서)",
      "ja": "走って",
      "hira": "はしって",
      "kr": "달리고 / 달려서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "진행 (~ています)",
      "ja": "走っています",
      "hira": "はしっています",
      "kr": "달리고 있습니다",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "요청 (~てください)",
      "ja": "走ってください",
      "hira": "はしってください",
      "kr": "달려 주세요",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "순서 (~てから)",
      "ja": "走ってから",
      "hira": "はしってから",
      "kr": "달리고 나서",
-     "fam": "て형"
+     "fam": "て형",
+     "fromLesson": "h1"
     },
     {
      "label": "~てみます (~해 봅니다)",
@@ -27049,7 +30310,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしってみます",
      "kr": "달려 봅니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~ておきます (~해 둡니다)",
@@ -27057,7 +30319,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしっておきます",
      "kr": "달려 둡니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てしまいました (~해 버렸습니다)",
@@ -27065,7 +30328,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしってしまいました",
      "kr": "달려 버렸습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てもいいです (~해도 됩니다)",
@@ -27073,7 +30337,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしってもいいです",
      "kr": "달려도 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てはいけません (~하면 안 됩니다)",
@@ -27081,7 +30346,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしってはいけません",
      "kr": "달려서는 안 됩니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~てばかりいます (~하고만 있습니다)",
@@ -27089,7 +30355,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしってばかりいます",
      "kr": "달리고만 있습니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
@@ -27097,7 +30364,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしりたがっています",
      "kr": "달리고 싶어 합니다",
      "since": 4,
-     "fam": "て형Ⅱ"
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
     },
     {
      "label": "た형 (보통형 과거: ~했다)",
@@ -27105,7 +30373,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしった",
      "kr": "달렸다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たことがあります (~한 적이 있습니다)",
@@ -27113,7 +30382,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしったことがあります",
      "kr": "달린 적이 있습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~た方がいいです (~하는 편이 좋습니다)",
@@ -27121,7 +30391,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしったほうがいいです",
      "kr": "달리는 편이 좋습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たばかりです (막 ~했습니다)",
@@ -27129,7 +30400,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしったばかりです",
      "kr": "막 달렸습니다",
      "fam": "た형",
-     "since": 5
+     "since": 5,
+     "fromLesson": "h4"
     },
     {
      "label": "~たり します (~하기도 하고 ~하기도 합니다)",
@@ -27137,7 +30409,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしったり します",
      "kr": "달리기도 합니다",
      "fam": "た형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~かもしれません (~할지도 모릅니다)",
@@ -27145,7 +30418,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしるかも しれません",
      "kr": "달릴지도 모릅니다",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "~前に (~하기 전에)",
@@ -27153,7 +30427,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしる まえに",
      "kr": "달리기 전에",
      "fam": "기본형",
-     "since": 6
+     "since": 6,
+     "fromLesson": "h5"
     },
     {
      "label": "가능형 (~할 수 있다)",
@@ -27161,7 +30436,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしれる",
      "kr": "달릴 수 있다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 정중 (~られます / ~えます)",
@@ -27169,7 +30445,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしれます",
      "kr": "달릴 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "가능 부정 (~られません / ~えません)",
@@ -27177,7 +30454,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしれません",
      "kr": "달릴 수 없습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "~ことが できます (= 가능형)",
@@ -27185,7 +30463,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしることが できます",
      "kr": "달릴 수 있습니다",
      "fam": "가능형",
-     "since": 8
+     "since": 8,
+     "fromLesson": "h6"
     },
     {
      "label": "ない형 (~ない: ~하지 않다)",
@@ -27193,7 +30472,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしらない",
      "kr": "달리지 않다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで ください (~하지 마세요)",
@@ -27201,7 +30481,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしらないで ください",
      "kr": "달리지 마세요",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
@@ -27209,7 +30490,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしらない ほうが いいです",
      "kr": "달리지 않는 편이 좋습니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なければ なりません (~해야 합니다)",
@@ -27217,7 +30499,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしらなければ なりません",
      "kr": "달려야 합니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~なくても いいです (~하지 않아도 됩니다)",
@@ -27225,7 +30508,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしらなくても いいです",
      "kr": "달리지 않아도 됩니다",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "~ないで (~하지 않고)",
@@ -27233,7 +30517,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしらないで",
      "kr": "달리지 않고",
      "fam": "ない형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h7"
     },
     {
      "label": "의지형 (~(よ)う: ~하자)",
@@ -27241,7 +30526,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしろう",
      "kr": "달리자",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~(よ)うと 思います (~하려고 합니다)",
@@ -27249,7 +30535,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしろうと おもいます",
      "kr": "달리려고 합니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~つもりです (~할 생각입니다)",
@@ -27257,7 +30544,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしる つもりです",
      "kr": "달릴 생각입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "~予定です (~할 예정입니다)",
@@ -27265,7 +30553,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしる よていです",
      "kr": "달릴 예정입니다",
      "fam": "의지형",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "전문 ~そうです (~한다고 합니다)",
@@ -27273,7 +30562,8 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしるそうです",
      "kr": "달린다고 합니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     },
     {
      "label": "추측 ~そうです (~할 것 같습니다)",
@@ -27281,10 +30571,12 @@ window.LESSONS_DB["verb"] = {
      "hira": "はしりそうです",
      "kr": "달릴 것 같습니다",
      "fam": "そうだ",
-     "since": 9
+     "since": 9,
+     "fromLesson": "h8"
     }
    ],
-   "since": 9
+   "since": 9,
+   "fromLesson": "h7"
   }
  ],
  "updatedIn": 9

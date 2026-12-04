@@ -1187,6 +1187,52 @@
     let currentConjCat = 'all';
     // 활용형 묶음 필터 (ます형 / て형 / て형Ⅱ / た형 …): 표·4지선다·타이핑 모두 이 묶음만 출제
     let currentConjFam = 'all';
+
+    // --- 배운 범위 (동사 특강): 항목·활용형의 fromLesson 이 고른 단원 이하인 것만 보여 준다 ---
+    const LESSON_ORDER = [...Array.from({ length: 15 }, (_, i) => String(i + 1)), ...Array.from({ length: 8 }, (_, i) => `h${i + 1}`)];
+    const lessonRank = k => { const i = LESSON_ORDER.indexOf(String(k)); return i < 0 ? 999 : i; };
+    let currentConjRange = 'all';
+    let pendingConjRange = null; // 단원 → 특강 연결로 들어올 때 그 단원으로 범위를 맞춘다
+    function hasRange(d = APP_DATA) { return (d.conjugationItems || []).some(it => it.fromLesson); }
+    function storedConjRange() {
+      try { const v = localStorage.getItem('daisuki_verb_range'); if (v === 'all' || LESSON_ORDER.includes(v)) return v; } catch (e) {}
+      return 'all';
+    }
+    function inRange(x) { return currentConjRange === 'all' || !x.fromLesson || lessonRank(x.fromLesson) <= lessonRank(currentConjRange); }
+    // 활용 연습에서 쓰는 항목 목록 (범위 밖 항목·활용형 제외)
+    function conjItems() {
+      const items = APP_DATA.conjugationItems || [];
+      if (currentConjRange === 'all' || !hasRange()) return items;
+      return items.filter(inRange).map(it => ({ ...it, forms: (it.forms || []).filter(inRange) })).filter(it => it.forms.length);
+    }
+    function renderConjRange() {
+      const box = document.getElementById('conjRangeBox');
+      if (!box) return;
+      if (!hasRange()) { box.className = 'hidden'; box.innerHTML = ''; return; }
+      const items = APP_DATA.conjugationItems || [];
+      const steps = LESSON_ORDER.filter(k => lessonRank(k) >= lessonRank('12') && LESSONS_DB[k]);
+      box.className = 'flex flex-wrap items-center gap-2 p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200';
+      box.innerHTML = '<span class="text-xs font-extrabold text-emerald-800">📚 배운 범위:</span>';
+      const sel = document.createElement('select');
+      sel.id = 'conjRangeSelect';
+      sel.className = 'px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-emerald-300 text-emerald-900';
+      const count = k => items.filter(it => !it.fromLesson || lessonRank(it.fromLesson) <= lessonRank(k)).length;
+      sel.innerHTML = `<option value="all">전체 (동사 ${items.length}개 · 모든 활용형)</option>` +
+        steps.map(k => `<option value="${k}">${lessonLabel(LESSONS_DB[k], k)}까지 배운 것 (동사 ${count(k)}개)</option>`).join('');
+      sel.value = currentConjRange;
+      sel.onchange = () => setConjRange(sel.value);
+      box.appendChild(sel);
+      const hint = document.createElement('span');
+      hint.className = 'text-[11px] text-emerald-700';
+      hint.textContent = '고른 단원까지 나온 동사와 활용형만 표·퀴즈·타이핑에 나옵니다.';
+      box.appendChild(hint);
+    }
+    function setConjRange(k) {
+      currentConjRange = k;
+      try { localStorage.setItem('daisuki_verb_range', k); } catch (e) {}
+      renderConjRange();
+      setConjFam(currentConjFam);
+    }
     const FAM_ORDER = ['ます형', 'て형', 'て형Ⅱ', 'た형', '기본형', '가능형', 'ない형', '의지형', 'そうだ'];
     function famOf(f) { return f.fam || '기본'; }
     function formsInFam(item) {
@@ -1196,7 +1242,8 @@
       const box = document.getElementById('conjFamFilters');
       if (!box) return;
       const counts = {};
-      (APP_DATA.conjugationItems || []).forEach(it => (it.forms || []).forEach(f => { counts[famOf(f)] = (counts[famOf(f)] || 0) + 1; }));
+      conjItems().forEach(it => (it.forms || []).forEach(f => { counts[famOf(f)] = (counts[famOf(f)] || 0) + 1; }));
+      if (currentConjFam !== 'all' && !counts[currentConjFam]) currentConjFam = 'all'; // 범위를 줄여 그 활용형이 없어지면 전체로
       const fams = Object.keys(counts).filter(k => k !== '기본')
         .sort((a, b) => (FAM_ORDER.indexOf(a) + 1 || 99) - (FAM_ORDER.indexOf(b) + 1 || 99));
       if (fams.length < 2) { box.classList.add('hidden'); box.innerHTML = ''; currentConjFam = 'all'; return; }
@@ -1228,6 +1275,7 @@
     // 단원 ↔ 특강 연결 상자 (활용 탭 · 문법 탭 위). 단원: data 의 practiceLinks, 특강: 연결로 들어왔으면 돌아가기
     function goPractice(key, fam) {
       const from = currentLesson;
+      if (lessonRank(from) >= lessonRank('12') && lessonRank(from) < 999) pendingConjRange = String(from);
       const pane = document.querySelector('.tab-pane:not(.hidden)');
       practiceReturnTab = pane ? pane.id : 'tab-conjugation';
       openLesson(key, 'tab-conjugation', fam || null);
@@ -1270,7 +1318,7 @@
     let conjWriteIdx = 0;
 
     function buildConjugationPool() {
-      const items = APP_DATA.conjugationItems || [];
+      const items = conjItems();
       const pool = [];
       items.forEach(item => {
         formsInFam(item).forEach(f => {
@@ -1301,6 +1349,10 @@
       }
       currentConjCat = 'all';
       currentConjFam = 'all';
+      currentConjRange = hasRange() ? (pendingConjRange || storedConjRange()) : 'all';
+      if (pendingConjRange && hasRange()) { try { localStorage.setItem('daisuki_verb_range', pendingConjRange); } catch (e) {} }
+      pendingConjRange = null;
+      renderConjRange();
       renderConjFamFilters();
       renderConjugationTable();
       conjQuizPool = buildConjugationPool().sort(() => Math.random() - 0.5);
@@ -1311,7 +1363,7 @@
     }
 
     function renderConjugationTable() {
-      const items = APP_DATA.conjugationItems || [];
+      const items = conjItems();
       const filterBox = document.getElementById('conjCatFilters');
       const grid = document.getElementById('conjItemsGrid');
       if (!filterBox || !grid) return;
