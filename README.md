@@ -36,7 +36,7 @@ python -I tools/serve.py
 | 경로 | 내용 |
 | --- | --- |
 | `index.html` | 화면 마크업 (포털, 학습 탭). 데이터 `<script>` 줄(DATA SCRIPTS 표시 사이)은 스크립트가 만듦 |
-| `js/app.js` | 앱 로직 (퀴즈, 타이핑, 모의고사, 녹음 과제, 포털 카드 등) |
+| `js/*.js` | 앱 로직 — 기능별 10개 파일 (아래 "앱 코드 파일") |
 | `data/manifest.js` | 단원 키 → 단문 음성 파일 (스크립트가 만듦) |
 | `data/lessons_index.js` | 단원·특강 목록 요약 — 제목·카드·문장/단어 개수·데이터 파일 경로 (스크립트가 만듦). 처음 화면은 이것만 불러옴 |
 | `data/changelog.js` | 업데이트 기록 (NEW·UPDATE 표시 기준, `tools/source/changelog.js`를 복사) |
@@ -91,6 +91,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 | `[practice]` | 단원의 "특강에서 더 연습하기" 연결(`practiceLinks`)이 있는 특강과 활용형 묶음을 가리키는지 |
 | `[range]` | 동사 특강의 배운 단원 표시(`fromLesson`)가 실제 단원 키인지 |
 | `[registry]` | `tools/registry.py` 목록과 실제 데이터 파일·키·음성 목록·특강 카드가 맞는지 |
+| `[script]` | `js/`의 모든 파일을 `index.html`이 한 번씩 불러오는지, `portal.js`가 마지막인지 |
 | `[version]` | 데이터의 `since`·`updatedIn` 번호가 `changelog.js`에 있는 업데이트 번호인지 |
 | `[source]` | `data/`의 업데이트 기록·조수사·위치 명사 특강이 `tools/source/`와 같은지 (다르면 `data/`를 직접 고쳤거나 생성을 안 한 것) |
 
@@ -102,6 +103,25 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 | `tools/split_silence.py` | WAV에서 무음 구간을 찾아 문장별 `시작 끝` 초 출력 |
 | `tools/wav2mp3.js` | WAV → MP3 변환 (Node + `lamejs@1.2.1`, 사용법은 파일 첫 줄) |
 | `tools/extract.py` | 예전 단일 HTML을 지금 구조로 나눌 때 한 번 쓴 스크립트 (보관용) |
+
+## 앱 코드 파일
+
+`index.html`이 아래 순서대로 불러옵니다. 파일은 나뉘어 있지만 **하나의 프로그램**이라 서로의 함수·변수를 그대로 씁니다 (import 없음).
+
+| 순서 | 파일 | 내용 |
+| --- | --- | --- |
+| 1 | `js/core.js` | 단원 데이터 불러오기(`ensureLesson`), 공통 상태, 학습자(이름), 진도·점수 기록 |
+| 2 | `js/audio.js` | 단문 음성 파일 재생, 일본어 TTS, 후리가나 표시 |
+| 3 | `js/lesson.js` | 단원 열기(`openLesson`), 과별 주소(`#h8`), 포털로 돌아가기 |
+| 4 | `js/sentences.js` | 단문 탭 1~4단계 |
+| 5 | `js/homework.js` | 숙제 탭 (쓰기 프린트, 10문장 녹음·합치기) |
+| 6 | `js/conjugation.js` | 활용 탭 (활용표·퀴즈·타이핑, 배운 범위, 단원↔특강 연결) |
+| 7 | `js/words.js` | 단어 탭 (단어장·퀴즈) |
+| 8 | `js/mock.js` | 모의고사 탭 |
+| 9 | `js/events.js` | 버튼·입력 연결 (페이지를 다 읽은 뒤 실행) |
+| 10 | `js/portal.js` | 포털 카드·카테고리·바로가기 줄·업데이트 표시 — **반드시 마지막** (불러오자마자 화면을 그리므로 앞 파일의 함수가 모두 있어야 함) |
+
+> 규칙: `portal.js` 말고는 파일을 불러올 때 바로 실행되는 코드를 두지 않습니다 (함수·변수 선언만). 다른 파일의 함수를 즉시 부르면 그 파일이 아직 안 읽혔을 수 있습니다. 새 파일을 만들면 `index.html`에 `portal.js`보다 앞에 넣고 `validate.py`로 확인합니다.
 
 ## 업데이트 기록과 NEW 표시
 

@@ -84,6 +84,18 @@ for k, v in index.items():
     if str(d['id']) != k or v.get('sentenceCount') != len(d['sentences']) or v.get('wordCount') != len(d['words'])             or v.get('card') != d.get('card') or v.get('since') != d.get('since') or v.get('updatedIn') != d.get('updatedIn'):
         problems.append(f'[link] lessons_index "{k}" differs from {v.get("file")} — build_content.py 를 다시 실행')
 
+# 앱 코드: js/ 의 모든 파일을 index.html 이 한 번씩 불러오는지, portal.js 가 마지막인지 (불러오자마자 화면을 그리므로)
+js_tags = re.findall(r'<script src="(js/[^"]+\.js)"', html)
+for f in sorted((ROOT / 'js').glob('*.js')):
+    rel = f.relative_to(ROOT).as_posix()
+    if js_tags.count(rel) != 1:
+        problems.append(f'[script] {rel} is loaded {js_tags.count(rel)} times in index.html (must be once)')
+for rel in js_tags:
+    if not (ROOT / rel).is_file():
+        problems.append(f'[script] index.html loads missing file {rel}')
+if js_tags and js_tags[-1] != 'js/portal.js':
+    problems.append('[script] js/portal.js must be the last js file in index.html')
+
 # 2) 음성: manifest.js 의 파일이 있는지, 단문 음성 구간이 있는 단원은 manifest 에 있는지, 읽어봅시다 음성 파일이 있는지
 manifest_text = (ROOT / 'data' / 'manifest.js').read_text(encoding='utf-8')
 manifest = dict(re.findall(r'"([^"]+)"\s*:\s*"([^"]+)"', manifest_text))

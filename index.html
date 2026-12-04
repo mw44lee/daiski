@@ -138,12 +138,12 @@
       </div>
     </div>
 
-    <!-- 업데이트 알림 (data/changelog.js, js/app.js renderUpdateBanner) -->
+    <!-- 업데이트 알림 (data/changelog.js, js/portal.js renderUpdateBanner) -->
     <div id="updateBanner" class="hidden"></div>
-    <!-- 삼성 인터넷 안내 (js/app.js renderBrowserNotice) -->
+    <!-- 삼성 인터넷 안내 (js/portal.js renderBrowserNotice) -->
     <div id="browserNotice" class="hidden"></div>
 
-    <!-- 최상단 카테고리 (js/app.js renderPortalCategories): 누르면 아래에서 해당 섹션만 보임 -->
+    <!-- 최상단 카테고리 (js/portal.js renderPortalCategories): 누르면 아래에서 해당 섹션만 보임 -->
     <div id="categoryTiles" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
 
     <!-- 다이스키 (상): data/lessons/s*.js 로 카드 자동 생성 -->
@@ -178,7 +178,7 @@
         </div>
       </div>
 
-      <!-- 특강 카드: js/app.js renderSpecialCards 가 데이터(tools/registry.py)로 만든다 -->
+      <!-- 특강 카드: js/portal.js renderSpecialCards 가 데이터(tools/registry.py)로 만든다 -->
       <div id="specialCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </div>
 
@@ -237,7 +237,7 @@
         </div>
       </div>
 
-      <!-- 바로가기 줄: 상 · 하 · 특강 (js/app.js renderQuickSwitcher) -->
+      <!-- 바로가기 줄: 상 · 하 · 특강 (js/portal.js renderQuickSwitcher) -->
       <div id="quickSwitcher" class="max-w-5xl mx-auto px-4 py-1.5 flex items-center gap-1 overflow-x-auto border-t border-slate-100 bg-slate-50/70 text-xs no-scrollbar">
       </div>
 
@@ -288,10 +288,10 @@
           </div>
         </div>
 
-        <!-- 활용형 묶음 필터 (js/app.js renderConjFamFilters): 표·퀴즈·타이핑 공통 -->
-        <!-- 단원 ↔ 특강 연결 (js/app.js renderPracticeLinks) -->
+        <!-- 활용형 묶음 필터 (js/conjugation.js renderConjFamFilters): 표·퀴즈·타이핑 공통 -->
+        <!-- 단원 ↔ 특강 연결 (js/conjugation.js renderPracticeLinks) -->
         <div class="practice-links hidden"></div>
-        <!-- 동사 특강: 배운 범위 (js/app.js renderConjRange) -->
+        <!-- 동사 특강: 배운 범위 (js/conjugation.js renderConjRange) -->
         <div id="conjRangeBox" class="hidden"></div>
         <div id="conjFamFilters" class="hidden flex flex-wrap items-center gap-1.5 p-3 rounded-2xl bg-amber-50/60 border border-amber-200"></div>
 
@@ -1083,7 +1083,17 @@
   <script src="data/furigana.js"></script>
   <script src="data/lessons_index.js"></script>
   <!-- /DATA SCRIPTS -->
-  <script src="js/app.js"></script>
+  <!-- 앱 코드: 이 순서대로 불러온다 (portal.js 가 마지막 — 불러오자마자 포털을 그린다) -->
+  <script src="js/core.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/lesson.js"></script>
+  <script src="js/sentences.js"></script>
+  <script src="js/homework.js"></script>
+  <script src="js/conjugation.js"></script>
+  <script src="js/words.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/events.js"></script>
+  <script src="js/portal.js"></script>
 
 </body>
 </html>
