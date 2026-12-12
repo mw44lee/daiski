@@ -21,5 +21,7 @@ window.AUDIO_SOURCES = {
   "h5": "audio/h05.mp3",
   "h6": "audio/h06.mp3",
   "h7": "audio/h07.mp3",
-  "h8": "audio/h08.mp3"
+  "h8": "audio/h08.mp3",
+  "h9": "audio/h09.mp3",
+  "h10": "audio/h10.mp3"
 };

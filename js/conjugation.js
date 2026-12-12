@@ -53,7 +53,7 @@
       renderConjRange();
       setConjFam(currentConjFam);
     }
-    const FAM_ORDER = ['ます형', 'て형', 'て형Ⅱ', 'た형', '기본형', '가능형', 'ない형', '의지형', 'そうだ'];
+    const FAM_ORDER = ['ます형', 'て형', 'て형Ⅱ', 'た형', '기본형', '가능형', 'ない형', '의지형', 'そうだ', 'ようだ·らしい', '가정형'];
     function famOf(f) { return f.fam || '기본'; }
     function formsInFam(item) {
       return (item.forms || []).filter(f => currentConjFam === 'all' || famOf(f) === currentConjFam);

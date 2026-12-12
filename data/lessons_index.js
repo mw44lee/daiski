@@ -767,18 +767,100 @@ window.LESSONS_DB = {
   "wordCount": 65,
   "hasAudio": true
  },
+ "h9": {
+  "id": "h9",
+  "label": "9(하)",
+  "book": "하",
+  "lessonNo": 9,
+  "since": 10,
+  "title": "제9과 ようだ · みたいだ (비유 · 추측) & らしい (추측 · ~답다) 마스터",
+  "badge": "ようだ · みたいだ · らしい",
+  "theme": "from-violet-500 to-purple-600",
+  "accent": "violet",
+  "subtitle": "비유·추측 ようだ (명사+のようだ / な형용사+なようだ) • 회화체 みたいだ • 전문·추측 らしい • 명사+らしい (~답다)",
+  "sample": "まるで 人形の ようです。でも、性格は 男の子みたいです。",
+  "card": {
+   "summary": "마치 인형 같습니다. 그러나 성격은 남자아이 같습니다.",
+   "points": [
+    "まるで 人形のようです (비유) · 降るようです (추측)",
+    "회화체 ~みたいです (の·だ 탈락)",
+    "有名らしいです (추측) · 男らしくて (~답다)"
+   ]
+  },
+  "practiceLinks": [
+   {
+    "key": "verb",
+    "fam": "ようだ·らしい"
+   },
+   {
+    "key": "iadj"
+   },
+   {
+    "key": "naadj"
+   },
+   {
+    "key": "noun"
+   }
+  ],
+  "stub": true,
+  "file": "data/lessons/h09.js",
+  "sentenceCount": 36,
+  "wordCount": 56,
+  "hasAudio": true
+ },
+ "h10": {
+  "id": "h10",
+  "label": "10(하)",
+  "book": "하",
+  "lessonNo": 10,
+  "since": 10,
+  "title": "제10과 가정형 (と · ば · たら · なら) & ~ば ~ほど · 見える 마스터",
+  "badge": "가정형 (と·ば·たら·なら)",
+  "theme": "from-sky-500 to-blue-600",
+  "accent": "sky",
+  "subtitle": "가정형 ば (~ければ / ~ならば / e단+ば / れば) • 4대 조건 [と·ば·たら·なら] 구분 • ~ば ~ほど (~할수록) • 見える (보이다)",
+  "sample": "この 道を まっすぐ 行くと 交差点に 出ます。",
+  "card": {
+   "summary": "이 길을 곧장 가면 사거리가 나옵니다.",
+   "points": [
+    "가정형 ば (読めば · 高ければ · よければ)",
+    "4대 조건: と(법칙·길안내) · ば · たら · なら",
+    "~ば ~ほど (~할수록) · 見える (보이다)"
+   ]
+  },
+  "practiceLinks": [
+   {
+    "key": "verb",
+    "fam": "가정형"
+   },
+   {
+    "key": "iadj"
+   },
+   {
+    "key": "naadj"
+   },
+   {
+    "key": "noun"
+   }
+  ],
+  "stub": true,
+  "file": "data/lessons/h10.js",
+  "sentenceCount": 36,
+  "wordCount": 62,
+  "hasAudio": true
+ },
  "verb": {
   "id": "verb",
   "isSpecial": true,
   "icon": "⚡",
   "shortLabel": "동사 활용",
-  "title": "일본어 동사 활용 (1·2·3그룹 구분 & ます형·て형·て형Ⅱ·た형·たり형·가능형·ない형·의지형 응용) 마스터",
-  "badge": "동사 그룹 & ます형·て형 활용",
+  "title": "일본어 동사 활용 (1·2·3그룹 & ます·て·た·가능·ない·의지·ようだ·가정형) 마스터",
+  "badge": "동사 그룹 & 전 활용형 마스터",
   "theme": "from-amber-500 to-orange-600",
   "accent": "amber",
-  "subtitle": "3그룹 • 2그룹 • 1그룹 구분 · ます형 8형태 + て형(~て/~ています/~てください/~てから) + て형Ⅱ(~てみる/~ておく/~てしまう/~てもいい/~てはいけない/~てばかり) + ~たがる + た형(~た/~たことがある/~た方がいい/~たばかり/~たり) + 기본형(~かもしれない/~前に) + 가능형(~える/~られる/来られる/できる) + ない형(~ないで ください/~なければ/~なくても) + 의지형(~(よ)うと 思う/つもり/予定) + そうだ(전문/추측)",
-  "sample": "待つ ➔ 待ちます / 待って / 待っています / 待ってください / 待ってから",
-  "updatedIn": 9,
+  "subtitle": "3그룹 • 2그룹 • 1그룹 구분 · ます형 + て형/て형Ⅱ + た형/たり형 + 가능형 + ない형 + 의지형 + そうだ + ようだ·みたいだ·らしい + 가정형(と·ば·たら·なら)",
+  "sample": "待つ ➔ 待ちます / 待って / 待った / 待てる / 待たない / 待とう / 待てば",
+  "updatedIn": 10,
   "card": {
    "badge": "ます형 8대 + て형 4대 응용",
    "title": "일본어 동사 활용 익히기",
@@ -793,8 +875,8 @@ window.LESSONS_DB = {
   },
   "stub": true,
   "file": "data/special/verb.js",
-  "sentenceCount": 71,
-  "wordCount": 122,
+  "sentenceCount": 83,
+  "wordCount": 140,
   "hasAudio": false
  },
  "iadj": {
@@ -806,9 +888,9 @@ window.LESSONS_DB = {
   "badge": "い형용사 어휘 & 활용",
   "theme": "from-sky-500 to-blue-600",
   "accent": "sky",
-  "subtitle": "반의어 • 계절·날씨 • 감정·색깔 어휘 및 명사수식・부정・과거・변화・て형(~くて)・~くても・3인칭 감정(~がる)",
+  "subtitle": "반의어 • 계절·날씨 • 감정·색깔 어휘 및 명사수식・부정・과거・변화・て형(~くて)・そうだ・ようだ/らしい・가정형(~ければ/~かったら)",
   "sample": "高い ➔ 高いです / 高くないです / 高かったです / 高くなります (⚠️ いい ➔ よくない / よかった)",
-  "updatedIn": 9,
+  "updatedIn": 10,
   "card": {
    "badge": "이형용사 43선 & 6대 활용",
    "title": "い형용사 (이형용사) 익히기",
@@ -823,7 +905,7 @@ window.LESSONS_DB = {
   "stub": true,
   "file": "data/special/iadj.js",
   "sentenceCount": 20,
-  "wordCount": 53,
+  "wordCount": 55,
   "hasAudio": false
  },
  "naadj": {
@@ -837,7 +919,7 @@ window.LESSONS_DB = {
   "accent": "pink",
   "subtitle": "상태·성품 • 취향·능력(好き/上手/得意) 어휘 및 ~な 명사수식 • ~ではありません • ~になります • て형(~で) • ~でも",
   "sample": "静かだ ➔ 静かな 町 / 静かです / 静かではありません / 有名になります (⚠️ 綺麗だ・嫌いだ 주의!)",
-  "updatedIn": 9,
+  "updatedIn": 10,
   "card": {
    "badge": "나형용사 24선 & 명사수식",
    "title": "な형용사 (나형용사) 익히기",
@@ -858,7 +940,7 @@ window.LESSONS_DB = {
  "noun": {
   "id": "noun",
   "isSpecial": true,
-  "updatedIn": 9,
+  "updatedIn": 10,
   "icon": "🏷️",
   "shortLabel": "명사 활용",
   "title": "일본어 명사 활용 (です형 4가지 & て형 で・상태변화) 마스터",

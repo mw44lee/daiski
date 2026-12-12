@@ -5,12 +5,12 @@ window.LESSONS_DB["verb"] = {
  "isSpecial": true,
  "icon": "⚡",
  "shortLabel": "동사 활용",
- "title": "일본어 동사 활용 (1·2·3그룹 구분 & ます형·て형·て형Ⅱ·た형·たり형·가능형·ない형·의지형 응용) 마스터",
- "badge": "동사 그룹 & ます형·て형 활용",
+ "title": "일본어 동사 활용 (1·2·3그룹 & ます·て·た·가능·ない·의지·ようだ·가정형) 마스터",
+ "badge": "동사 그룹 & 전 활용형 마스터",
  "theme": "from-amber-500 to-orange-600",
  "accent": "amber",
- "subtitle": "3그룹 • 2그룹 • 1그룹 구분 · ます형 8형태 + て형(~て/~ています/~てください/~てから) + て형Ⅱ(~てみる/~ておく/~てしまう/~てもいい/~てはいけない/~てばかり) + ~たがる + た형(~た/~たことがある/~た方がいい/~たばかり/~たり) + 기본형(~かもしれない/~前に) + 가능형(~える/~られる/来られる/できる) + ない형(~ないで ください/~なければ/~なくても) + 의지형(~(よ)うと 思う/つもり/予定) + そうだ(전문/추측)",
- "sample": "待つ ➔ 待ちます / 待って / 待っています / 待ってください / 待ってから",
+ "subtitle": "3그룹 • 2그룹 • 1그룹 구분 · ます형 + て형/て형Ⅱ + た형/たり형 + 가능형 + ない형 + 의지형 + そうだ + ようだ·みたいだ·らしい + 가정형(と·ば·たら·なら)",
+ "sample": "待つ ➔ 待ちます / 待って / 待った / 待てる / 待たない / 待とう / 待てば",
  "words": [
   {
    "kr": "하다 (→ します)",
@@ -743,6 +743,114 @@ window.LESSONS_DB["verb"] = {
    "hira": "ます형 + そうです",
    "kanji": "ます형 + そうです",
    "category": "そうだ (하 8과)"
+  },
+  {
+   "kr": "계속하다 (→ 続けます / 続けて)",
+   "hira": "つづける",
+   "kanji": "続ける",
+   "category": "2그룹 (1단 동사)"
+  },
+  {
+   "kr": "졸업하다 (→ 卒業します / 卒業して)",
+   "hira": "そつぎょうする",
+   "kanji": "卒業する",
+   "category": "3그룹 (불규칙)"
+  },
+  {
+   "kr": "유학하다 (→ 留学します / 留学して)",
+   "hira": "りゅうがくする",
+   "kanji": "留学する",
+   "category": "3그룹 (불규칙)"
+  },
+  {
+   "kr": "돌다, 꺾다 (→ 曲がります / 曲がって)",
+   "hira": "まがる",
+   "kanji": "曲がる",
+   "category": "1그룹 (5단 동사)"
+  },
+  {
+   "kr": "더하다 (→ 足します / 足して)",
+   "hira": "たす",
+   "kanji": "足す",
+   "category": "1그룹 (5단 동사)"
+  },
+  {
+   "kr": "(버튼을) 누르다 (→ 押します / 押して)",
+   "hira": "おす",
+   "kanji": "押す",
+   "category": "1그룹 (5단 동사)"
+  },
+  {
+   "kr": "(시간·돈이) 걸리다 (→ かかります / かかって)",
+   "hira": "かかる",
+   "kanji": "-",
+   "category": "1그룹 (5단 동사)"
+  },
+  {
+   "kr": "빌리다 (→ 借ります / 借りて)",
+   "hira": "かりる",
+   "kanji": "借りる",
+   "category": "2그룹 (1단 동사)"
+  },
+  {
+   "kr": "지나다, 지나치다 (→ 過ぎます / 過ぎて)",
+   "hira": "すぎる",
+   "kanji": "過ぎる",
+   "category": "2그룹 (1단 동사)"
+  },
+  {
+   "kr": "보이다 (→ 見えます / 見えて)",
+   "hira": "みえる",
+   "kanji": "見える",
+   "category": "2그룹 (1단 동사)"
+  },
+  {
+   "kr": "연락하다 (→ 連絡します / 連絡して)",
+   "hira": "れんらくする",
+   "kanji": "連絡する",
+   "category": "3그룹 (불규칙)"
+  },
+  {
+   "kr": "~하는 것 같습니다 (주관 추측)",
+   "hira": "기본체 + ようです",
+   "kanji": "기본체 + ようです",
+   "category": "ようだ·らしい (하 9과)"
+  },
+  {
+   "kr": "~하는 것 같습니다 (회화)",
+   "hira": "기본체 + みたいです",
+   "kanji": "기본체 + みたいです",
+   "category": "ようだ·らしい (하 9과)"
+  },
+  {
+   "kr": "~한다고 합니다 (전문·추측)",
+   "hira": "기본체 + らしいです",
+   "kanji": "기본체 + らしいです",
+   "category": "ようだ·らしい (하 9과)"
+  },
+  {
+   "kr": "가정형 (~하면)",
+   "hira": "u단➔e단+ば / る➔れば",
+   "kanji": "u단➔e단+ば / る➔れば",
+   "category": "가정형 (하 10과)"
+  },
+  {
+   "kr": "~하면 (당연한 결과·길 안내)",
+   "hira": "기본형 + と",
+   "kanji": "기본형 + と",
+   "category": "가정형 (하 10과)"
+  },
+  {
+   "kr": "~한다면 (가정·조건)",
+   "hira": "た형 + ら",
+   "kanji": "た형 + ら",
+   "category": "가정형 (하 10과)"
+  },
+  {
+   "kr": "~하면 ~할수록",
+   "hira": "～ば ～ほど",
+   "kanji": "～ば ～ほど",
+   "category": "가정형 (하 10과)"
   }
  ],
  "sentences": [
@@ -1492,6 +1600,138 @@ window.LESSONS_DB["verb"] = {
    "blankWord": "行こうと 思います",
    "blankQ": "私は 週末、友達と 済州島へ 遊びに [ 빈칸: 가려고 합니다 ]。",
    "since": 9
+  },
+  {
+   "id": 72,
+   "part": 2,
+   "kr": "내일은 눈이 올 것 같습니다.",
+   "ja": "明日は 雪が 降るようです。（＝降るみたいです）",
+   "hira": "あしたは ゆきが ふるようです。（＝ふるみたいです）",
+   "grammar": "동사 기본체 + ようです / みたいです (주관적 추측)",
+   "blankWord": "降るようです",
+   "blankQ": "明日は 雪が [ 빈칸: 올 것 같습니다 ]。（＝降るみたいです）",
+   "since": 10
+  },
+  {
+   "id": 73,
+   "part": 2,
+   "kr": "사토 씨는 그다지 공부하지 않는 것 같습니다.",
+   "ja": "佐藤さんは あまり 勉強しないようです。（＝勉強しないみたいです）",
+   "hira": "さとうさんは あまり べんきょうしないようです。（＝べんきょうしないみたいです）",
+   "grammar": "ない형 + ようです / みたいです (부정 추측)",
+   "blankWord": "勉強しないようです",
+   "blankQ": "佐藤さんは あまり [ 빈칸: 공부하지 않는 것 같습니다 ]。（＝勉強しないみたいです）",
+   "since": 10
+  },
+  {
+   "id": 74,
+   "part": 2,
+   "kr": "아무래도 감기에 걸린 것 같습니다.",
+   "ja": "どうも 風邪を 引いたみたいです。（＝引いたようです）",
+   "hira": "どうも かぜを ひいたみたいです。（＝ひいたようです）",
+   "grammar": "どうも (아무래도) + た형 + みたいです",
+   "blankWord": "引いたみたいです",
+   "blankQ": "どうも 風邪を [ 빈칸: 걸린 것 같습니다 ]。（＝引いたようです）",
+   "since": 10
+  },
+  {
+   "id": 75,
+   "part": 2,
+   "kr": "김 씨는 논문을 씁니다. 쓴다고 합니다.",
+   "ja": "キムさんは 論文を 書きます。書くらしいです。",
+   "hira": "きむさんは ろんぶんを かきます。かくらしいです。",
+   "grammar": "동사 기본형 + らしいです (추측·전문)",
+   "blankWord": "書くらしいです",
+   "blankQ": "キムさんは 論文を 書きます。[ 빈칸: 쓴다고 합니다 ]。",
+   "since": 10
+  },
+  {
+   "id": 76,
+   "part": 2,
+   "kr": "사고가 난 것 같습니다.",
+   "ja": "事故が あったようです。",
+   "hira": "じこが あったようです。",
+   "grammar": "事故が ある (사고가 나다) ➔ あったようです",
+   "blankWord": "あったようです",
+   "blankQ": "事故が [ 빈칸: 난 것 같습니다 ]。",
+   "since": 10
+  },
+  {
+   "id": 77,
+   "part": 2,
+   "kr": "1년 이상 계속하고 있다는 것 같아요.",
+   "ja": "一年以上 ずっと 続けて いるらしいですよ。",
+   "hira": "いちねんいじょう ずっと つづけて いるらしいですよ。",
+   "grammar": "続ける (계속하다) + ているらしいですよ",
+   "blankWord": "続けて いるらしいですよ",
+   "blankQ": "一年以上 ずっと [ 빈칸: 계속하고 있다는 것 같아요 ]。",
+   "since": 10
+  },
+  {
+   "id": 78,
+   "part": 2,
+   "kr": "이 길을 곧장 가면 사거리가 나옵니다.",
+   "ja": "この 道を まっすぐ 行くと 交差点に 出ます。",
+   "hira": "この みちを まっすぐ いくと こうさてんに でます。",
+   "grammar": "동사 기본형 + と (길 안내 · 당연한 결과)",
+   "blankWord": "行くと",
+   "blankQ": "この 道を まっすぐ [ 빈칸: 가면 ] 交差点に 出ます。",
+   "since": 10
+  },
+  {
+   "id": 79,
+   "part": 2,
+   "kr": "그곳을 왼쪽으로 돌면 공원이 보입니다.",
+   "ja": "そこを 左に 曲がると 公園が 見えます。",
+   "hira": "そこを ひだりに まがると こうえんが みえます。",
+   "grammar": "左に 曲がる (왼쪽으로 돌다) + と / 公園が 見えます (보입니다)",
+   "blankWord": "曲がると",
+   "blankQ": "そこを 左に [ 빈칸: 돌면 ] 公園が 見えます。",
+   "since": 10
+  },
+  {
+   "id": 80,
+   "part": 2,
+   "kr": "내일 비가 내리면 집에서 쉬고 싶습니다.",
+   "ja": "明日 雨が 降ったら 家で 休みたいです。",
+   "hira": "あした あめが ふったら いえで やすみたいです。",
+   "grammar": "降る ➔ 降ったら (~내리면: たら + 희망)",
+   "blankWord": "降ったら",
+   "blankQ": "明日 雨が [ 빈칸: 내리면 ] 家で 休みたいです。",
+   "since": 10
+  },
+  {
+   "id": 81,
+   "part": 2,
+   "kr": "우체국에 가고 싶은데, 여기서 어떻게 가면 좋을까요?",
+   "ja": "郵便局へ 行きたいんですが、ここから どうやって 行けば いいですか。",
+   "hira": "ゆうびんきょくへ いきたいんですが、ここから どうやって いけば いいですか。",
+   "grammar": "どうやって 行けば いいですか (어떻게 가면 좋을까요?)",
+   "blankWord": "行けば いいですか",
+   "blankQ": "郵便局へ 行きたいんですが、ここから どうやって [ 빈칸: 가면 좋을까요 ]。",
+   "since": 10
+  },
+  {
+   "id": 82,
+   "part": 2,
+   "kr": "이 소설은 읽으면 읽을수록 재미있어집니다.",
+   "ja": "この 小説は 読めば 読むほど おもしろく なります。",
+   "hira": "この しょうせつは よめば よむほど おもしろく なります。",
+   "grammar": "동사: ~ば 기본형+ほど (読めば 読むほど)",
+   "blankWord": "読めば 読むほど",
+   "blankQ": "この 小説は [ 빈칸: 읽으면 읽을수록 ] おもしろく なります。",
+   "since": 10
+  },
+  {
+   "id": 83,
+   "part": 2,
+   "kr": "다나카 씨는 만나면 만날수록 좋아집니다.",
+   "ja": "田中さんは 会えば 会うほど 好きに なります。",
+   "hira": "たなかさんは あえば あうほど すきに なります。",
+   "grammar": "会う ➔ 会えば 会うほど (만나면 만날수록)",
+   "blankWord": "会えば 会うほど",
+   "blankQ": "田中さんは [ 빈칸: 만나면 만날수록 ] 好きに なります。",
+   "since": 10
   }
  ],
  "reading_passage": {
@@ -1519,14 +1759,14 @@ window.LESSONS_DB["verb"] = {
    }
   ]
  },
- "grammarHtml": "\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-6\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full\">동사 활용 핵심 마스터 노트</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">1. 일본어 동사 그룹 구분법 (1·2·3그룹) 및 ます형 변형 공식</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">기본형(사전형)의 어미 형태에 따라 3가지 그룹으로 나누며, 어미 변형 공식이 각각 다릅니다.</p>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-3 gap-4\">\n    <div class=\"p-5 rounded-2xl bg-rose-50/60 border border-rose-200 space-y-2\">\n      <div class=\"text-xs font-extrabold text-rose-700 bg-rose-100 inline-block px-2.5 py-0.5 rounded-md\">📌 3그룹 동사 (불규칙 동사)</div>\n      <div class=\"text-sm font-bold text-slate-900\">규칙 없이 불규칙 변형 — 단 2개 통째 암기!</div>\n      <ul class=\"text-xs text-slate-700 space-y-1.5 font-jp pt-1\">\n        <li>• <b>する</b> (하다) ➔ <b class=\"text-rose-700\">します</b> (합니다)</li>\n        <li>• <b>勉強する</b> ➔ <b class=\"text-rose-700\">勉強します</b> (공부합니다)</li>\n        <li>• <b>来(く)る</b> (오다) ➔ <b class=\"text-rose-700\">来(き)ます</b> (옵니다)</li>\n      </ul>\n    </div>\n\n    <div class=\"p-5 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-2\">\n      <div class=\"text-xs font-extrabold text-emerald-700 bg-emerald-100 inline-block px-2.5 py-0.5 rounded-md\">📌 2그룹 동사 (1단 동사)</div>\n      <div class=\"text-sm font-bold text-slate-900\">어미 「～る」 앞이 <b>い단</b> 또는 <b>え단</b>!</div>\n      <p class=\"text-xs text-emerald-800 font-semibold\">공식: 어미 <b>る를 떼고 + ます</b></p>\n      <ul class=\"text-xs text-slate-700 space-y-1 font-jp pt-1\">\n        <li>• 見(み)る (み=い단) ➔ <b class=\"text-emerald-700\">見ます</b> (봅니다)</li>\n        <li>• 起(お)きる (き=い단) ➔ <b class=\"text-emerald-700\">起きます</b> (일어납니다)</li>\n        <li>• 食(た)べる (べ=え단) ➔ <b class=\"text-emerald-700\">食べます</b> (먹습니다)</li>\n        <li>• 教(おし)える (え=え단) ➔ <b class=\"text-emerald-700\">教えます</b> (가르칩니다)</li>\n        <li>• 寝(ね)る (ね=え단) ➔ <b class=\"text-emerald-700\">寝ます</b> (잡니다)</li>\n      </ul>\n    </div>\n\n    <div class=\"p-5 rounded-2xl bg-indigo-50/60 border border-indigo-200 space-y-2\">\n      <div class=\"text-xs font-extrabold text-indigo-700 bg-indigo-100 inline-block px-2.5 py-0.5 rounded-md\">📌 1그룹 동사 (5단 동사)</div>\n      <div class=\"text-sm font-bold text-slate-900\">2·3그룹을 제외한 모든 동사!</div>\n      <p class=\"text-xs text-indigo-800 font-semibold\">공식: 어미(う단)를 <b>い단으로 바꾸고 + ます</b></p>\n      <ul class=\"text-xs text-slate-700 space-y-1 font-jp pt-1\">\n        <li>• 買(か)<b>う</b> / 会(あ)<b>う</b> ➔ 買<b>い</b>ます / 会<b>い</b>ます</li>\n        <li>• 書(か)<b>く</b> / 聞(き)<b>く</b> ➔ 書<b>き</b>ます / 聞<b>き</b>ます</li>\n        <li>• 話(はな)<b>す</b> ➔ 話<b>し</b>ます (이야기합니다)</li>\n        <li>• 飲(の)<b>む</b> / 読(よ)<b>む</b> ➔ 飲<b>み</b>ます / 読<b>み</b>ます</li>\n        <li>• 作(つく)<b>る</b> / 乗(の)<b>る</b> ➔ 作<b>り</b>ます / 乗<b>り</b>ます</li>\n        <li class=\"text-amber-800 font-bold\">• ⚠️예외1그룹: 帰る ➔ 帰ります / 知る ➔ 知ります / 入る ➔ 入ります</li>\n      </ul>\n    </div>\n  </div>\n\n  <div class=\"pt-4 border-t border-slate-100 space-y-3\">\n    <h4 class=\"text-lg font-extrabold text-slate-900\">2. ます형의 시제 및 용법 응용표 (ます형 어간 + 핵심 표현)</h4>\n    <div class=\"overflow-x-auto rounded-2xl border border-slate-200\">\n      <table class=\"w-full text-left text-xs\">\n        <thead class=\"bg-slate-100 text-slate-700 font-bold\">\n          <tr>\n            <th class=\"p-3\">구문 / 표현</th>\n            <th class=\"p-3\">어미 변형</th>\n            <th class=\"p-3\">2그룹 예시 (食べる - 먹다)</th>\n            <th class=\"p-3\">1그룹 예시 (行く - 가다)</th>\n            <th class=\"p-3\">의미</th>\n          </tr>\n        </thead>\n        <tbody class=\"divide-y divide-slate-200 font-jp\">\n          <tr><td class=\"p-3 font-sans font-bold\">현재 긍정</td><td class=\"p-3 text-indigo-600 font-bold\">～ます</td><td class=\"p-3\">食べます</td><td class=\"p-3\">行きます</td><td class=\"p-3 font-sans\">먹습니다 / 갑니다</td></tr>\n          <tr><td class=\"p-3 font-sans font-bold\">현재 부정</td><td class=\"p-3 text-rose-600 font-bold\">～ません</td><td class=\"p-3\">食べません</td><td class=\"p-3\">行きません</td><td class=\"p-3 font-sans\">먹지 않습니다 / 가지 않습니다</td></tr>\n          <tr><td class=\"p-3 font-sans font-bold\">과거 긍정</td><td class=\"p-3 text-indigo-600 font-bold\">～ました</td><td class=\"p-3\">食べました</td><td class=\"p-3\">行きました</td><td class=\"p-3 font-sans\">먹었습니다 / 갔습니다</td></tr>\n          <tr><td class=\"p-3 font-sans font-bold\">과거 부정</td><td class=\"p-3 text-rose-600 font-bold\">～ませんでした</td><td class=\"p-3\">食べませんでした</td><td class=\"p-3\">行きませんでした</td><td class=\"p-3 font-sans\">먹지 않았습니다 / 가지 않았습니다</td></tr>\n          <tr class=\"bg-indigo-50/40\"><td class=\"p-3 font-sans font-bold\">희망 (~하고 싶다)</td><td class=\"p-3 text-indigo-700 font-bold\">～たい(です)</td><td class=\"p-3\">食べたいです</td><td class=\"p-3\">行きたいです</td><td class=\"p-3 font-sans\">먹고 싶습니다 / 가고 싶습니다</td></tr>\n          <tr class=\"bg-indigo-50/40\"><td class=\"p-3 font-sans font-bold\">목적 (~하러 가다)</td><td class=\"p-3 text-indigo-700 font-bold\">～に行(い)く</td><td class=\"p-3\">食べに行きます</td><td class=\"p-3\">買いに行きます(사러)</td><td class=\"p-3 font-sans\">먹으러 갑니다 / 사러 갑니다</td></tr>\n          <tr class=\"bg-emerald-50/40\"><td class=\"p-3 font-sans font-bold\">청유 (~합시다)</td><td class=\"p-3 text-emerald-700 font-bold\">～ましょう</td><td class=\"p-3\">食べましょう</td><td class=\"p-3\">行きましょう</td><td class=\"p-3 font-sans\">먹읍시다 / 갑시다</td></tr>\n          <tr class=\"bg-emerald-50/40\"><td class=\"p-3 font-sans font-bold\">권유 (~하지 않을래요?)</td><td class=\"p-3 text-emerald-700 font-bold\">～ませんか</td><td class=\"p-3\">食べませんか</td><td class=\"p-3\">行きませんか</td><td class=\"p-3 font-sans\">먹지 않을래요? / 가지 않을래요?</td></tr>\n        </tbody>\n      </table>\n    </div>\n  </div>\n</div>\n\n<div data-te-section class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-orange-200 space-y-6 mt-6\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-orange-700 bg-orange-50 px-3 py-1 rounded-full\">NEW • 다이스키 (하) 1과</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">2. 동사의 て형 (~하고 / ~해서) 만들기</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">1그룹은 어미에 따라 음편(音便)이 생기고, 2그룹은 る를 떼고 て, 3그룹은 통째로 암기합니다.</p>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200 rounded-2xl overflow-hidden\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">그룹</th><th class=\"p-3 text-left\">규칙</th><th class=\"p-3 text-left\">예</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\" rowspan=\"7\">1그룹<br>(5단 동사)</td><td class=\"p-3 text-orange-700 font-bold\">う・つ・る ➔ って</td><td class=\"p-3\">会う ➔ 会って / 待つ ➔ 待って / 撮る ➔ 撮って</td></tr>\n        <tr><td class=\"p-3 text-orange-700 font-bold\">ぬ・む・ぶ ➔ んで</td><td class=\"p-3\">飲む ➔ 飲んで / 遊ぶ ➔ 遊んで</td></tr>\n        <tr><td class=\"p-3 text-orange-700 font-bold\">く ➔ いて</td><td class=\"p-3\">書く ➔ 書いて / 聞く ➔ 聞いて / 歩く ➔ 歩いて</td></tr>\n        <tr><td class=\"p-3 text-orange-700 font-bold\">ぐ ➔ いで</td><td class=\"p-3\">泳ぐ ➔ 泳いで</td></tr>\n        <tr><td class=\"p-3 text-orange-700 font-bold\">す ➔ して</td><td class=\"p-3\">話す ➔ 話して</td></tr>\n        <tr><td class=\"p-3 text-rose-700 font-bold\">★ 예외 1그룹</td><td class=\"p-3\">帰る ➔ 帰って / 入る ➔ 入って / 知る ➔ 知って</td></tr>\n        <tr><td class=\"p-3 text-rose-700 font-bold\">★ 예외 行く</td><td class=\"p-3\">行く ➔ <b>行って</b> (行いて ✕)</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹<br>(1단 동사)</td><td class=\"p-3 text-emerald-700 font-bold\">る를 떼고 + て</td><td class=\"p-3\">見る ➔ 見て / 起きる ➔ 起きて / 食べる ➔ 食べて / 寝る ➔ 寝て</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹<br>(불규칙)</td><td class=\"p-3 text-indigo-700 font-bold\">통째로 암기</td><td class=\"p-3\">来る ➔ 来(き)て / する ➔ して / 勉強する ➔ 勉強して</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 text-xs\">\n    <div class=\"p-4 rounded-2xl bg-orange-50/60 border border-orange-200 space-y-1.5\">\n      <div class=\"font-extrabold text-orange-800\">～て います (~하고 있습니다)</div>\n      <div class=\"font-jp text-slate-800\">学校の 前で 友達を 待って います。</div>\n      <div class=\"text-slate-500\">학교 앞에서 친구를 기다리고 있습니다.</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1.5\">\n      <div class=\"font-extrabold text-sky-800\">～て ください (~해 주세요)</div>\n      <div class=\"font-jp text-slate-800\">写真を 撮って ください。</div>\n      <div class=\"text-slate-500\">사진을 찍어 주세요.</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-1.5\">\n      <div class=\"font-extrabold text-emerald-800\">～てから (~하고 나서)</div>\n      <div class=\"font-jp text-slate-800\">朝ご飯を 食べてから 会社へ 行きます。</div>\n      <div class=\"text-slate-500\">아침밥을 먹고 나서 회사에 갑니다.</div>\n    </div>\n  </div>\n</div>\n<div data-te2-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-violet-700 bg-violet-50 px-3 py-1 rounded-full\">다이스키 (하) 3과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① て형 활용 Ⅱ</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">て형 뒤에 붙여서 \"해 보다 · 해 두다 · 해 버리다 · 해도 된다 · 하면 안 된다 · 하고만 있다\"를 만듭니다.</p>\n  </div>\n  <table class=\"w-full text-sm font-jp border border-slate-200\">\n    <tbody class=\"divide-y divide-slate-100\">\n      <tr><td class=\"p-3 font-bold text-violet-700\">～て みる</td><td class=\"p-3 font-sans\">~해 보다</td><td class=\"p-3\">食べて みる</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～て おく</td><td class=\"p-3 font-sans\">~해 놓다(두다)</td><td class=\"p-3\">食べて おく</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～て いる + 명사</td><td class=\"p-3 font-sans\">~하고 있는 + 명사</td><td class=\"p-3\">食べて いる 人</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～て しまう</td><td class=\"p-3 font-sans\">~해 버리다</td><td class=\"p-3\">食べて しまう</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～ても いいです</td><td class=\"p-3 font-sans\">~해도 됩니다</td><td class=\"p-3\">食べても いいです</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～ては いけません</td><td class=\"p-3 font-sans\">~해서는 안 됩니다</td><td class=\"p-3\">食べては いけません</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～て ばかり いる</td><td class=\"p-3 font-sans\">~하고만 있다</td><td class=\"p-3\">一日中 食べて ばかり いる</td></tr>\n    </tbody>\n  </table>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-violet-50/60 border border-violet-200 space-y-1.5\">\n      <div class=\"font-extrabold text-violet-800 font-sans\">② ～て しまう (~해 버리다)</div>\n      <div>妹が 私の パンを 食べて しまいました。<span class=\"font-sans text-slate-500\">(완료)</span></div>\n      <div>家に ある ビールを 全部 飲んで しまいました。<span class=\"font-sans text-slate-500\">(완료)</span></div>\n      <div>忙しくて 宿題を 忘れて しまいました。<span class=\"font-sans text-slate-500\">(유감·후회)</span></div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1.5\">\n      <div class=\"font-extrabold text-sky-800 font-sans\">④ ～ても いいです / ～ては いけません</div>\n      <div>ひらがなで 書いても いいですか。</div>\n      <div>日本語で 話しても いいですか。</div>\n      <div>ここで 写真を 撮っては いけません。</div>\n      <div class=\"font-sans text-slate-500\">대답: はい、~ても いいです / いいえ、~ては いけません</div>\n    </div>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\n    <div class=\"space-y-2\">\n      <h3 class=\"text-lg font-extrabold text-slate-900\">③ ～たい / ～たがる</h3>\n      <table class=\"w-full text-sm font-jp border border-slate-200 text-center\">\n        <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-2\">1·2인칭 (~하고 싶다)</th><th class=\"p-2\">3인칭 (~하고 싶어하다)</th></tr></thead>\n        <tbody class=\"divide-y divide-slate-100\">\n          <tr><td class=\"p-2\">行きたい</td><td class=\"p-2 text-violet-700 font-bold\">行きたがる</td></tr>\n          <tr><td class=\"p-2\">会いたい</td><td class=\"p-2 text-violet-700 font-bold\">会いたがる</td></tr>\n          <tr><td class=\"p-2\">勉強したい</td><td class=\"p-2 text-violet-700 font-bold\">勉強したがる</td></tr>\n        </tbody>\n      </table>\n      <div class=\"text-xs font-jp text-slate-700\">私は 英語<b>が</b> 勉強したいです。/ 弟は 英語<b>を</b> 勉強したがって います。</div>\n    </div>\n    <div class=\"space-y-2\">\n      <h3 class=\"text-lg font-extrabold text-slate-900\">[참고] ほしい / ほしがる · ～がる</h3>\n      <table class=\"w-full text-sm font-jp border border-slate-200 text-center\">\n        <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-2\">1·2인칭</th><th class=\"p-2\">3인칭 (~해하다)</th></tr></thead>\n        <tbody class=\"divide-y divide-slate-100\">\n          <tr><td class=\"p-2\">ほしい</td><td class=\"p-2 text-violet-700 font-bold\">ほしがる</td></tr>\n          <tr><td class=\"p-2\">こわい</td><td class=\"p-2 text-violet-700 font-bold\">こわがる</td></tr>\n          <tr><td class=\"p-2\">難しい</td><td class=\"p-2 text-violet-700 font-bold\">難しがる</td></tr>\n        </tbody>\n      </table>\n      <div class=\"text-xs font-jp text-slate-700\">私は デジカメ<b>が</b> ほしいです。/ キムさんは デジカメ<b>を</b> ほしがって います。</div>\n    </div>\n  </div>\n\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• 남(3인칭)의 희망에 ~たい ✕ → キムさんは 行きたがって います ⭕</div>\n    <div>• ほしい는 が, ほしがる는 を: デジカメが ほしい / デジカメを ほしがる</div>\n    <div>• 금지 대답은 「いいえ、~ては いけません」 / 撮っては (撮っちゃ = 회화체)</div>\n    <div>• 一日中 寝て ばかり います = \"하루 종일 자기만 한다\" (불만·비난의 느낌)</div>\n  </div>\n</div>\n</div>\n<div data-ta-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-teal-700 bg-teal-50 px-3 py-1 rounded-full\">다이스키 (하) 4과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① 동사의 た형 (~했다)</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">た형은 て형과 만드는 법이 똑같습니다. て ➔ た, で ➔ だ 로만 바꾸면 됩니다.</p>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">그룹</th><th class=\"p-3 text-left\">규칙</th><th class=\"p-3 text-left\">예</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold align-top\" rowspan=\"7\">1그룹<br>(5단동사)</td><td class=\"p-3 font-bold text-teal-700\">う・つ・る ➔ った</td><td class=\"p-3\">会う ➔ 会った</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700\">ぬ・む・ぶ ➔ んだ</td><td class=\"p-3\">飲む ➔ 飲んだ</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700\">く ➔ いた</td><td class=\"p-3\">書く ➔ 書いた</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700\">ぐ ➔ いだ</td><td class=\"p-3\">泳ぐ ➔ 泳いだ</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700\">す ➔ した</td><td class=\"p-3\">話す ➔ 話した</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">★ 帰る ➔ 帰った</td><td class=\"p-3\">예외 1그룹</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">(예외) ★ 行く ➔ 行った</td><td class=\"p-3\">行いた ✕</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹</td><td class=\"p-3 font-bold text-emerald-700\">る를 떼고 + た</td><td class=\"p-3\">見る ➔ 見た / 起きる ➔ 起きた / 食べる ➔ 食べた / 寝る ➔ 寝た</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹</td><td class=\"p-3 font-bold text-indigo-700\">来る ➔ 来た / する ➔ した</td><td class=\"p-3\">来(く)る ➔ 来(き)た / 勉強する ➔ 勉強した</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"space-y-3\">\n    <h3 class=\"text-xl font-extrabold text-slate-900\">② た형 문형</h3>\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-bold text-teal-700 whitespace-nowrap\">～た ことが あります</td><td class=\"p-3 font-sans whitespace-nowrap\">~한 적이 있습니다 (경험)</td>\n            <td class=\"p-3\">この 本を 読んだ ことが あります。<br>あの 映画を 見た ことが ありますか。<br>アメリカへ 行った ことは 一度も ありません。</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700 whitespace-nowrap\">～た 方が いいです</td><td class=\"p-3 font-sans whitespace-nowrap\">~하는 편이 좋습니다 (충고)</td>\n            <td class=\"p-3\">手紙より 電話を した 方が いいです。<br>それは 先生に 聞いた 方が いいです。<br>タクシーより バスに 乗った 方が いいです。</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700 whitespace-nowrap\">～た ばかりです</td><td class=\"p-3 font-sans whitespace-nowrap\">막 ~했습니다 / ~한 지 얼마 안 됐습니다</td>\n            <td class=\"p-3\">私は 韓国へ 来た ばかりです。<br>この 木は 最近 できた ばかりです。<br>今 着いた ばかりです。</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700 whitespace-nowrap\">～た + 명사</td><td class=\"p-3 font-sans whitespace-nowrap\">~한(했던) + 명사</td>\n            <td class=\"p-3\">日本へ 行った 時 (일본에 갔을 때)</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"space-y-3\">\n    <h3 class=\"text-xl font-extrabold text-slate-900\">③ 보통형 과거 (일기체) — 읽어 봅시다!</h3>\n    <table class=\"w-full text-sm font-jp border border-slate-200 text-center\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-2\">품사</th><th class=\"p-2\">정중형 과거</th><th class=\"p-2\">보통형 과거</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-2 font-sans\">동사</td><td class=\"p-2\">食べました / 読みました</td><td class=\"p-2 text-teal-700 font-bold\">食べた / 読んだ</td></tr>\n        <tr><td class=\"p-2 font-sans\">い형용사</td><td class=\"p-2\">忙しかったです</td><td class=\"p-2 text-teal-700 font-bold\">忙しかった</td></tr>\n        <tr><td class=\"p-2 font-sans\">な형용사</td><td class=\"p-2\">大事でした</td><td class=\"p-2 text-teal-700 font-bold\">大事だった</td></tr>\n        <tr><td class=\"p-2 font-sans\">명사</td><td class=\"p-2\">一日でした</td><td class=\"p-2 text-teal-700 font-bold\">一日だった</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• 行く ➔ 行った (行いた ✕) / 来る ➔ 来(き)た / 泳ぐ ➔ 泳いだ (泳いた ✕)</div>\n    <div>• 경험이 없을 때: ~た ことは 一度も ありません (한 번도 없습니다)</div>\n    <div>• ~た 方が いい 는 과거형이지만 뜻은 현재 충고 \"~하는 편이 좋다\"</div>\n    <div>• ~た ばかり = 막 ~했다 (방금 / 얼마 안 됨). 3과 ~て ばかり いる(~하고만 있다)와 구분!</div>\n  </div>\n</div>\n</div>\n<div data-tari-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-full\">다이스키 (하) 5과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① 동사의 たり형 (~하거나, ~하기도 하고)</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">た형에 り만 붙이면 됩니다. 「~たり ~たり する」로 여러 동작 중 몇 가지를 예로 듭니다.</p>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">그룹</th><th class=\"p-3 text-left\">규칙</th><th class=\"p-3 text-left\">예</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold align-top\" rowspan=\"6\">1그룹</td><td class=\"p-3 font-bold text-amber-700\">う・つ・る ➔ ったり</td><td class=\"p-3\">会う ➔ 会ったり</td></tr>\n        <tr><td class=\"p-3 font-bold text-amber-700\">ぬ・む・ぶ ➔ んだり</td><td class=\"p-3\">飲む ➔ 飲んだり</td></tr>\n        <tr><td class=\"p-3 font-bold text-amber-700\">く ➔ いたり</td><td class=\"p-3\">書く ➔ 書いたり</td></tr>\n        <tr><td class=\"p-3 font-bold text-amber-700\">ぐ ➔ いだり</td><td class=\"p-3\">泳ぐ ➔ 泳いだり</td></tr>\n        <tr><td class=\"p-3 font-bold text-amber-700\">す ➔ したり</td><td class=\"p-3\">話す ➔ 話したり</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">★ 帰る ➔ 帰ったり</td><td class=\"p-3\">예외 1그룹 / 行く ➔ 行ったり</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹</td><td class=\"p-3 font-bold text-emerald-700\">る를 떼고 + たり</td><td class=\"p-3\">見たり / 起きたり / 食べたり / 寝たり</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹</td><td class=\"p-3 font-bold text-indigo-700\">来たり / したり</td><td class=\"p-3\">来(き)たり / 勉強したり</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\n    <div class=\"space-y-2\">\n      <h3 class=\"text-lg font-extrabold text-slate-900\">② ~たり 「~이기도 하고」 (명사·형용사)</h3>\n      <table class=\"w-full text-sm font-jp border border-slate-200\">\n        <tbody class=\"divide-y divide-slate-100\">\n          <tr><td class=\"p-2 font-sans\">명사</td><td class=\"p-2\">명사 + だったり</td><td class=\"p-2\">会社員だったり</td></tr>\n          <tr><td class=\"p-2 font-sans\">い형용사</td><td class=\"p-2\">い ➔ かったり</td><td class=\"p-2\">暑かったり</td></tr>\n          <tr><td class=\"p-2 font-sans\">な형용사</td><td class=\"p-2\">だ ➔ だったり</td><td class=\"p-2\">まじめだったり</td></tr>\n          <tr><td class=\"p-2 font-sans\">동사</td><td class=\"p-2\">たり형</td><td class=\"p-2\">映画を 見たり</td></tr>\n        </tbody>\n      </table>\n      <div class=\"text-xs font-jp text-slate-700 space-y-0.5\">\n        <div>朝食は パンだったり ご飯だったり します。</div>\n        <div>値段は 高かったり 安かったり します。</div>\n        <div>★ 家の 前を 行ったり 来たり します。<span class=\"font-sans text-rose-600\">(来たり 行ったり ✕)</span></div>\n      </div>\n    </div>\n    <div class=\"space-y-2\">\n      <h3 class=\"text-lg font-extrabold text-slate-900\">③ ~かも しれません (~일지도 모릅니다)</h3>\n      <table class=\"w-full text-sm font-jp border border-slate-200\">\n        <tbody class=\"divide-y divide-slate-100\">\n          <tr><td class=\"p-2 font-sans\">명사</td><td class=\"p-2\">명사 + かも しれません</td><td class=\"p-2\">休みかも しれません</td></tr>\n          <tr><td class=\"p-2 font-sans\">い형용사</td><td class=\"p-2\">~い + かも しれません</td><td class=\"p-2\">安いかも しれません</td></tr>\n          <tr><td class=\"p-2 font-sans\">な형용사</td><td class=\"p-2\">だ를 빼고 + かも しれません</td><td class=\"p-2\">親切かも しれません</td></tr>\n          <tr><td class=\"p-2 font-sans\">동사</td><td class=\"p-2\">기본형 + かも しれません</td><td class=\"p-2\">日本へ 行くかも しれません</td></tr>\n        </tbody>\n      </table>\n      <div class=\"text-xs font-jp text-slate-700 space-y-0.5\">\n        <div>日本へ 行った 方が いいかも しれません。</div>\n        <div>あの 部屋が 静かかも しれません。</div>\n        <div>明日は 雨が 降るかも しれません。</div>\n      </div>\n    </div>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1\">\n      <div class=\"font-extrabold text-sky-800 font-sans\">④ 「~」と いう (~라고 하는)</div>\n      <div>「心」と いう 小説を 読んだ ことが ありますか。</div>\n      <div>「田中」と いう 人を 知って いますか。</div>\n      <div>昨日、「友達」と いう ドラマを 見ました。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-1\">\n      <div class=\"font-extrabold text-emerald-800 font-sans\">⑤ やる (하다, 회화체) · 기본형 + 前に</div>\n      <div>その ドラマは 今 テレビで やって います。</div>\n      <div>田中さん、やって みて ください。/ 一度 やって みます。</div>\n      <div>パーティーへ 行く 前に デパートへ 行きました。<span class=\"font-sans text-slate-500\">(가기 전에)</span></div>\n    </div>\n  </div>\n\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• ~たり는 보통 두 번 쓰고 끝에 する: 見たり 聞いたり します (見たり 聞きます ✕)</div>\n    <div>• な형용사·명사 + かもしれない 에는 だ가 없음: 静かかも (静かだかも ✕)</div>\n    <div>• ~前に 앞은 기본형: 行く 前に (行った 前に ✕) / 명사는 の: 食事の 前に</div>\n  </div>\n</div>\n</div>\n<div data-kanou-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-cyan-700 bg-cyan-50 px-3 py-1 rounded-full\">다이스키 (하) 6과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① 동사의 가능형 (~할 수 있다)</h3>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">그룹</th><th class=\"p-3 text-left\">규칙</th><th class=\"p-3 text-left\">예</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\">1그룹 (5단동사)</td><td class=\"p-3 font-bold text-cyan-700\">u단 ➔ e단 + る</td>\n            <td class=\"p-3\">飲む ➔ 飲める / 話す ➔ 話せる / 行く ➔ 行ける / ★ 帰る ➔ 帰れる</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹 (1단동사)</td><td class=\"p-3 font-bold text-emerald-700\">る ➔ られる</td>\n            <td class=\"p-3\">見る ➔ 見られる / 起きる ➔ 起きられる / 食べる ➔ 食べられる / 寝る ➔ 寝られる</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹</td><td class=\"p-3 font-bold text-indigo-700\">来る ➔ 来(こ)られる / する ➔ できる</td>\n            <td class=\"p-3\">運転する ➔ 運転できる</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-cyan-50/60 border border-cyan-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-cyan-800\">가능형 예문</div>\n      <div>カタカナが 書けますか。</div><div>好きな 人に 好きだと 言えますか。</div>\n      <div>学校で 何が できますか。</div><div>ごめんなさい、明日から 出張なので 来られません。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-amber-50/60 border border-amber-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-amber-800\">[참고] ~が + 가능형 = ~を + 기본형 + ことが できる</div>\n      <div>ひらがなが 読める ＝ ひらがなを 読む ことが できる。</div>\n      <div>英語が 教えられる ＝ 英語を 教える ことが できる。</div>\n    </div>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-sky-800\">② ~なら (~라면)</div>\n      <div>コンビニなら あそこに あります。</div><div>スポーツなら 木村さんです。</div><div>ソウルデパートなら 三番出口です。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-emerald-800\">③ ~に する (~로 하다)</div>\n      <div>A: メニューは 何に しますか。 B: 私は ジュースに します。</div>\n      <div>A: 場所は どこに しましょうか。 B: 上野公園に しましょう。</div>\n    </div>\n  </div>\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• 来る의 가능형은 来(こ)られる (来(き)られる ✕) · する ➔ できる (しられる ✕)</div>\n    <div>• 가능형 앞 대상은 보통 が: 日本語が 話せます (日本語を 話せます도 쓰지만 시험은 が)</div>\n    <div>• 帰る는 예외 1그룹 ➔ 帰れる (帰られる ✕) · 20歳(はたち) 以上 ↔ 未満</div>\n  </div>\n</div>\n</div>\n<div data-nai-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-rose-700 bg-rose-50 px-3 py-1 rounded-full\">다이스키 (하) 7과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① 동사의 부정형 (ない형)</h3>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">그룹</th><th class=\"p-3 text-left\">규칙</th><th class=\"p-3 text-left\">예</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\">1그룹 (5단동사)</td><td class=\"p-3 font-bold text-rose-700 font-sans\">u단 ➔ a단 + ない<br><span class=\"text-xs\">(う로 끝나면 う ➔ わ)</span></td>\n            <td class=\"p-3\">会う ➔ 会わない (会あない ✕) / 読む ➔ 読まない / ★ 帰る ➔ 帰らない<br><span class=\"text-xs text-slate-500\">ある ➔ ない (あらない ✕)</span></td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹 (1단동사)</td><td class=\"p-3 font-bold text-emerald-700\">る ➔ ない</td>\n            <td class=\"p-3\">いる ➔ いない / 見る ➔ 見ない / 食べる ➔ 食べない</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹</td><td class=\"p-3 font-bold text-indigo-700\">来る ➔ 来(こ)ない / する ➔ しない</td>\n            <td class=\"p-3\">運転する ➔ 運転しない</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <div class=\"font-extrabold text-slate-800 mb-2\">② ない형 활용 문법</div>\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-bold text-rose-700\">~ないで ください</td><td class=\"p-3 font-sans\">~하지 말아 주세요</td><td class=\"p-3\">食べないで ください</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">~ない 方が いいです</td><td class=\"p-3 font-sans\">~하지 않는 편이 좋습니다</td><td class=\"p-3\">食べない 方が いいです</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">~なければ なりません</td><td class=\"p-3 font-sans\">~하지 않으면 안 됩니다 (~해야 합니다)</td><td class=\"p-3\">食べなければ なりません</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">~なくても いいです</td><td class=\"p-3 font-sans\">~하지 않아도 됩니다</td><td class=\"p-3\">食べなくても いいです</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">~ないで</td><td class=\"p-3 font-sans\">~하지 않고 (나열)</td><td class=\"p-3\">食べないで</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-rose-50/60 border border-rose-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-rose-800\">③ ~なければ なりません / いけません</div>\n      <div>一生懸命 勉強しなければ なりません。</div><div>会社では 制服を 着なければ なりません。</div><div>7時までに 着かなければ いけません。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-sky-800\">④ ~なくても いいです</div>\n      <div>日本語で 話さなくても いいです。</div><div>明日は バイトに 来なくても いいです。</div><div>仕事を やめなくても いいです。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-amber-50/60 border border-amber-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-amber-800\">⑤ ~ないで ください</div>\n      <div>ここで たばこを 吸わないで ください。</div><div>ここで 写真を 撮らないで ください。</div><div>ビールを 飲んで 車を 運転しないで ください。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-emerald-800\">⑥ ~んです (~인 것입니다, ~인데요: 회화체)</div>\n      <div>[명사] 明日は キムさんの 誕生日なんです。</div><div>[な형용사] 交通は 便利なんです。</div>\n      <div>[い형용사] とても おいしいんです。</div><div>[동사] 暇な 時は 何を するんですか。よく わからないんです。</div>\n    </div>\n  </div>\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• う로 끝나는 동사는 う ➔ わ: 会う ➔ 会わない · 吸う ➔ 吸わない · 払う ➔ 払わない (会あない ✕)</div>\n    <div>• 来る ➔ 来(こ)ない / ある ➔ ない (あらない ✕) / ★ 帰る ➔ 帰らない (帰ない ✕)</div>\n    <div>• ~に 会う (~를 만나다) · ~に 乗る (~를 타다): 조사 に!</div>\n  </div>\n</div>\n</div>\n<div data-ikou-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-teal-700 bg-teal-50 px-3 py-1 rounded-full\">다이스키 (하) 8과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① そうだ 용법: 전문(伝聞) vs 추측·양태</h3>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\"></th><th class=\"p-3 text-left\">전문 そうだ (~라고 한다)</th><th class=\"p-3 text-left\">추측·양태 そうだ (~인 것 같다)</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\">명사</td><td class=\"p-3\">명사 + だ + そうだ<br>韓国人だそうです</td><td class=\"p-3 text-rose-600 font-bold\">✕</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">い형용사</td><td class=\"p-3\">~い + そうだ<br>おいしいそうです (맛있다고 합니다)</td><td class=\"p-3\">~い + そうだ (い 탈락)<br>おいしそうです (맛있을 것 같습니다)</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">な형용사</td><td class=\"p-3\">~だ + そうだ<br>まじめだそうです</td><td class=\"p-3\">~だ + そうだ (だ 탈락)<br>まじめそうです</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">동사</td><td class=\"p-3\">기본체 + そうだ<br>雨が 降るそうです</td><td class=\"p-3\">ます형 + そうだ<br>雨が 降りそうです</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-amber-50/60 border border-amber-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-amber-800\">※ いい와 ない에 붙는 추측 そうだ</div>\n      <div>いい ➔ よさそうだ (○) / いさそうだ (✕) : 性格が よさそうですね。</div>\n      <div>ない ➔ なさそうだ (○) / なそうだ (✕) : お金は あまり なさそうです。</div>\n      <div>忙しく なさそうです。(바쁘지 않아 보입니다)</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-sky-800\">[참고] 전문 そうだ는 시제·부정도 그대로</div>\n      <div>おいしいそうです (기본형) / おいしくないそうです (부정형)</div>\n      <div>おいしかったそうです (과거형) / おいしくなかったそうです (과거부정형)</div>\n      <div>青木さんは 10時に 出発したそうです。 / 山田さんは 残業で 行けないそうです。</div>\n    </div>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <div class=\"font-extrabold text-slate-800 mb-2\">② 동사의 의지형</div>\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\">1그룹 (5단동사)</td><td class=\"p-3 font-bold text-teal-700 font-sans\">u단 ➔ o단 + う</td><td class=\"p-3\">会う ➔ 会おう / 行く ➔ 行こう / ★ 帰る ➔ 帰ろう</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹 (1단동사)</td><td class=\"p-3 font-bold text-emerald-700\">る ➔ よう</td><td class=\"p-3\">見る ➔ 見よう / 起きる ➔ 起きよう / 食べる ➔ 食べよう</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹</td><td class=\"p-3 font-bold text-indigo-700\">来る ➔ 来(こ)よう / する ➔ しよう</td><td class=\"p-3\">結婚する ➔ 結婚しよう</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-teal-50/60 border border-teal-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-teal-800\">~(よ)うと 思います (~하려고 합니다)</div>\n      <div>木村さんに 日本語で 手紙を 書こうと 思います。</div><div>毎日 単語を 五つずつ 覚えようと 思います。</div>\n      <div class=\"font-sans text-slate-500\">의지형만 쓰면 ~하자 (권유·다짐·독백): 一生懸命 勉強しよう。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-indigo-50/60 border border-indigo-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-indigo-800\">③ つもり (확실하지 않은 주관적인 생각·예정)</div>\n      <div>土曜日に 友達と 映画を 見る つもりです。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-violet-50/60 border border-violet-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-violet-800\">④ 予定 (확정적인 예정)</div>\n      <div>汽車は 3時に 出発する 予定です。</div>\n    </div>\n  </div>\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• おいしいそうです (맛있다고 한다: 전문) ↔ おいしそうです (맛있어 보인다: 추측) — い 하나 차이!</div>\n    <div>• 降るそうです (온다고 한다) ↔ 降りそうです (올 것 같다) / 명사에는 추측 そうだ ✕ (学生そうです ✕)</div>\n    <div>• いい ➔ よさそう · ない ➔ なさそう / 来る ➔ 来(こ)よう · 帰る ➔ 帰ろう</div>\n  </div>\n</div>\n</div>",
+ "grammarHtml": "\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-6\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full\">동사 활용 핵심 마스터 노트</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">1. 일본어 동사 그룹 구분법 (1·2·3그룹) 및 ます형 변형 공식</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">기본형(사전형)의 어미 형태에 따라 3가지 그룹으로 나누며, 어미 변형 공식이 각각 다릅니다.</p>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-3 gap-4\">\n    <div class=\"p-5 rounded-2xl bg-rose-50/60 border border-rose-200 space-y-2\">\n      <div class=\"text-xs font-extrabold text-rose-700 bg-rose-100 inline-block px-2.5 py-0.5 rounded-md\">📌 3그룹 동사 (불규칙 동사)</div>\n      <div class=\"text-sm font-bold text-slate-900\">규칙 없이 불규칙 변형 — 단 2개 통째 암기!</div>\n      <ul class=\"text-xs text-slate-700 space-y-1.5 font-jp pt-1\">\n        <li>• <b>する</b> (하다) ➔ <b class=\"text-rose-700\">します</b> (합니다)</li>\n        <li>• <b>勉強する</b> ➔ <b class=\"text-rose-700\">勉強します</b> (공부합니다)</li>\n        <li>• <b>来(く)る</b> (오다) ➔ <b class=\"text-rose-700\">来(き)ます</b> (옵니다)</li>\n      </ul>\n    </div>\n\n    <div class=\"p-5 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-2\">\n      <div class=\"text-xs font-extrabold text-emerald-700 bg-emerald-100 inline-block px-2.5 py-0.5 rounded-md\">📌 2그룹 동사 (1단 동사)</div>\n      <div class=\"text-sm font-bold text-slate-900\">어미 「～る」 앞이 <b>い단</b> 또는 <b>え단</b>!</div>\n      <p class=\"text-xs text-emerald-800 font-semibold\">공식: 어미 <b>る를 떼고 + ます</b></p>\n      <ul class=\"text-xs text-slate-700 space-y-1 font-jp pt-1\">\n        <li>• 見(み)る (み=い단) ➔ <b class=\"text-emerald-700\">見ます</b> (봅니다)</li>\n        <li>• 起(お)きる (き=い단) ➔ <b class=\"text-emerald-700\">起きます</b> (일어납니다)</li>\n        <li>• 食(た)べる (べ=え단) ➔ <b class=\"text-emerald-700\">食べます</b> (먹습니다)</li>\n        <li>• 教(おし)える (え=え단) ➔ <b class=\"text-emerald-700\">教えます</b> (가르칩니다)</li>\n        <li>• 寝(ね)る (ね=え단) ➔ <b class=\"text-emerald-700\">寝ます</b> (잡니다)</li>\n      </ul>\n    </div>\n\n    <div class=\"p-5 rounded-2xl bg-indigo-50/60 border border-indigo-200 space-y-2\">\n      <div class=\"text-xs font-extrabold text-indigo-700 bg-indigo-100 inline-block px-2.5 py-0.5 rounded-md\">📌 1그룹 동사 (5단 동사)</div>\n      <div class=\"text-sm font-bold text-slate-900\">2·3그룹을 제외한 모든 동사!</div>\n      <p class=\"text-xs text-indigo-800 font-semibold\">공식: 어미(う단)를 <b>い단으로 바꾸고 + ます</b></p>\n      <ul class=\"text-xs text-slate-700 space-y-1 font-jp pt-1\">\n        <li>• 買(か)<b>う</b> / 会(あ)<b>う</b> ➔ 買<b>い</b>ます / 会<b>い</b>ます</li>\n        <li>• 書(か)<b>く</b> / 聞(き)<b>く</b> ➔ 書<b>き</b>ます / 聞<b>き</b>ます</li>\n        <li>• 話(はな)<b>す</b> ➔ 話<b>し</b>ます (이야기합니다)</li>\n        <li>• 飲(の)<b>む</b> / 読(よ)<b>む</b> ➔ 飲<b>み</b>ます / 読<b>み</b>ます</li>\n        <li>• 作(つく)<b>る</b> / 乗(の)<b>る</b> ➔ 作<b>り</b>ます / 乗<b>り</b>ます</li>\n        <li class=\"text-amber-800 font-bold\">• ⚠️예외1그룹: 帰る ➔ 帰ります / 知る ➔ 知ります / 入る ➔ 入ります</li>\n      </ul>\n    </div>\n  </div>\n\n  <div class=\"pt-4 border-t border-slate-100 space-y-3\">\n    <h4 class=\"text-lg font-extrabold text-slate-900\">2. ます형의 시제 및 용법 응용표 (ます형 어간 + 핵심 표현)</h4>\n    <div class=\"overflow-x-auto rounded-2xl border border-slate-200\">\n      <table class=\"w-full text-left text-xs\">\n        <thead class=\"bg-slate-100 text-slate-700 font-bold\">\n          <tr>\n            <th class=\"p-3\">구문 / 표현</th>\n            <th class=\"p-3\">어미 변형</th>\n            <th class=\"p-3\">2그룹 예시 (食べる - 먹다)</th>\n            <th class=\"p-3\">1그룹 예시 (行く - 가다)</th>\n            <th class=\"p-3\">의미</th>\n          </tr>\n        </thead>\n        <tbody class=\"divide-y divide-slate-200 font-jp\">\n          <tr><td class=\"p-3 font-sans font-bold\">현재 긍정</td><td class=\"p-3 text-indigo-600 font-bold\">～ます</td><td class=\"p-3\">食べます</td><td class=\"p-3\">行きます</td><td class=\"p-3 font-sans\">먹습니다 / 갑니다</td></tr>\n          <tr><td class=\"p-3 font-sans font-bold\">현재 부정</td><td class=\"p-3 text-rose-600 font-bold\">～ません</td><td class=\"p-3\">食べません</td><td class=\"p-3\">行きません</td><td class=\"p-3 font-sans\">먹지 않습니다 / 가지 않습니다</td></tr>\n          <tr><td class=\"p-3 font-sans font-bold\">과거 긍정</td><td class=\"p-3 text-indigo-600 font-bold\">～ました</td><td class=\"p-3\">食べました</td><td class=\"p-3\">行きました</td><td class=\"p-3 font-sans\">먹었습니다 / 갔습니다</td></tr>\n          <tr><td class=\"p-3 font-sans font-bold\">과거 부정</td><td class=\"p-3 text-rose-600 font-bold\">～ませんでした</td><td class=\"p-3\">食べませんでした</td><td class=\"p-3\">行きませんでした</td><td class=\"p-3 font-sans\">먹지 않았습니다 / 가지 않았습니다</td></tr>\n          <tr class=\"bg-indigo-50/40\"><td class=\"p-3 font-sans font-bold\">희망 (~하고 싶다)</td><td class=\"p-3 text-indigo-700 font-bold\">～たい(です)</td><td class=\"p-3\">食べたいです</td><td class=\"p-3\">行きたいです</td><td class=\"p-3 font-sans\">먹고 싶습니다 / 가고 싶습니다</td></tr>\n          <tr class=\"bg-indigo-50/40\"><td class=\"p-3 font-sans font-bold\">목적 (~하러 가다)</td><td class=\"p-3 text-indigo-700 font-bold\">～に行(い)く</td><td class=\"p-3\">食べに行きます</td><td class=\"p-3\">買いに行きます(사러)</td><td class=\"p-3 font-sans\">먹으러 갑니다 / 사러 갑니다</td></tr>\n          <tr class=\"bg-emerald-50/40\"><td class=\"p-3 font-sans font-bold\">청유 (~합시다)</td><td class=\"p-3 text-emerald-700 font-bold\">～ましょう</td><td class=\"p-3\">食べましょう</td><td class=\"p-3\">行きましょう</td><td class=\"p-3 font-sans\">먹읍시다 / 갑시다</td></tr>\n          <tr class=\"bg-emerald-50/40\"><td class=\"p-3 font-sans font-bold\">권유 (~하지 않을래요?)</td><td class=\"p-3 text-emerald-700 font-bold\">～ませんか</td><td class=\"p-3\">食べませんか</td><td class=\"p-3\">行きませんか</td><td class=\"p-3 font-sans\">먹지 않을래요? / 가지 않을래요?</td></tr>\n        </tbody>\n      </table>\n    </div>\n  </div>\n</div>\n\n<div data-te-section class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-orange-200 space-y-6 mt-6\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-orange-700 bg-orange-50 px-3 py-1 rounded-full\">NEW • 다이스키 (하) 1과</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">2. 동사의 て형 (~하고 / ~해서) 만들기</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">1그룹은 어미에 따라 음편(音便)이 생기고, 2그룹은 る를 떼고 て, 3그룹은 통째로 암기합니다.</p>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200 rounded-2xl overflow-hidden\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">그룹</th><th class=\"p-3 text-left\">규칙</th><th class=\"p-3 text-left\">예</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\" rowspan=\"7\">1그룹<br>(5단 동사)</td><td class=\"p-3 text-orange-700 font-bold\">う・つ・る ➔ って</td><td class=\"p-3\">会う ➔ 会って / 待つ ➔ 待って / 撮る ➔ 撮って</td></tr>\n        <tr><td class=\"p-3 text-orange-700 font-bold\">ぬ・む・ぶ ➔ んで</td><td class=\"p-3\">飲む ➔ 飲んで / 遊ぶ ➔ 遊んで</td></tr>\n        <tr><td class=\"p-3 text-orange-700 font-bold\">く ➔ いて</td><td class=\"p-3\">書く ➔ 書いて / 聞く ➔ 聞いて / 歩く ➔ 歩いて</td></tr>\n        <tr><td class=\"p-3 text-orange-700 font-bold\">ぐ ➔ いで</td><td class=\"p-3\">泳ぐ ➔ 泳いで</td></tr>\n        <tr><td class=\"p-3 text-orange-700 font-bold\">す ➔ して</td><td class=\"p-3\">話す ➔ 話して</td></tr>\n        <tr><td class=\"p-3 text-rose-700 font-bold\">★ 예외 1그룹</td><td class=\"p-3\">帰る ➔ 帰って / 入る ➔ 入って / 知る ➔ 知って</td></tr>\n        <tr><td class=\"p-3 text-rose-700 font-bold\">★ 예외 行く</td><td class=\"p-3\">行く ➔ <b>行って</b> (行いて ✕)</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹<br>(1단 동사)</td><td class=\"p-3 text-emerald-700 font-bold\">る를 떼고 + て</td><td class=\"p-3\">見る ➔ 見て / 起きる ➔ 起きて / 食べる ➔ 食べて / 寝る ➔ 寝て</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹<br>(불규칙)</td><td class=\"p-3 text-indigo-700 font-bold\">통째로 암기</td><td class=\"p-3\">来る ➔ 来(き)て / する ➔ して / 勉強する ➔ 勉強して</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 text-xs\">\n    <div class=\"p-4 rounded-2xl bg-orange-50/60 border border-orange-200 space-y-1.5\">\n      <div class=\"font-extrabold text-orange-800\">～て います (~하고 있습니다)</div>\n      <div class=\"font-jp text-slate-800\">学校の 前で 友達を 待って います。</div>\n      <div class=\"text-slate-500\">학교 앞에서 친구를 기다리고 있습니다.</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1.5\">\n      <div class=\"font-extrabold text-sky-800\">～て ください (~해 주세요)</div>\n      <div class=\"font-jp text-slate-800\">写真を 撮って ください。</div>\n      <div class=\"text-slate-500\">사진을 찍어 주세요.</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-1.5\">\n      <div class=\"font-extrabold text-emerald-800\">～てから (~하고 나서)</div>\n      <div class=\"font-jp text-slate-800\">朝ご飯を 食べてから 会社へ 行きます。</div>\n      <div class=\"text-slate-500\">아침밥을 먹고 나서 회사에 갑니다.</div>\n    </div>\n  </div>\n</div>\n<div data-te2-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-violet-700 bg-violet-50 px-3 py-1 rounded-full\">다이스키 (하) 3과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① て형 활용 Ⅱ</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">て형 뒤에 붙여서 \"해 보다 · 해 두다 · 해 버리다 · 해도 된다 · 하면 안 된다 · 하고만 있다\"를 만듭니다.</p>\n  </div>\n  <table class=\"w-full text-sm font-jp border border-slate-200\">\n    <tbody class=\"divide-y divide-slate-100\">\n      <tr><td class=\"p-3 font-bold text-violet-700\">～て みる</td><td class=\"p-3 font-sans\">~해 보다</td><td class=\"p-3\">食べて みる</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～て おく</td><td class=\"p-3 font-sans\">~해 놓다(두다)</td><td class=\"p-3\">食べて おく</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～て いる + 명사</td><td class=\"p-3 font-sans\">~하고 있는 + 명사</td><td class=\"p-3\">食べて いる 人</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～て しまう</td><td class=\"p-3 font-sans\">~해 버리다</td><td class=\"p-3\">食べて しまう</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～ても いいです</td><td class=\"p-3 font-sans\">~해도 됩니다</td><td class=\"p-3\">食べても いいです</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～ては いけません</td><td class=\"p-3 font-sans\">~해서는 안 됩니다</td><td class=\"p-3\">食べては いけません</td></tr>\n      <tr><td class=\"p-3 font-bold text-violet-700\">～て ばかり いる</td><td class=\"p-3 font-sans\">~하고만 있다</td><td class=\"p-3\">一日中 食べて ばかり いる</td></tr>\n    </tbody>\n  </table>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-violet-50/60 border border-violet-200 space-y-1.5\">\n      <div class=\"font-extrabold text-violet-800 font-sans\">② ～て しまう (~해 버리다)</div>\n      <div>妹が 私の パンを 食べて しまいました。<span class=\"font-sans text-slate-500\">(완료)</span></div>\n      <div>家に ある ビールを 全部 飲んで しまいました。<span class=\"font-sans text-slate-500\">(완료)</span></div>\n      <div>忙しくて 宿題を 忘れて しまいました。<span class=\"font-sans text-slate-500\">(유감·후회)</span></div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1.5\">\n      <div class=\"font-extrabold text-sky-800 font-sans\">④ ～ても いいです / ～ては いけません</div>\n      <div>ひらがなで 書いても いいですか。</div>\n      <div>日本語で 話しても いいですか。</div>\n      <div>ここで 写真を 撮っては いけません。</div>\n      <div class=\"font-sans text-slate-500\">대답: はい、~ても いいです / いいえ、~ては いけません</div>\n    </div>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\n    <div class=\"space-y-2\">\n      <h3 class=\"text-lg font-extrabold text-slate-900\">③ ～たい / ～たがる</h3>\n      <table class=\"w-full text-sm font-jp border border-slate-200 text-center\">\n        <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-2\">1·2인칭 (~하고 싶다)</th><th class=\"p-2\">3인칭 (~하고 싶어하다)</th></tr></thead>\n        <tbody class=\"divide-y divide-slate-100\">\n          <tr><td class=\"p-2\">行きたい</td><td class=\"p-2 text-violet-700 font-bold\">行きたがる</td></tr>\n          <tr><td class=\"p-2\">会いたい</td><td class=\"p-2 text-violet-700 font-bold\">会いたがる</td></tr>\n          <tr><td class=\"p-2\">勉強したい</td><td class=\"p-2 text-violet-700 font-bold\">勉強したがる</td></tr>\n        </tbody>\n      </table>\n      <div class=\"text-xs font-jp text-slate-700\">私は 英語<b>が</b> 勉強したいです。/ 弟は 英語<b>を</b> 勉強したがって います。</div>\n    </div>\n    <div class=\"space-y-2\">\n      <h3 class=\"text-lg font-extrabold text-slate-900\">[참고] ほしい / ほしがる · ～がる</h3>\n      <table class=\"w-full text-sm font-jp border border-slate-200 text-center\">\n        <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-2\">1·2인칭</th><th class=\"p-2\">3인칭 (~해하다)</th></tr></thead>\n        <tbody class=\"divide-y divide-slate-100\">\n          <tr><td class=\"p-2\">ほしい</td><td class=\"p-2 text-violet-700 font-bold\">ほしがる</td></tr>\n          <tr><td class=\"p-2\">こわい</td><td class=\"p-2 text-violet-700 font-bold\">こわがる</td></tr>\n          <tr><td class=\"p-2\">難しい</td><td class=\"p-2 text-violet-700 font-bold\">難しがる</td></tr>\n        </tbody>\n      </table>\n      <div class=\"text-xs font-jp text-slate-700\">私は デジカメ<b>が</b> ほしいです。/ キムさんは デジカメ<b>を</b> ほしがって います。</div>\n    </div>\n  </div>\n\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• 남(3인칭)의 희망에 ~たい ✕ → キムさんは 行きたがって います ⭕</div>\n    <div>• ほしい는 が, ほしがる는 を: デジカメが ほしい / デジカメを ほしがる</div>\n    <div>• 금지 대답은 「いいえ、~ては いけません」 / 撮っては (撮っちゃ = 회화체)</div>\n    <div>• 一日中 寝て ばかり います = \"하루 종일 자기만 한다\" (불만·비난의 느낌)</div>\n  </div>\n</div>\n</div>\n<div data-ta-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-teal-700 bg-teal-50 px-3 py-1 rounded-full\">다이스키 (하) 4과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① 동사의 た형 (~했다)</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">た형은 て형과 만드는 법이 똑같습니다. て ➔ た, で ➔ だ 로만 바꾸면 됩니다.</p>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">그룹</th><th class=\"p-3 text-left\">규칙</th><th class=\"p-3 text-left\">예</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold align-top\" rowspan=\"7\">1그룹<br>(5단동사)</td><td class=\"p-3 font-bold text-teal-700\">う・つ・る ➔ った</td><td class=\"p-3\">会う ➔ 会った</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700\">ぬ・む・ぶ ➔ んだ</td><td class=\"p-3\">飲む ➔ 飲んだ</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700\">く ➔ いた</td><td class=\"p-3\">書く ➔ 書いた</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700\">ぐ ➔ いだ</td><td class=\"p-3\">泳ぐ ➔ 泳いだ</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700\">す ➔ した</td><td class=\"p-3\">話す ➔ 話した</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">★ 帰る ➔ 帰った</td><td class=\"p-3\">예외 1그룹</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">(예외) ★ 行く ➔ 行った</td><td class=\"p-3\">行いた ✕</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹</td><td class=\"p-3 font-bold text-emerald-700\">る를 떼고 + た</td><td class=\"p-3\">見る ➔ 見た / 起きる ➔ 起きた / 食べる ➔ 食べた / 寝る ➔ 寝た</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹</td><td class=\"p-3 font-bold text-indigo-700\">来る ➔ 来た / する ➔ した</td><td class=\"p-3\">来(く)る ➔ 来(き)た / 勉強する ➔ 勉強した</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"space-y-3\">\n    <h3 class=\"text-xl font-extrabold text-slate-900\">② た형 문형</h3>\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-bold text-teal-700 whitespace-nowrap\">～た ことが あります</td><td class=\"p-3 font-sans whitespace-nowrap\">~한 적이 있습니다 (경험)</td>\n            <td class=\"p-3\">この 本を 読んだ ことが あります。<br>あの 映画を 見た ことが ありますか。<br>アメリカへ 行った ことは 一度も ありません。</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700 whitespace-nowrap\">～た 方が いいです</td><td class=\"p-3 font-sans whitespace-nowrap\">~하는 편이 좋습니다 (충고)</td>\n            <td class=\"p-3\">手紙より 電話を した 方が いいです。<br>それは 先生に 聞いた 方が いいです。<br>タクシーより バスに 乗った 方が いいです。</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700 whitespace-nowrap\">～た ばかりです</td><td class=\"p-3 font-sans whitespace-nowrap\">막 ~했습니다 / ~한 지 얼마 안 됐습니다</td>\n            <td class=\"p-3\">私は 韓国へ 来た ばかりです。<br>この 木は 最近 できた ばかりです。<br>今 着いた ばかりです。</td></tr>\n        <tr><td class=\"p-3 font-bold text-teal-700 whitespace-nowrap\">～た + 명사</td><td class=\"p-3 font-sans whitespace-nowrap\">~한(했던) + 명사</td>\n            <td class=\"p-3\">日本へ 行った 時 (일본에 갔을 때)</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"space-y-3\">\n    <h3 class=\"text-xl font-extrabold text-slate-900\">③ 보통형 과거 (일기체) — 읽어 봅시다!</h3>\n    <table class=\"w-full text-sm font-jp border border-slate-200 text-center\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-2\">품사</th><th class=\"p-2\">정중형 과거</th><th class=\"p-2\">보통형 과거</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-2 font-sans\">동사</td><td class=\"p-2\">食べました / 読みました</td><td class=\"p-2 text-teal-700 font-bold\">食べた / 読んだ</td></tr>\n        <tr><td class=\"p-2 font-sans\">い형용사</td><td class=\"p-2\">忙しかったです</td><td class=\"p-2 text-teal-700 font-bold\">忙しかった</td></tr>\n        <tr><td class=\"p-2 font-sans\">な형용사</td><td class=\"p-2\">大事でした</td><td class=\"p-2 text-teal-700 font-bold\">大事だった</td></tr>\n        <tr><td class=\"p-2 font-sans\">명사</td><td class=\"p-2\">一日でした</td><td class=\"p-2 text-teal-700 font-bold\">一日だった</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• 行く ➔ 行った (行いた ✕) / 来る ➔ 来(き)た / 泳ぐ ➔ 泳いだ (泳いた ✕)</div>\n    <div>• 경험이 없을 때: ~た ことは 一度も ありません (한 번도 없습니다)</div>\n    <div>• ~た 方が いい 는 과거형이지만 뜻은 현재 충고 \"~하는 편이 좋다\"</div>\n    <div>• ~た ばかり = 막 ~했다 (방금 / 얼마 안 됨). 3과 ~て ばかり いる(~하고만 있다)와 구분!</div>\n  </div>\n</div>\n</div>\n<div data-tari-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-full\">다이스키 (하) 5과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① 동사의 たり형 (~하거나, ~하기도 하고)</h3>\n    <p class=\"text-xs text-slate-500 mt-1\">た형에 り만 붙이면 됩니다. 「~たり ~たり する」로 여러 동작 중 몇 가지를 예로 듭니다.</p>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">그룹</th><th class=\"p-3 text-left\">규칙</th><th class=\"p-3 text-left\">예</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold align-top\" rowspan=\"6\">1그룹</td><td class=\"p-3 font-bold text-amber-700\">う・つ・る ➔ ったり</td><td class=\"p-3\">会う ➔ 会ったり</td></tr>\n        <tr><td class=\"p-3 font-bold text-amber-700\">ぬ・む・ぶ ➔ んだり</td><td class=\"p-3\">飲む ➔ 飲んだり</td></tr>\n        <tr><td class=\"p-3 font-bold text-amber-700\">く ➔ いたり</td><td class=\"p-3\">書く ➔ 書いたり</td></tr>\n        <tr><td class=\"p-3 font-bold text-amber-700\">ぐ ➔ いだり</td><td class=\"p-3\">泳ぐ ➔ 泳いだり</td></tr>\n        <tr><td class=\"p-3 font-bold text-amber-700\">す ➔ したり</td><td class=\"p-3\">話す ➔ 話したり</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">★ 帰る ➔ 帰ったり</td><td class=\"p-3\">예외 1그룹 / 行く ➔ 行ったり</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹</td><td class=\"p-3 font-bold text-emerald-700\">る를 떼고 + たり</td><td class=\"p-3\">見たり / 起きたり / 食べたり / 寝たり</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹</td><td class=\"p-3 font-bold text-indigo-700\">来たり / したり</td><td class=\"p-3\">来(き)たり / 勉強したり</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\n    <div class=\"space-y-2\">\n      <h3 class=\"text-lg font-extrabold text-slate-900\">② ~たり 「~이기도 하고」 (명사·형용사)</h3>\n      <table class=\"w-full text-sm font-jp border border-slate-200\">\n        <tbody class=\"divide-y divide-slate-100\">\n          <tr><td class=\"p-2 font-sans\">명사</td><td class=\"p-2\">명사 + だったり</td><td class=\"p-2\">会社員だったり</td></tr>\n          <tr><td class=\"p-2 font-sans\">い형용사</td><td class=\"p-2\">い ➔ かったり</td><td class=\"p-2\">暑かったり</td></tr>\n          <tr><td class=\"p-2 font-sans\">な형용사</td><td class=\"p-2\">だ ➔ だったり</td><td class=\"p-2\">まじめだったり</td></tr>\n          <tr><td class=\"p-2 font-sans\">동사</td><td class=\"p-2\">たり형</td><td class=\"p-2\">映画を 見たり</td></tr>\n        </tbody>\n      </table>\n      <div class=\"text-xs font-jp text-slate-700 space-y-0.5\">\n        <div>朝食は パンだったり ご飯だったり します。</div>\n        <div>値段は 高かったり 安かったり します。</div>\n        <div>★ 家の 前を 行ったり 来たり します。<span class=\"font-sans text-rose-600\">(来たり 行ったり ✕)</span></div>\n      </div>\n    </div>\n    <div class=\"space-y-2\">\n      <h3 class=\"text-lg font-extrabold text-slate-900\">③ ~かも しれません (~일지도 모릅니다)</h3>\n      <table class=\"w-full text-sm font-jp border border-slate-200\">\n        <tbody class=\"divide-y divide-slate-100\">\n          <tr><td class=\"p-2 font-sans\">명사</td><td class=\"p-2\">명사 + かも しれません</td><td class=\"p-2\">休みかも しれません</td></tr>\n          <tr><td class=\"p-2 font-sans\">い형용사</td><td class=\"p-2\">~い + かも しれません</td><td class=\"p-2\">安いかも しれません</td></tr>\n          <tr><td class=\"p-2 font-sans\">な형용사</td><td class=\"p-2\">だ를 빼고 + かも しれません</td><td class=\"p-2\">親切かも しれません</td></tr>\n          <tr><td class=\"p-2 font-sans\">동사</td><td class=\"p-2\">기본형 + かも しれません</td><td class=\"p-2\">日本へ 行くかも しれません</td></tr>\n        </tbody>\n      </table>\n      <div class=\"text-xs font-jp text-slate-700 space-y-0.5\">\n        <div>日本へ 行った 方が いいかも しれません。</div>\n        <div>あの 部屋が 静かかも しれません。</div>\n        <div>明日は 雨が 降るかも しれません。</div>\n      </div>\n    </div>\n  </div>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1\">\n      <div class=\"font-extrabold text-sky-800 font-sans\">④ 「~」と いう (~라고 하는)</div>\n      <div>「心」と いう 小説を 読んだ ことが ありますか。</div>\n      <div>「田中」と いう 人を 知って いますか。</div>\n      <div>昨日、「友達」と いう ドラマを 見ました。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-1\">\n      <div class=\"font-extrabold text-emerald-800 font-sans\">⑤ やる (하다, 회화체) · 기본형 + 前に</div>\n      <div>その ドラマは 今 テレビで やって います。</div>\n      <div>田中さん、やって みて ください。/ 一度 やって みます。</div>\n      <div>パーティーへ 行く 前に デパートへ 行きました。<span class=\"font-sans text-slate-500\">(가기 전에)</span></div>\n    </div>\n  </div>\n\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• ~たり는 보통 두 번 쓰고 끝에 する: 見たり 聞いたり します (見たり 聞きます ✕)</div>\n    <div>• な형용사·명사 + かもしれない 에는 だ가 없음: 静かかも (静かだかも ✕)</div>\n    <div>• ~前に 앞은 기본형: 行く 前に (行った 前に ✕) / 명사는 の: 食事の 前に</div>\n  </div>\n</div>\n</div>\n<div data-kanou-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-cyan-700 bg-cyan-50 px-3 py-1 rounded-full\">다이스키 (하) 6과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① 동사의 가능형 (~할 수 있다)</h3>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">그룹</th><th class=\"p-3 text-left\">규칙</th><th class=\"p-3 text-left\">예</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\">1그룹 (5단동사)</td><td class=\"p-3 font-bold text-cyan-700\">u단 ➔ e단 + る</td>\n            <td class=\"p-3\">飲む ➔ 飲める / 話す ➔ 話せる / 行く ➔ 行ける / ★ 帰る ➔ 帰れる</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹 (1단동사)</td><td class=\"p-3 font-bold text-emerald-700\">る ➔ られる</td>\n            <td class=\"p-3\">見る ➔ 見られる / 起きる ➔ 起きられる / 食べる ➔ 食べられる / 寝る ➔ 寝られる</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹</td><td class=\"p-3 font-bold text-indigo-700\">来る ➔ 来(こ)られる / する ➔ できる</td>\n            <td class=\"p-3\">運転する ➔ 運転できる</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-cyan-50/60 border border-cyan-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-cyan-800\">가능형 예문</div>\n      <div>カタカナが 書けますか。</div><div>好きな 人に 好きだと 言えますか。</div>\n      <div>学校で 何が できますか。</div><div>ごめんなさい、明日から 出張なので 来られません。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-amber-50/60 border border-amber-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-amber-800\">[참고] ~が + 가능형 = ~を + 기본형 + ことが できる</div>\n      <div>ひらがなが 読める ＝ ひらがなを 読む ことが できる。</div>\n      <div>英語が 教えられる ＝ 英語を 教える ことが できる。</div>\n    </div>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-sky-800\">② ~なら (~라면)</div>\n      <div>コンビニなら あそこに あります。</div><div>スポーツなら 木村さんです。</div><div>ソウルデパートなら 三番出口です。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-emerald-800\">③ ~に する (~로 하다)</div>\n      <div>A: メニューは 何に しますか。 B: 私は ジュースに します。</div>\n      <div>A: 場所は どこに しましょうか。 B: 上野公園に しましょう。</div>\n    </div>\n  </div>\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• 来る의 가능형은 来(こ)られる (来(き)られる ✕) · する ➔ できる (しられる ✕)</div>\n    <div>• 가능형 앞 대상은 보통 が: 日本語が 話せます (日本語を 話せます도 쓰지만 시험은 が)</div>\n    <div>• 帰る는 예외 1그룹 ➔ 帰れる (帰られる ✕) · 20歳(はたち) 以上 ↔ 未満</div>\n  </div>\n</div>\n</div>\n<div data-nai-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-rose-700 bg-rose-50 px-3 py-1 rounded-full\">다이스키 (하) 7과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① 동사의 부정형 (ない형)</h3>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">그룹</th><th class=\"p-3 text-left\">규칙</th><th class=\"p-3 text-left\">예</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\">1그룹 (5단동사)</td><td class=\"p-3 font-bold text-rose-700 font-sans\">u단 ➔ a단 + ない<br><span class=\"text-xs\">(う로 끝나면 う ➔ わ)</span></td>\n            <td class=\"p-3\">会う ➔ 会わない (会あない ✕) / 読む ➔ 読まない / ★ 帰る ➔ 帰らない<br><span class=\"text-xs text-slate-500\">ある ➔ ない (あらない ✕)</span></td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹 (1단동사)</td><td class=\"p-3 font-bold text-emerald-700\">る ➔ ない</td>\n            <td class=\"p-3\">いる ➔ いない / 見る ➔ 見ない / 食べる ➔ 食べない</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹</td><td class=\"p-3 font-bold text-indigo-700\">来る ➔ 来(こ)ない / する ➔ しない</td>\n            <td class=\"p-3\">運転する ➔ 運転しない</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <div class=\"font-extrabold text-slate-800 mb-2\">② ない형 활용 문법</div>\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-bold text-rose-700\">~ないで ください</td><td class=\"p-3 font-sans\">~하지 말아 주세요</td><td class=\"p-3\">食べないで ください</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">~ない 方が いいです</td><td class=\"p-3 font-sans\">~하지 않는 편이 좋습니다</td><td class=\"p-3\">食べない 方が いいです</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">~なければ なりません</td><td class=\"p-3 font-sans\">~하지 않으면 안 됩니다 (~해야 합니다)</td><td class=\"p-3\">食べなければ なりません</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">~なくても いいです</td><td class=\"p-3 font-sans\">~하지 않아도 됩니다</td><td class=\"p-3\">食べなくても いいです</td></tr>\n        <tr><td class=\"p-3 font-bold text-rose-700\">~ないで</td><td class=\"p-3 font-sans\">~하지 않고 (나열)</td><td class=\"p-3\">食べないで</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-rose-50/60 border border-rose-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-rose-800\">③ ~なければ なりません / いけません</div>\n      <div>一生懸命 勉強しなければ なりません。</div><div>会社では 制服を 着なければ なりません。</div><div>7時までに 着かなければ いけません。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-sky-800\">④ ~なくても いいです</div>\n      <div>日本語で 話さなくても いいです。</div><div>明日は バイトに 来なくても いいです。</div><div>仕事を やめなくても いいです。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-amber-50/60 border border-amber-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-amber-800\">⑤ ~ないで ください</div>\n      <div>ここで たばこを 吸わないで ください。</div><div>ここで 写真を 撮らないで ください。</div><div>ビールを 飲んで 車を 運転しないで ください。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-emerald-800\">⑥ ~んです (~인 것입니다, ~인데요: 회화체)</div>\n      <div>[명사] 明日は キムさんの 誕生日なんです。</div><div>[な형용사] 交通は 便利なんです。</div>\n      <div>[い형용사] とても おいしいんです。</div><div>[동사] 暇な 時は 何を するんですか。よく わからないんです。</div>\n    </div>\n  </div>\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• う로 끝나는 동사는 う ➔ わ: 会う ➔ 会わない · 吸う ➔ 吸わない · 払う ➔ 払わない (会あない ✕)</div>\n    <div>• 来る ➔ 来(こ)ない / ある ➔ ない (あらない ✕) / ★ 帰る ➔ 帰らない (帰ない ✕)</div>\n    <div>• ~に 会う (~를 만나다) · ~に 乗る (~를 타다): 조사 に!</div>\n  </div>\n</div>\n</div>\n<div data-ikou-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-teal-700 bg-teal-50 px-3 py-1 rounded-full\">다이스키 (하) 8과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① そうだ 용법: 전문(伝聞) vs 추측·양태</h3>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\"></th><th class=\"p-3 text-left\">전문 そうだ (~라고 한다)</th><th class=\"p-3 text-left\">추측·양태 そうだ (~인 것 같다)</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\">명사</td><td class=\"p-3\">명사 + だ + そうだ<br>韓国人だそうです</td><td class=\"p-3 text-rose-600 font-bold\">✕</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">い형용사</td><td class=\"p-3\">~い + そうだ<br>おいしいそうです (맛있다고 합니다)</td><td class=\"p-3\">~い + そうだ (い 탈락)<br>おいしそうです (맛있을 것 같습니다)</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">な형용사</td><td class=\"p-3\">~だ + そうだ<br>まじめだそうです</td><td class=\"p-3\">~だ + そうだ (だ 탈락)<br>まじめそうです</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">동사</td><td class=\"p-3\">기본체 + そうだ<br>雨が 降るそうです</td><td class=\"p-3\">ます형 + そうだ<br>雨が 降りそうです</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-amber-50/60 border border-amber-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-amber-800\">※ いい와 ない에 붙는 추측 そうだ</div>\n      <div>いい ➔ よさそうだ (○) / いさそうだ (✕) : 性格が よさそうですね。</div>\n      <div>ない ➔ なさそうだ (○) / なそうだ (✕) : お金は あまり なさそうです。</div>\n      <div>忙しく なさそうです。(바쁘지 않아 보입니다)</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-sky-800\">[참고] 전문 そうだ는 시제·부정도 그대로</div>\n      <div>おいしいそうです (기본형) / おいしくないそうです (부정형)</div>\n      <div>おいしかったそうです (과거형) / おいしくなかったそうです (과거부정형)</div>\n      <div>青木さんは 10時に 出発したそうです。 / 山田さんは 残業で 行けないそうです。</div>\n    </div>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <div class=\"font-extrabold text-slate-800 mb-2\">② 동사의 의지형</div>\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\">1그룹 (5단동사)</td><td class=\"p-3 font-bold text-teal-700 font-sans\">u단 ➔ o단 + う</td><td class=\"p-3\">会う ➔ 会おう / 行く ➔ 行こう / ★ 帰る ➔ 帰ろう</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹 (1단동사)</td><td class=\"p-3 font-bold text-emerald-700\">る ➔ よう</td><td class=\"p-3\">見る ➔ 見よう / 起きる ➔ 起きよう / 食べる ➔ 食べよう</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹</td><td class=\"p-3 font-bold text-indigo-700\">来る ➔ 来(こ)よう / する ➔ しよう</td><td class=\"p-3\">結婚する ➔ 結婚しよう</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-teal-50/60 border border-teal-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-teal-800\">~(よ)うと 思います (~하려고 합니다)</div>\n      <div>木村さんに 日本語で 手紙を 書こうと 思います。</div><div>毎日 単語を 五つずつ 覚えようと 思います。</div>\n      <div class=\"font-sans text-slate-500\">의지형만 쓰면 ~하자 (권유·다짐·독백): 一生懸命 勉強しよう。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-indigo-50/60 border border-indigo-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-indigo-800\">③ つもり (확실하지 않은 주관적인 생각·예정)</div>\n      <div>土曜日に 友達と 映画を 見る つもりです。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-violet-50/60 border border-violet-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-violet-800\">④ 予定 (확정적인 예정)</div>\n      <div>汽車は 3時に 出発する 予定です。</div>\n    </div>\n  </div>\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• おいしいそうです (맛있다고 한다: 전문) ↔ おいしそうです (맛있어 보인다: 추측) — い 하나 차이!</div>\n    <div>• 降るそうです (온다고 한다) ↔ 降りそうです (올 것 같다) / 명사에는 추측 そうだ ✕ (学生そうです ✕)</div>\n    <div>• いい ➔ よさそう · ない ➔ なさそう / 来る ➔ 来(こ)よう · 帰る ➔ 帰ろう</div>\n  </div>\n</div>\n</div>\n<div data-you-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-violet-700 bg-violet-50 px-3 py-1 rounded-full\">다이스키 (하) 9과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① ようだ · みたいだ (비유 · 추측) &amp; ② らしい (추측 · ~답다)</h3>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <div class=\"font-extrabold text-slate-800 mb-2\">접속 비교표: そうだ · ようだ · みたいだ · らしい</div>\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\">\n        <tr>\n          <th class=\"p-3 text-left\">품사</th>\n          <th class=\"p-3 text-left\">そうだ (전문)</th>\n          <th class=\"p-3 text-left\">そうだ (추측)</th>\n          <th class=\"p-3 text-left text-violet-700\">ようだ</th>\n          <th class=\"p-3 text-left text-violet-700\">みたいだ (회화)</th>\n          <th class=\"p-3 text-left text-indigo-700\">らしい</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr>\n          <td class=\"p-3 font-sans font-bold\">명사(N)</td>\n          <td class=\"p-3\">N + だ + そうだ</td>\n          <td class=\"p-3 text-rose-600 font-bold\">✕</td>\n          <td class=\"p-3 font-bold text-violet-700\">N + の + ようだ</td>\n          <td class=\"p-3 font-bold text-violet-700\">N + みたいだ</td>\n          <td class=\"p-3 font-bold text-indigo-700\">N + らしい</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-sans font-bold\">い형용사</td>\n          <td class=\"p-3\">~い + そうだ</td>\n          <td class=\"p-3\">~い(탈락) + そうだ</td>\n          <td class=\"p-3\">~い + ようだ</td>\n          <td class=\"p-3\">~い + みたいだ</td>\n          <td class=\"p-3\">~い + らしい</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-sans font-bold\">な형용사</td>\n          <td class=\"p-3\">~だ + そうだ</td>\n          <td class=\"p-3\">~だ(탈락) + そうだ</td>\n          <td class=\"p-3 font-bold text-violet-700\">だ ➔ な + ようだ</td>\n          <td class=\"p-3 font-bold text-violet-700\">~だ(탈락) + みたいだ</td>\n          <td class=\"p-3 font-bold text-indigo-700\">~だ(탈락) + らしい</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-sans font-bold\">동사(V)</td>\n          <td class=\"p-3\">기본체 + そうだ</td>\n          <td class=\"p-3\">ます형 + そうだ</td>\n          <td class=\"p-3\">기본체 + ようだ</td>\n          <td class=\"p-3\">기본체 + みたいだ</td>\n          <td class=\"p-3\">기본체 + らしい</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-violet-50/60 border border-violet-200 space-y-1.5\">\n      <div class=\"font-extrabold font-sans text-violet-800\">① ようだ / みたいだ — 비유 &amp; 주관적 추측</div>\n      <div><b>비유 (마치 ~와 같다):</b> まるで 夢のようです。（＝夢みたいです）</div>\n      <div><b>명사 + の + ようだ:</b> 今日の かっこうは まるで 学生の ようですね。</div>\n      <div><b>추측 (감각·근거에 의한 주관적 추측):</b> 明日は 雪が 降るようです。</div>\n      <div><b>회화체 みたいだ:</b> どうも 風邪を 引いたみたいです。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-indigo-50/60 border border-indigo-200 space-y-1.5\">\n      <div class=\"font-extrabold font-sans text-indigo-800\">② らしい — 불확실한 전문·추측 &amp; 「~답다」</div>\n      <div><b>추측 (~인 것 같다 / ~다고 한다):</b> あの 歌手は かなり 有名らしいです。</div>\n      <div><b>추측 (동사·형용사):</b> 来週から 寒く なるらしいです。</div>\n      <div><b>명사 + らしい (~답다):</b> 私は 男らしくて まじめな 人が 好きです。</div>\n      <div><b>~답지 않다:</b> それは 学生らしく ない 行動です。</div>\n    </div>\n  </div>\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• 명사 + ようだ는 반드시 <b>の</b> 필요 (学生のようです ○ / 学生ようです ✕) ↔ みたいだ는 の 없음 (学生みたいです ○)</div>\n    <div>• な형용사 + ようだ는 <b>な</b> (静かなようです ○) ↔ みたいだ·らしい는 だ 탈락 (静かみたいです · 有名らしいです ○)</div>\n    <div>• らしい는 い형용사처럼 활용: 男らしい ➔ 男らしくて (~답고) / 学生らしく ない (~답지 않은)</div>\n  </div>\n</div>\n</div>\n<div data-ba-section class=\"mt-6\">\n<div class=\"bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200 space-y-8\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <span class=\"text-xs font-bold text-sky-700 bg-sky-50 px-3 py-1 rounded-full\">다이스키 (하) 10과 핵심 문법</span>\n    <h3 class=\"text-2xl font-extrabold text-slate-900 mt-2\">① 가정형 (ば) &amp; ② 4대 조건표현 [と · ば · たら · なら]</h3>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <div class=\"font-extrabold text-slate-800 mb-2\">① 가정형 ば 만들기</div>\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-sans font-bold\">い형용사</td><td class=\"p-3 font-bold text-sky-700\">い ➔ ければ</td><td class=\"p-3\">安い ➔ 安ければ / ★ いい ➔ よければ / ない ➔ なければ</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">な형용사</td><td class=\"p-3 font-bold text-sky-700\">だ ➔ ならば</td><td class=\"p-3\">まじめだ ➔ まじめならば / 便利だ ➔ 便利ならば</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">1그룹 동사</td><td class=\"p-3 font-bold text-sky-700 font-sans\">u단 ➔ e단 + ば</td><td class=\"p-3\">会う ➔ 会えば / 持つ ➔ 持てば / ★ 帰る ➔ 帰れば</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">2그룹 동사</td><td class=\"p-3 font-bold text-emerald-700\">る ➔ れば</td><td class=\"p-3\">見る ➔ 見れば / 食べる ➔ 食べれば / 教える ➔ 教えれば</td></tr>\n        <tr><td class=\"p-3 font-sans font-bold\">3그룹 동사</td><td class=\"p-3 font-bold text-indigo-700\">来る ➔ 来(く)れば / する ➔ すれば</td><td class=\"p-3\">運転する ➔ 運転すれば / 連絡する ➔ 連絡すれば</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"overflow-x-auto\">\n    <div class=\"font-extrabold text-slate-800 mb-2\">② 4대 가정·조건 표현 비교 [と · ば · たら · なら]</div>\n    <table class=\"w-full text-sm font-jp border border-slate-200\">\n      <thead class=\"bg-slate-50 text-xs text-slate-600 font-sans\"><tr><th class=\"p-3 text-left\">표현</th><th class=\"p-3 text-left\">접속</th><th class=\"p-3 text-left\">용법 및 예문</th></tr></thead>\n      <tbody class=\"divide-y divide-slate-100\">\n        <tr><td class=\"p-3 font-bold text-sky-700\">と</td><td class=\"p-3\">원형 + と</td><td class=\"p-3\">당연한 원리·자연현상·기계조작·길 안내 (뒤에 의지·명령 ✕)<br>冬に なると 寒く なります。 / この 道を 左に 曲がると 本屋が あります。</td></tr>\n        <tr><td class=\"p-3 font-bold text-emerald-700\">ば</td><td class=\"p-3\">~ければ / ~ならば / e단+ば</td><td class=\"p-3\">가정 조건·일반적 법칙·「~ば ~ほど」<br>天気が よければ 行きます。 / この 小説は 読めば 読むほど おもしろく なります。</td></tr>\n        <tr><td class=\"p-3 font-bold text-amber-700\">たら</td><td class=\"p-3\">た형 + ら (명사·な: だったら)</td><td class=\"p-3\">폭넓은 가정·확정 조건 (+ 의지·희망·명령·의뢰 ○) / 의외의 발견<br>明日 雨が 降ったら 家で 休みたいです。 / 電話してみたら イさんは 寝て いました。</td></tr>\n        <tr><td class=\"p-3 font-bold text-violet-700\">なら</td><td class=\"p-3\">명사·な어간 / い·동사 원형 + なら</td><td class=\"p-3\">상대의 말·화제를 받아 조언·제안 (~라면)<br>頭が 痛いなら この 薬を 飲んだ 方が いいですよ。</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-jp\">\n    <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-sky-800\">③ ~ば ~ほど (~하면 ~할수록)</div>\n      <div><b>い형용사:</b> かわいければ かわいいほど いいです。</div>\n      <div><b>な형용사:</b> 便利ならば 便利なほど いいです。</div>\n      <div><b>동사:</b> 読めば 読むほど おもしろく なります。 / 会えば 会うほど 好きに なります。</div>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-1\">\n      <div class=\"font-extrabold font-sans text-emerald-800\">④ 見える (보이다)</div>\n      <div><b>명사 + が 見える:</b> この 道を 少し 歩くと 病院が 見えます。</div>\n      <div><b>い형용사 く + 見える:</b> 本当に 40歳ですか。若く 見えますね。</div>\n      <div class=\"font-sans text-slate-500\">자연스럽게 눈에 들어옴 (조사 <b>が</b> 사용)</div>\n    </div>\n  </div>\n  <div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-jp space-y-1\">\n    <div class=\"font-sans font-bold\">⚠️ 시험 단골 함정</div>\n    <div>• いい ➔ <b>よければ</b> / よかったら (いければ ✕)</div>\n    <div>• 来る(くる) ➔ <b>来れば(くれば)</b> (きれば ✕) / 帰る(예외 1그룹) ➔ <b>帰れば</b></div>\n    <div>• ~と 뒤에는 명령·의뢰·희망 표현이 올 수 없다 (그런 문장은 <b>~たら</b> 사용!)</div>\n  </div>\n</div>\n</div>",
  "conjugationItems": [
   {
    "cat": "3그룹 (불규칙)",
    "dict": "する",
    "dictHira": "する",
    "kr": "하다",
-   "rule": "규칙 없이 통째로 암기: する ➔ します | て형: する ➔ して (3그룹 불규칙) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "규칙 없이 통째로 암기: する ➔ します | て형: する ➔ して (3그룹 불규칙) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "し",
    "stemHira": "し",
    "forms": [
@@ -1895,6 +2135,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "するようです",
+     "hira": "するようです",
+     "kr": "하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "するみたいです",
+     "hira": "するみたいです",
+     "kr": "하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "するらしいです",
+     "hira": "するらしいです",
+     "kr": "한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "すれば",
+     "hira": "すれば",
+     "kr": "하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "すると",
+     "hira": "すると",
+     "kr": "하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "したら",
+     "hira": "したら",
+     "kr": "하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "するなら",
+     "hira": "するなら",
+     "kr": "한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -1904,7 +2207,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "勉強する",
    "dictHira": "べんきょうする",
    "kr": "공부하다",
-   "rule": "명사 + する 복합동사: する ➔ します | て형: する ➔ して (3그룹 불규칙) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "명사 + する 복합동사: する ➔ します | て형: する ➔ して (3그룹 불규칙) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "勉強し",
    "stemHira": "べんきょうし",
    "forms": [
@@ -2273,6 +2576,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "勉強するようです",
+     "hira": "べんきょうするようです",
+     "kr": "공부하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "勉強するみたいです",
+     "hira": "べんきょうするみたいです",
+     "kr": "공부하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "勉強するらしいです",
+     "hira": "べんきょうするらしいです",
+     "kr": "공부한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "勉強すれば",
+     "hira": "べんきょうすれば",
+     "kr": "공부하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "勉強すると",
+     "hira": "べんきょうすると",
+     "kr": "공부하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "勉強したら",
+     "hira": "べんきょうしたら",
+     "kr": "공부하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "勉強するなら",
+     "hira": "べんきょうするなら",
+     "kr": "공부한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -2282,7 +2648,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "来る",
    "dictHira": "くる",
    "kr": "오다",
-   "rule": "불규칙 변형 주의: 来(く)る ➔ 来(き)ます (발음이 く에서 き로 변함!) | て형: 来(く)る ➔ 来(き)て (3그룹 불규칙) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "불규칙 변형 주의: 来(く)る ➔ 来(き)ます (발음이 く에서 き로 변함!) | て형: 来(く)る ➔ 来(き)て (3그룹 불규칙) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "来",
    "stemHira": "き",
    "forms": [
@@ -2643,6 +3009,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "来るようです",
+     "hira": "くるようです",
+     "kr": "오는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "来るみたいです",
+     "hira": "くるみたいです",
+     "kr": "오는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "来るらしいです",
+     "hira": "くるらしいです",
+     "kr": "온다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "来れば",
+     "hira": "くれば",
+     "kr": "오면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "来ると",
+     "hira": "くると",
+     "kr": "오면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "来たら",
+     "hira": "きたら",
+     "kr": "오면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "来るなら",
+     "hira": "くるなら",
+     "kr": "온다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -2653,7 +3082,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "よやくする",
    "kr": "예약하다",
    "kr_base": "예약하다",
-   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "予約し",
    "stemHira": "よやくし",
    "forms": [
@@ -3022,6 +3451,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "予約するようです",
+     "hira": "よやくするようです",
+     "kr": "예약하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "予約するみたいです",
+     "hira": "よやくするみたいです",
+     "kr": "예약하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "予約するらしいです",
+     "hira": "よやくするらしいです",
+     "kr": "예약한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "予約すれば",
+     "hira": "よやくすれば",
+     "kr": "예약하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "予約すると",
+     "hira": "よやくすると",
+     "kr": "예약하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "予約したら",
+     "hira": "よやくしたら",
+     "kr": "예약하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "予約するなら",
+     "hira": "よやくするなら",
+     "kr": "예약한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h2"
@@ -3032,7 +3524,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "うんてんする",
    "kr": "운전하다",
    "kr_base": "운전하다",
-   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "運転し",
    "stemHira": "うんてんし",
    "forms": [
@@ -3401,6 +3893,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "運転するようです",
+     "hira": "うんてんするようです",
+     "kr": "운전하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "運転するみたいです",
+     "hira": "うんてんするみたいです",
+     "kr": "운전하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "運転するらしいです",
+     "hira": "うんてんするらしいです",
+     "kr": "운전한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "運転すれば",
+     "hira": "うんてんすれば",
+     "kr": "운전하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "運転すると",
+     "hira": "うんてんすると",
+     "kr": "운전하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "運転したら",
+     "hira": "うんてんしたら",
+     "kr": "운전하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "運転するなら",
+     "hira": "うんてんするなら",
+     "kr": "운전한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 8,
@@ -3412,7 +3967,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "けっこんする",
    "kr": "결혼하다",
    "kr_base": "결혼하다",
-   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "結婚し",
    "stemHira": "けっこんし",
    "forms": [
@@ -3781,6 +4336,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "結婚するようです",
+     "hira": "けっこんするようです",
+     "kr": "결혼하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "結婚するみたいです",
+     "hira": "けっこんするみたいです",
+     "kr": "결혼하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "結婚するらしいです",
+     "hira": "けっこんするらしいです",
+     "kr": "결혼한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "結婚すれば",
+     "hira": "けっこんすれば",
+     "kr": "결혼하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "結婚すると",
+     "hira": "けっこんすると",
+     "kr": "결혼하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "結婚したら",
+     "hira": "けっこんしたら",
+     "kr": "결혼하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "結婚するなら",
+     "hira": "けっこんするなら",
+     "kr": "결혼한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
@@ -3792,7 +4410,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "しゅっぱつする",
    "kr": "출발하다",
    "kr_base": "출발하다",
-   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "出発し",
    "stemHira": "しゅっぱつし",
    "forms": [
@@ -4161,17 +4779,1409 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "出発するようです",
+     "hira": "しゅっぱつするようです",
+     "kr": "출발하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "出発するみたいです",
+     "hira": "しゅっぱつするみたいです",
+     "kr": "출발하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "出発するらしいです",
+     "hira": "しゅっぱつするらしいです",
+     "kr": "출발한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "出発すれば",
+     "hira": "しゅっぱつすれば",
+     "kr": "출발하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "出発すると",
+     "hira": "しゅっぱつすると",
+     "kr": "출발하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "出発したら",
+     "hira": "しゅっぱつしたら",
+     "kr": "출발하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "出発するなら",
+     "hira": "しゅっぱつするなら",
+     "kr": "출발한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
    "fromLesson": "h8"
   },
   {
+   "cat": "3그룹 (불규칙)",
+   "dict": "卒業する",
+   "dictHira": "そつぎょうする",
+   "kr": "졸업하다",
+   "kr_base": "졸업하다",
+   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "卒業し",
+   "stemHira": "そつぎょうし",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "卒業します",
+     "hira": "そつぎょうします",
+     "kr": "졸업합니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "卒業しません",
+     "hira": "そつぎょうしません",
+     "kr": "졸업하지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "卒業しました",
+     "hira": "そつぎょうしました",
+     "kr": "졸업했습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "卒業しませんでした",
+     "hira": "そつぎょうしませんでした",
+     "kr": "졸업하지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "卒業したいです",
+     "hira": "そつぎょうしたいです",
+     "kr": "졸업하고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "卒業しに行きます",
+     "hira": "そつぎょうしにいきます",
+     "kr": "졸업하러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "卒業しましょう",
+     "hira": "そつぎょうしましょう",
+     "kr": "졸업합시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "卒業しませんか",
+     "hira": "そつぎょうしませんか",
+     "kr": "졸업하지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "卒業して",
+     "hira": "そつぎょうして",
+     "kr": "졸업하고 / 졸업해서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "卒業しています",
+     "hira": "そつぎょうしています",
+     "kr": "졸업하고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "卒業してください",
+     "hira": "そつぎょうしてください",
+     "kr": "졸업해 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "卒業してから",
+     "hira": "そつぎょうしてから",
+     "kr": "졸업하고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "卒業してみます",
+     "hira": "そつぎょうしてみます",
+     "kr": "졸업해 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "卒業しておきます",
+     "hira": "そつぎょうしておきます",
+     "kr": "졸업해 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "卒業してしまいました",
+     "hira": "そつぎょうしてしまいました",
+     "kr": "졸업해 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "卒業してもいいです",
+     "hira": "そつぎょうしてもいいです",
+     "kr": "졸업해도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "卒業してはいけません",
+     "hira": "そつぎょうしてはいけません",
+     "kr": "졸업해서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "卒業してばかりいます",
+     "hira": "そつぎょうしてばかりいます",
+     "kr": "졸업하고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "卒業したがっています",
+     "hira": "そつぎょうしたがっています",
+     "kr": "졸업하고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "卒業した",
+     "hira": "そつぎょうした",
+     "kr": "졸업했다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "卒業したことがあります",
+     "hira": "そつぎょうしたことがあります",
+     "kr": "졸업한 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "卒業した方がいいです",
+     "hira": "そつぎょうしたほうがいいです",
+     "kr": "졸업하는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "卒業したばかりです",
+     "hira": "そつぎょうしたばかりです",
+     "kr": "막 졸업했습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "卒業したり します",
+     "hira": "そつぎょうしたり します",
+     "kr": "졸업하기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "卒業するかも しれません",
+     "hira": "そつぎょうするかも しれません",
+     "kr": "졸업할지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "卒業する 前に",
+     "hira": "そつぎょうする まえに",
+     "kr": "졸업하기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "卒業できる",
+     "hira": "そつぎょうできる",
+     "kr": "졸업할 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "卒業できます",
+     "hira": "そつぎょうできます",
+     "kr": "졸업할 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "卒業できません",
+     "hira": "そつぎょうできません",
+     "kr": "졸업할 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "卒業することが できます",
+     "hira": "そつぎょうすることが できます",
+     "kr": "졸업할 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "卒業しない",
+     "hira": "そつぎょうしない",
+     "kr": "졸업하지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "卒業しないで ください",
+     "hira": "そつぎょうしないで ください",
+     "kr": "졸업하지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "卒業しない 方が いいです",
+     "hira": "そつぎょうしない ほうが いいです",
+     "kr": "졸업하지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "卒業しなければ なりません",
+     "hira": "そつぎょうしなければ なりません",
+     "kr": "졸업해야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "卒業しなくても いいです",
+     "hira": "そつぎょうしなくても いいです",
+     "kr": "졸업하지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "卒業しないで",
+     "hira": "そつぎょうしないで",
+     "kr": "졸업하지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "卒業しよう",
+     "hira": "そつぎょうしよう",
+     "kr": "졸업하자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "卒業しようと 思います",
+     "hira": "そつぎょうしようと おもいます",
+     "kr": "졸업하려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "卒業する つもりです",
+     "hira": "そつぎょうする つもりです",
+     "kr": "졸업할 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "卒業する 予定です",
+     "hira": "そつぎょうする よていです",
+     "kr": "졸업할 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "卒業するそうです",
+     "hira": "そつぎょうするそうです",
+     "kr": "졸업한다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "卒業しそうです",
+     "hira": "そつぎょうしそうです",
+     "kr": "졸업할 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "卒業するようです",
+     "hira": "そつぎょうするようです",
+     "kr": "졸업하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "卒業するみたいです",
+     "hira": "そつぎょうするみたいです",
+     "kr": "졸업하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "卒業するらしいです",
+     "hira": "そつぎょうするらしいです",
+     "kr": "졸업한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "卒業すれば",
+     "hira": "そつぎょうすれば",
+     "kr": "졸업하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "卒業すると",
+     "hira": "そつぎょうすると",
+     "kr": "졸업하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "卒業したら",
+     "hira": "そつぎょうしたら",
+     "kr": "졸업하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "卒業するなら",
+     "hira": "そつぎょうするなら",
+     "kr": "졸업한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "h9"
+  },
+  {
+   "cat": "3그룹 (불규칙)",
+   "dict": "留学する",
+   "dictHira": "りゅうがくする",
+   "kr": "유학하다",
+   "kr_base": "유학하다",
+   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "留学し",
+   "stemHira": "りゅうがくし",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "留学します",
+     "hira": "りゅうがくします",
+     "kr": "유학합니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "留学しません",
+     "hira": "りゅうがくしません",
+     "kr": "유학하지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "留学しました",
+     "hira": "りゅうがくしました",
+     "kr": "유학했습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "留学しませんでした",
+     "hira": "りゅうがくしませんでした",
+     "kr": "유학하지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "留学したいです",
+     "hira": "りゅうがくしたいです",
+     "kr": "유학하고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "留学しに行きます",
+     "hira": "りゅうがくしにいきます",
+     "kr": "유학하러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "留学しましょう",
+     "hira": "りゅうがくしましょう",
+     "kr": "유학합시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "留学しませんか",
+     "hira": "りゅうがくしませんか",
+     "kr": "유학하지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "留学して",
+     "hira": "りゅうがくして",
+     "kr": "유학하고 / 유학해서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "留学しています",
+     "hira": "りゅうがくしています",
+     "kr": "유학하고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "留学してください",
+     "hira": "りゅうがくしてください",
+     "kr": "유학해 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "留学してから",
+     "hira": "りゅうがくしてから",
+     "kr": "유학하고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "留学してみます",
+     "hira": "りゅうがくしてみます",
+     "kr": "유학해 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "留学しておきます",
+     "hira": "りゅうがくしておきます",
+     "kr": "유학해 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "留学してしまいました",
+     "hira": "りゅうがくしてしまいました",
+     "kr": "유학해 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "留学してもいいです",
+     "hira": "りゅうがくしてもいいです",
+     "kr": "유학해도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "留学してはいけません",
+     "hira": "りゅうがくしてはいけません",
+     "kr": "유학해서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "留学してばかりいます",
+     "hira": "りゅうがくしてばかりいます",
+     "kr": "유학하고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "留学したがっています",
+     "hira": "りゅうがくしたがっています",
+     "kr": "유학하고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "留学した",
+     "hira": "りゅうがくした",
+     "kr": "유학했다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "留学したことがあります",
+     "hira": "りゅうがくしたことがあります",
+     "kr": "유학한 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "留学した方がいいです",
+     "hira": "りゅうがくしたほうがいいです",
+     "kr": "유학하는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "留学したばかりです",
+     "hira": "りゅうがくしたばかりです",
+     "kr": "막 유학했습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "留学したり します",
+     "hira": "りゅうがくしたり します",
+     "kr": "유학하기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "留学するかも しれません",
+     "hira": "りゅうがくするかも しれません",
+     "kr": "유학할지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "留学する 前に",
+     "hira": "りゅうがくする まえに",
+     "kr": "유학하기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "留学できる",
+     "hira": "りゅうがくできる",
+     "kr": "유학할 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "留学できます",
+     "hira": "りゅうがくできます",
+     "kr": "유학할 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "留学できません",
+     "hira": "りゅうがくできません",
+     "kr": "유학할 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "留学することが できます",
+     "hira": "りゅうがくすることが できます",
+     "kr": "유학할 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "留学しない",
+     "hira": "りゅうがくしない",
+     "kr": "유학하지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "留学しないで ください",
+     "hira": "りゅうがくしないで ください",
+     "kr": "유학하지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "留学しない 方が いいです",
+     "hira": "りゅうがくしない ほうが いいです",
+     "kr": "유학하지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "留学しなければ なりません",
+     "hira": "りゅうがくしなければ なりません",
+     "kr": "유학해야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "留学しなくても いいです",
+     "hira": "りゅうがくしなくても いいです",
+     "kr": "유학하지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "留学しないで",
+     "hira": "りゅうがくしないで",
+     "kr": "유학하지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "留学しよう",
+     "hira": "りゅうがくしよう",
+     "kr": "유학하자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "留学しようと 思います",
+     "hira": "りゅうがくしようと おもいます",
+     "kr": "유학하려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "留学する つもりです",
+     "hira": "りゅうがくする つもりです",
+     "kr": "유학할 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "留学する 予定です",
+     "hira": "りゅうがくする よていです",
+     "kr": "유학할 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "留学するそうです",
+     "hira": "りゅうがくするそうです",
+     "kr": "유학한다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "留学しそうです",
+     "hira": "りゅうがくしそうです",
+     "kr": "유학할 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "留学するようです",
+     "hira": "りゅうがくするようです",
+     "kr": "유학하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "留学するみたいです",
+     "hira": "りゅうがくするみたいです",
+     "kr": "유학하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "留学するらしいです",
+     "hira": "りゅうがくするらしいです",
+     "kr": "유학한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "留学すれば",
+     "hira": "りゅうがくすれば",
+     "kr": "유학하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "留学すると",
+     "hira": "りゅうがくすると",
+     "kr": "유학하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "留学したら",
+     "hira": "りゅうがくしたら",
+     "kr": "유학하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "留学するなら",
+     "hira": "りゅうがくするなら",
+     "kr": "유학한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "h9"
+  },
+  {
+   "cat": "3그룹 (불규칙)",
+   "dict": "連絡する",
+   "dictHira": "れんらくする",
+   "kr": "연락하다",
+   "kr_base": "연락하다",
+   "rule": "する ➔ します (3그룹 불규칙: 명사 + する) | て형: する ➔ して (3그룹 불규칙) | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "連絡し",
+   "stemHira": "れんらくし",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "連絡します",
+     "hira": "れんらくします",
+     "kr": "연락합니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "連絡しません",
+     "hira": "れんらくしません",
+     "kr": "연락하지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "連絡しました",
+     "hira": "れんらくしました",
+     "kr": "연락했습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "連絡しませんでした",
+     "hira": "れんらくしませんでした",
+     "kr": "연락하지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "連絡したいです",
+     "hira": "れんらくしたいです",
+     "kr": "연락하고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "連絡しに行きます",
+     "hira": "れんらくしにいきます",
+     "kr": "연락하러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "連絡しましょう",
+     "hira": "れんらくしましょう",
+     "kr": "연락합시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "連絡しませんか",
+     "hira": "れんらくしませんか",
+     "kr": "연락하지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "連絡して",
+     "hira": "れんらくして",
+     "kr": "연락하고 / 연락해서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "連絡しています",
+     "hira": "れんらくしています",
+     "kr": "연락하고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "連絡してください",
+     "hira": "れんらくしてください",
+     "kr": "연락해 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "連絡してから",
+     "hira": "れんらくしてから",
+     "kr": "연락하고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "連絡してみます",
+     "hira": "れんらくしてみます",
+     "kr": "연락해 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "連絡しておきます",
+     "hira": "れんらくしておきます",
+     "kr": "연락해 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "連絡してしまいました",
+     "hira": "れんらくしてしまいました",
+     "kr": "연락해 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "連絡してもいいです",
+     "hira": "れんらくしてもいいです",
+     "kr": "연락해도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "連絡してはいけません",
+     "hira": "れんらくしてはいけません",
+     "kr": "연락해서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "連絡してばかりいます",
+     "hira": "れんらくしてばかりいます",
+     "kr": "연락하고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "連絡したがっています",
+     "hira": "れんらくしたがっています",
+     "kr": "연락하고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "連絡した",
+     "hira": "れんらくした",
+     "kr": "연락했다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "連絡したことがあります",
+     "hira": "れんらくしたことがあります",
+     "kr": "연락한 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "連絡した方がいいです",
+     "hira": "れんらくしたほうがいいです",
+     "kr": "연락하는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "連絡したばかりです",
+     "hira": "れんらくしたばかりです",
+     "kr": "막 연락했습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "連絡したり します",
+     "hira": "れんらくしたり します",
+     "kr": "연락하기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "連絡するかも しれません",
+     "hira": "れんらくするかも しれません",
+     "kr": "연락할지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "連絡する 前に",
+     "hira": "れんらくする まえに",
+     "kr": "연락하기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "連絡できる",
+     "hira": "れんらくできる",
+     "kr": "연락할 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "連絡できます",
+     "hira": "れんらくできます",
+     "kr": "연락할 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "連絡できません",
+     "hira": "れんらくできません",
+     "kr": "연락할 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "連絡することが できます",
+     "hira": "れんらくすることが できます",
+     "kr": "연락할 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "連絡しない",
+     "hira": "れんらくしない",
+     "kr": "연락하지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "連絡しないで ください",
+     "hira": "れんらくしないで ください",
+     "kr": "연락하지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "連絡しない 方が いいです",
+     "hira": "れんらくしない ほうが いいです",
+     "kr": "연락하지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "連絡しなければ なりません",
+     "hira": "れんらくしなければ なりません",
+     "kr": "연락해야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "連絡しなくても いいです",
+     "hira": "れんらくしなくても いいです",
+     "kr": "연락하지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "連絡しないで",
+     "hira": "れんらくしないで",
+     "kr": "연락하지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "連絡しよう",
+     "hira": "れんらくしよう",
+     "kr": "연락하자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "連絡しようと 思います",
+     "hira": "れんらくしようと おもいます",
+     "kr": "연락하려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "連絡する つもりです",
+     "hira": "れんらくする つもりです",
+     "kr": "연락할 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "連絡する 予定です",
+     "hira": "れんらくする よていです",
+     "kr": "연락할 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "連絡するそうです",
+     "hira": "れんらくするそうです",
+     "kr": "연락한다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "連絡しそうです",
+     "hira": "れんらくしそうです",
+     "kr": "연락할 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "連絡するようです",
+     "hira": "れんらくするようです",
+     "kr": "연락하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "連絡するみたいです",
+     "hira": "れんらくするみたいです",
+     "kr": "연락하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "連絡するらしいです",
+     "hira": "れんらくするらしいです",
+     "kr": "연락한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "連絡すれば",
+     "hira": "れんらくすれば",
+     "kr": "연락하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "連絡すると",
+     "hira": "れんらくすると",
+     "kr": "연락하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "連絡したら",
+     "hira": "れんらくしたら",
+     "kr": "연락하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "連絡するなら",
+     "hira": "れんらくするなら",
+     "kr": "연락한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "h10"
+  },
+  {
    "cat": "2그룹 (1단 동사)",
    "dict": "見る",
    "dictHira": "みる",
    "kr": "보다",
-   "rule": "어미 る 앞이 い단(み): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 い단(み): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "見",
    "stemHira": "み",
    "forms": [
@@ -4540,6 +6550,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "見るようです",
+     "hira": "みるようです",
+     "kr": "보는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "見るみたいです",
+     "hira": "みるみたいです",
+     "kr": "보는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "見るらしいです",
+     "hira": "みるらしいです",
+     "kr": "본다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "見れば",
+     "hira": "みれば",
+     "kr": "보면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "見ると",
+     "hira": "みると",
+     "kr": "보면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "見たら",
+     "hira": "みたら",
+     "kr": "보면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "見るなら",
+     "hira": "みるなら",
+     "kr": "본다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -4549,7 +6622,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "起きる",
    "dictHira": "おきる",
    "kr": "일어나다",
-   "rule": "어미 る 앞이 い단(き): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 い단(き): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "起き",
    "stemHira": "おき",
    "forms": [
@@ -4902,6 +6975,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "起きるようです",
+     "hira": "おきるようです",
+     "kr": "일어나는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "起きるみたいです",
+     "hira": "おきるみたいです",
+     "kr": "일어나는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "起きるらしいです",
+     "hira": "おきるらしいです",
+     "kr": "일어난다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "起きれば",
+     "hira": "おきれば",
+     "kr": "일어나면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "起きると",
+     "hira": "おきると",
+     "kr": "일어나면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "起きたら",
+     "hira": "おきたら",
+     "kr": "일어나면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "起きるなら",
+     "hira": "おきるなら",
+     "kr": "일어난다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -4911,7 +7047,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "食べる",
    "dictHira": "たべる",
    "kr": "먹다",
-   "rule": "어미 る 앞이 え단(べ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(べ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "食べ",
    "stemHira": "たべ",
    "forms": [
@@ -5280,6 +7416,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "食べるようです",
+     "hira": "たべるようです",
+     "kr": "먹는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "食べるみたいです",
+     "hira": "たべるみたいです",
+     "kr": "먹는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "食べるらしいです",
+     "hira": "たべるらしいです",
+     "kr": "먹는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "食べれば",
+     "hira": "たべれば",
+     "kr": "먹으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "食べると",
+     "hira": "たべると",
+     "kr": "먹으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "食べたら",
+     "hira": "たべたら",
+     "kr": "먹으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "食べるなら",
+     "hira": "たべるなら",
+     "kr": "먹는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -5289,7 +7488,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "教える",
    "dictHira": "おしえる",
    "kr": "가르치다",
-   "rule": "어미 る 앞이 え단(え): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(え): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "教え",
    "stemHira": "おしえ",
    "forms": [
@@ -5642,6 +7841,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "教えるようです",
+     "hira": "おしえるようです",
+     "kr": "가르치는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "教えるみたいです",
+     "hira": "おしえるみたいです",
+     "kr": "가르치는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "教えるらしいです",
+     "hira": "おしえるらしいです",
+     "kr": "가르친다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "教えれば",
+     "hira": "おしえれば",
+     "kr": "가르치면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "教えると",
+     "hira": "おしえると",
+     "kr": "가르치면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "教えたら",
+     "hira": "おしえたら",
+     "kr": "가르치면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "教えるなら",
+     "hira": "おしえるなら",
+     "kr": "가르친다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -5651,7 +7913,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "寝る",
    "dictHira": "ねる",
    "kr": "자다",
-   "rule": "어미 る 앞이 え단(ね): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(ね): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "寝",
    "stemHira": "ね",
    "forms": [
@@ -6004,6 +8266,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "寝るようです",
+     "hira": "ねるようです",
+     "kr": "자는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "寝るみたいです",
+     "hira": "ねるみたいです",
+     "kr": "자는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "寝るらしいです",
+     "hira": "ねるらしいです",
+     "kr": "잔다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "寝れば",
+     "hira": "ねれば",
+     "kr": "자면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "寝ると",
+     "hira": "ねると",
+     "kr": "자면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "寝たら",
+     "hira": "ねたら",
+     "kr": "자면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "寝るなら",
+     "hira": "ねるなら",
+     "kr": "잔다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -6014,7 +8339,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "あける",
    "kr": "열다",
    "kr_base": "열다",
-   "rule": "어미 る 앞이 え단(け): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(け): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "開け",
    "stemHira": "あけ",
    "forms": [
@@ -6383,6 +8708,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "開けるようです",
+     "hira": "あけるようです",
+     "kr": "여는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "開けるみたいです",
+     "hira": "あけるみたいです",
+     "kr": "여는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "開けるらしいです",
+     "hira": "あけるらしいです",
+     "kr": "연다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "開ければ",
+     "hira": "あければ",
+     "kr": "열면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "開けると",
+     "hira": "あけると",
+     "kr": "열면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "開けたら",
+     "hira": "あけたら",
+     "kr": "열면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "開けるなら",
+     "hira": "あけるなら",
+     "kr": "연다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "15"
@@ -6393,7 +8781,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "つける",
    "kr": "(불을) 켜다",
    "kr_base": "켜다",
-   "rule": "어미 る 앞이 え단(け): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(け): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "つけ",
    "stemHira": "つけ",
    "forms": [
@@ -6762,6 +9150,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "つけるようです",
+     "hira": "つけるようです",
+     "kr": "켜는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "つけるみたいです",
+     "hira": "つけるみたいです",
+     "kr": "켜는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "つけるらしいです",
+     "hira": "つけるらしいです",
+     "kr": "켠다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "つければ",
+     "hira": "つければ",
+     "kr": "켜면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "つけると",
+     "hira": "つけると",
+     "kr": "켜면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "つけたら",
+     "hira": "つけたら",
+     "kr": "켜면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "つけるなら",
+     "hira": "つけるなら",
+     "kr": "켠다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -6772,7 +9223,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "かける",
    "kr": "(안경을) 쓰다",
    "kr_base": "쓰다",
-   "rule": "어미 る 앞이 え단(け): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(け): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "かけ",
    "stemHira": "かけ",
    "forms": [
@@ -7141,6 +9592,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "かけるようです",
+     "hira": "かけるようです",
+     "kr": "쓰는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "かけるみたいです",
+     "hira": "かけるみたいです",
+     "kr": "쓰는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "かけるらしいです",
+     "hira": "かけるらしいです",
+     "kr": "쓴다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "かければ",
+     "hira": "かければ",
+     "kr": "쓰면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "かけると",
+     "hira": "かけると",
+     "kr": "쓰면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "かけたら",
+     "hira": "かけたら",
+     "kr": "쓰면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "かけるなら",
+     "hira": "かけるなら",
+     "kr": "쓴다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h2"
@@ -7151,7 +9665,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "しめる",
    "kr": "(넥타이를) 매다",
    "kr_base": "매다",
-   "rule": "어미 る 앞이 え단(め): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(め): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "しめ",
    "stemHira": "しめ",
    "forms": [
@@ -7520,6 +10034,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "しめるようです",
+     "hira": "しめるようです",
+     "kr": "매는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "しめるみたいです",
+     "hira": "しめるみたいです",
+     "kr": "매는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "しめるらしいです",
+     "hira": "しめるらしいです",
+     "kr": "맨다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "しめれば",
+     "hira": "しめれば",
+     "kr": "매면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "しめると",
+     "hira": "しめると",
+     "kr": "매면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "しめたら",
+     "hira": "しめたら",
+     "kr": "매면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "しめるなら",
+     "hira": "しめるなら",
+     "kr": "맨다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h2"
@@ -7530,7 +10107,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "きる",
    "kr": "(상의를) 입다",
    "kr_base": "입다",
-   "rule": "어미 る 앞이 い단(き): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 い단(き): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "着",
    "stemHira": "き",
    "forms": [
@@ -7899,6 +10476,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "着るようです",
+     "hira": "きるようです",
+     "kr": "입는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "着るみたいです",
+     "hira": "きるみたいです",
+     "kr": "입는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "着るらしいです",
+     "hira": "きるらしいです",
+     "kr": "입는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "着れば",
+     "hira": "きれば",
+     "kr": "입으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "着ると",
+     "hira": "きると",
+     "kr": "입으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "着たら",
+     "hira": "きたら",
+     "kr": "입으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "着るなら",
+     "hira": "きるなら",
+     "kr": "입는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h2"
@@ -7909,7 +10549,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "わすれる",
    "kr": "잊다",
    "kr_base": "잊다",
-   "rule": "어미 る 앞이 え단(れ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(れ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "忘れ",
    "stemHira": "わすれ",
    "forms": [
@@ -8278,6 +10918,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "忘れるようです",
+     "hira": "わすれるようです",
+     "kr": "잊는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "忘れるみたいです",
+     "hira": "わすれるみたいです",
+     "kr": "잊는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "忘れるらしいです",
+     "hira": "わすれるらしいです",
+     "kr": "잊는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "忘れれば",
+     "hira": "わすれれば",
+     "kr": "잊으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "忘れると",
+     "hira": "わすれると",
+     "kr": "잊으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "忘れたら",
+     "hira": "わすれたら",
+     "kr": "잊으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "忘れるなら",
+     "hira": "わすれるなら",
+     "kr": "잊는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -8289,7 +10992,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "とめる",
    "kr": "세우다, 멈추다",
    "kr_base": "세우다",
-   "rule": "어미 る 앞이 え단(め): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(め): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "止め",
    "stemHira": "とめ",
    "forms": [
@@ -8658,6 +11361,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "止めるようです",
+     "hira": "とめるようです",
+     "kr": "세우는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "止めるみたいです",
+     "hira": "とめるみたいです",
+     "kr": "세우는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "止めるらしいです",
+     "hira": "とめるらしいです",
+     "kr": "세운다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "止めれば",
+     "hira": "とめれば",
+     "kr": "세우면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "止めると",
+     "hira": "とめると",
+     "kr": "세우면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "止めたら",
+     "hira": "とめたら",
+     "kr": "세우면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "止めるなら",
+     "hira": "とめるなら",
+     "kr": "세운다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -8669,7 +11435,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "つれる",
    "kr": "데리고 가다 (つれて 行く)",
    "kr_base": "데려가다",
-   "rule": "어미 る 앞이 え단(れ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(れ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "つれ",
    "stemHira": "つれ",
    "forms": [
@@ -9038,6 +11804,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "つれるようです",
+     "hira": "つれるようです",
+     "kr": "데려가는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "つれるみたいです",
+     "hira": "つれるみたいです",
+     "kr": "데려가는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "つれるらしいです",
+     "hira": "つれるらしいです",
+     "kr": "데려간다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "つれれば",
+     "hira": "つれれば",
+     "kr": "데려가면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "つれると",
+     "hira": "つれると",
+     "kr": "데려가면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "つれたら",
+     "hira": "つれたら",
+     "kr": "데려가면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "つれるなら",
+     "hira": "つれるなら",
+     "kr": "데려간다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -9049,7 +11878,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "やせる",
    "kr": "살이 빠지다, 마르다",
    "kr_base": "살이 빠지다",
-   "rule": "어미 る 앞이 え단(せ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(せ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "やせ",
    "stemHira": "やせ",
    "forms": [
@@ -9350,6 +12179,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "やせるようです",
+     "hira": "やせるようです",
+     "kr": "살이 빠지는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "やせるみたいです",
+     "hira": "やせるみたいです",
+     "kr": "살이 빠지는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "やせるらしいです",
+     "hira": "やせるらしいです",
+     "kr": "살이 빠진다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "やせれば",
+     "hira": "やせれば",
+     "kr": "살이 빠지면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "やせると",
+     "hira": "やせると",
+     "kr": "살이 빠지면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "やせたら",
+     "hira": "やせたら",
+     "kr": "살이 빠지면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "やせるなら",
+     "hira": "やせるなら",
+     "kr": "살이 빠진다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -9361,7 +12253,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "はじめる",
    "kr": "시작하다",
    "kr_base": "시작하다",
-   "rule": "어미 る 앞이 え단(め): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(め): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "始め",
    "stemHira": "はじめ",
    "forms": [
@@ -9730,6 +12622,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "始めるようです",
+     "hira": "はじめるようです",
+     "kr": "시작하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "始めるみたいです",
+     "hira": "はじめるみたいです",
+     "kr": "시작하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "始めるらしいです",
+     "hira": "はじめるらしいです",
+     "kr": "시작한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "始めれば",
+     "hira": "はじめれば",
+     "kr": "시작하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "始めると",
+     "hira": "はじめると",
+     "kr": "시작하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "始めたら",
+     "hira": "はじめたら",
+     "kr": "시작하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "始めるなら",
+     "hira": "はじめるなら",
+     "kr": "시작한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 5,
@@ -9741,7 +12696,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "でる",
    "kr": "나가다, 나서다 (うちを 出る)",
    "kr_base": "나서다",
-   "rule": "어미 る 앞이 え단(で): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(で): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "出",
    "stemHira": "で",
    "forms": [
@@ -10110,6 +13065,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "出るようです",
+     "hira": "でるようです",
+     "kr": "나서는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "出るみたいです",
+     "hira": "でるみたいです",
+     "kr": "나서는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "出るらしいです",
+     "hira": "でるらしいです",
+     "kr": "나선다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "出れば",
+     "hira": "でれば",
+     "kr": "나서면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "出ると",
+     "hira": "でると",
+     "kr": "나서면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "出たら",
+     "hira": "でたら",
+     "kr": "나서면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "出るなら",
+     "hira": "でるなら",
+     "kr": "나선다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 5,
@@ -10121,7 +13139,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "やめる",
    "kr": "그만두다 (会社を やめる)",
    "kr_base": "그만두다",
-   "rule": "어미 る 앞이 え단(め): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(め): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "やめ",
    "stemHira": "やめ",
    "forms": [
@@ -10490,6 +13508,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "やめるようです",
+     "hira": "やめるようです",
+     "kr": "그만두는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "やめるみたいです",
+     "hira": "やめるみたいです",
+     "kr": "그만두는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "やめるらしいです",
+     "hira": "やめるらしいです",
+     "kr": "그만둔다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "やめれば",
+     "hira": "やめれば",
+     "kr": "그만두면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "やめると",
+     "hira": "やめると",
+     "kr": "그만두면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "やめたら",
+     "hira": "やめたら",
+     "kr": "그만두면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "やめるなら",
+     "hira": "やめるなら",
+     "kr": "그만둔다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 5,
@@ -10501,7 +13582,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "できる",
    "kr": "생기다, 완성되다 / 할 수 있다",
    "kr_base": "생기다",
-   "rule": "어미 る 앞이 い단(き): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 い단(き): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "でき",
    "stemHira": "でき",
    "forms": [
@@ -10780,6 +13861,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "できるようです",
+     "hira": "できるようです",
+     "kr": "생기는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "できるみたいです",
+     "hira": "できるみたいです",
+     "kr": "생기는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "できるらしいです",
+     "hira": "できるらしいです",
+     "kr": "생긴다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "できれば",
+     "hira": "できれば",
+     "kr": "생기면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "できると",
+     "hira": "できると",
+     "kr": "생기면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "できたら",
+     "hira": "できたら",
+     "kr": "생기면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "できるなら",
+     "hira": "できるなら",
+     "kr": "생긴다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 5,
@@ -10791,7 +13935,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "はれる",
    "kr": "(날씨가) 개다, 맑다",
    "kr_base": "개다",
-   "rule": "어미 る 앞이 え단(れ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 え단(れ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "晴れ",
    "stemHira": "はれ",
    "forms": [
@@ -10958,6 +14102,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "晴れるようです",
+     "hira": "はれるようです",
+     "kr": "개는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "晴れるみたいです",
+     "hira": "はれるみたいです",
+     "kr": "개는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "晴れるらしいです",
+     "hira": "はれるらしいです",
+     "kr": "갠다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "晴れれば",
+     "hira": "はれれば",
+     "kr": "개면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "晴れると",
+     "hira": "はれると",
+     "kr": "개면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "晴れたら",
+     "hira": "はれたら",
+     "kr": "개면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "晴れるなら",
+     "hira": "はれるなら",
+     "kr": "갠다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 6,
@@ -10969,7 +14176,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "うける",
    "kr": "받다, (시험을) 치다, (수업을) 듣다",
    "kr_base": "받다",
-   "rule": "어미 る 앞이 え단(け): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "어미 る 앞이 え단(け): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "受け",
    "stemHira": "うけ",
    "forms": [
@@ -11338,6 +14545,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "受けるようです",
+     "hira": "うけるようです",
+     "kr": "받는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "受けるみたいです",
+     "hira": "うけるみたいです",
+     "kr": "받는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "受けるらしいです",
+     "hira": "うけるらしいです",
+     "kr": "받는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "受ければ",
+     "hira": "うければ",
+     "kr": "받으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "受けると",
+     "hira": "うけると",
+     "kr": "받으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "受けたら",
+     "hira": "うけたら",
+     "kr": "받으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "受けるなら",
+     "hira": "うけるなら",
+     "kr": "받는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
@@ -11349,7 +14619,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "おぼえる",
    "kr": "외우다, 기억하다",
    "kr_base": "외우다",
-   "rule": "어미 る 앞이 え단(え): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "어미 る 앞이 え단(え): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "覚え",
    "stemHira": "おぼえ",
    "forms": [
@@ -11718,6 +14988,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "覚えるようです",
+     "hira": "おぼえるようです",
+     "kr": "외우는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "覚えるみたいです",
+     "hira": "おぼえるみたいです",
+     "kr": "외우는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "覚えるらしいです",
+     "hira": "おぼえるらしいです",
+     "kr": "외운다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "覚えれば",
+     "hira": "おぼえれば",
+     "kr": "외우면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "覚えると",
+     "hira": "おぼえると",
+     "kr": "외우면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "覚えたら",
+     "hira": "おぼえたら",
+     "kr": "외우면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "覚えるなら",
+     "hira": "おぼえるなら",
+     "kr": "외운다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
@@ -11729,7 +15062,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "おちる",
    "kr": "떨어지다",
    "kr_base": "떨어지다",
-   "rule": "어미 る 앞이 い단(ち): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "어미 る 앞이 い단(ち): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "落ち",
    "stemHira": "おち",
    "forms": [
@@ -12098,17 +15431,2295 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "落ちるようです",
+     "hira": "おちるようです",
+     "kr": "떨어지는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "落ちるみたいです",
+     "hira": "おちるみたいです",
+     "kr": "떨어지는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "落ちるらしいです",
+     "hira": "おちるらしいです",
+     "kr": "떨어진다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "落ちれば",
+     "hira": "おちれば",
+     "kr": "떨어지면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "落ちると",
+     "hira": "おちると",
+     "kr": "떨어지면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "落ちたら",
+     "hira": "おちたら",
+     "kr": "떨어지면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "落ちるなら",
+     "hira": "おちるなら",
+     "kr": "떨어진다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
    "fromLesson": "h8"
   },
   {
+   "cat": "2그룹 (1단 동사)",
+   "dict": "続ける",
+   "dictHira": "つづける",
+   "kr": "계속하다",
+   "kr_base": "계속하다",
+   "rule": "어미 る 앞이 え단(け): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "続け",
+   "stemHira": "つづけ",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "続けます",
+     "hira": "つづけます",
+     "kr": "계속합니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "続けません",
+     "hira": "つづけません",
+     "kr": "계속하지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "続けました",
+     "hira": "つづけました",
+     "kr": "계속했습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "続けませんでした",
+     "hira": "つづけませんでした",
+     "kr": "계속하지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "続けたいです",
+     "hira": "つづけたいです",
+     "kr": "계속하고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "続けに行きます",
+     "hira": "つづけにいきます",
+     "kr": "계속하러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "続けましょう",
+     "hira": "つづけましょう",
+     "kr": "계속합시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "続けませんか",
+     "hira": "つづけませんか",
+     "kr": "계속하지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "続けて",
+     "hira": "つづけて",
+     "kr": "계속하고 / 계속해서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "続けています",
+     "hira": "つづけています",
+     "kr": "계속하고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "続けてください",
+     "hira": "つづけてください",
+     "kr": "계속해 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "続けてから",
+     "hira": "つづけてから",
+     "kr": "계속하고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "続けてみます",
+     "hira": "つづけてみます",
+     "kr": "계속해 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "続けておきます",
+     "hira": "つづけておきます",
+     "kr": "계속해 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "続けてしまいました",
+     "hira": "つづけてしまいました",
+     "kr": "계속해 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "続けてもいいです",
+     "hira": "つづけてもいいです",
+     "kr": "계속해도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "続けてはいけません",
+     "hira": "つづけてはいけません",
+     "kr": "계속해서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "続けてばかりいます",
+     "hira": "つづけてばかりいます",
+     "kr": "계속하고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "続けたがっています",
+     "hira": "つづけたがっています",
+     "kr": "계속하고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "続けた",
+     "hira": "つづけた",
+     "kr": "계속했다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "続けたことがあります",
+     "hira": "つづけたことがあります",
+     "kr": "계속한 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "続けた方がいいです",
+     "hira": "つづけたほうがいいです",
+     "kr": "계속하는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "続けたばかりです",
+     "hira": "つづけたばかりです",
+     "kr": "막 계속했습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "続けたり します",
+     "hira": "つづけたり します",
+     "kr": "계속하기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "続けるかも しれません",
+     "hira": "つづけるかも しれません",
+     "kr": "계속할지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "続ける 前に",
+     "hira": "つづける まえに",
+     "kr": "계속하기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "続けられる",
+     "hira": "つづけられる",
+     "kr": "계속할 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "続けられます",
+     "hira": "つづけられます",
+     "kr": "계속할 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "続けられません",
+     "hira": "つづけられません",
+     "kr": "계속할 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "続けることが できます",
+     "hira": "つづけることが できます",
+     "kr": "계속할 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "続けない",
+     "hira": "つづけない",
+     "kr": "계속하지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "続けないで ください",
+     "hira": "つづけないで ください",
+     "kr": "계속하지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "続けない 方が いいです",
+     "hira": "つづけない ほうが いいです",
+     "kr": "계속하지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "続けなければ なりません",
+     "hira": "つづけなければ なりません",
+     "kr": "계속해야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "続けなくても いいです",
+     "hira": "つづけなくても いいです",
+     "kr": "계속하지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "続けないで",
+     "hira": "つづけないで",
+     "kr": "계속하지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "続けよう",
+     "hira": "つづけよう",
+     "kr": "계속하자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "続けようと 思います",
+     "hira": "つづけようと おもいます",
+     "kr": "계속하려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "続ける つもりです",
+     "hira": "つづける つもりです",
+     "kr": "계속할 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "続ける 予定です",
+     "hira": "つづける よていです",
+     "kr": "계속할 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "続けるそうです",
+     "hira": "つづけるそうです",
+     "kr": "계속한다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "続けそうです",
+     "hira": "つづけそうです",
+     "kr": "계속할 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "続けるようです",
+     "hira": "つづけるようです",
+     "kr": "계속하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "続けるみたいです",
+     "hira": "つづけるみたいです",
+     "kr": "계속하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "続けるらしいです",
+     "hira": "つづけるらしいです",
+     "kr": "계속한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "続ければ",
+     "hira": "つづければ",
+     "kr": "계속하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "続けると",
+     "hira": "つづけると",
+     "kr": "계속하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "続けたら",
+     "hira": "つづけたら",
+     "kr": "계속하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "続けるなら",
+     "hira": "つづけるなら",
+     "kr": "계속한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "h9"
+  },
+  {
+   "cat": "2그룹 (1단 동사)",
+   "dict": "借りる",
+   "dictHira": "かりる",
+   "kr": "빌리다",
+   "kr_base": "빌리다",
+   "rule": "어미 る 앞이 い단(り): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "借り",
+   "stemHira": "かり",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "借ります",
+     "hira": "かります",
+     "kr": "빌립니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "借りません",
+     "hira": "かりません",
+     "kr": "빌리지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "借りました",
+     "hira": "かりました",
+     "kr": "빌렸습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "借りませんでした",
+     "hira": "かりませんでした",
+     "kr": "빌리지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "借りたいです",
+     "hira": "かりたいです",
+     "kr": "빌리고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "借りに行きます",
+     "hira": "かりにいきます",
+     "kr": "빌리러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "借りましょう",
+     "hira": "かりましょう",
+     "kr": "빌립시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "借りませんか",
+     "hira": "かりませんか",
+     "kr": "빌리지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "借りて",
+     "hira": "かりて",
+     "kr": "빌리고 / 빌려서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "借りています",
+     "hira": "かりています",
+     "kr": "빌리고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "借りてください",
+     "hira": "かりてください",
+     "kr": "빌려 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "借りてから",
+     "hira": "かりてから",
+     "kr": "빌리고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "借りてみます",
+     "hira": "かりてみます",
+     "kr": "빌려 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "借りておきます",
+     "hira": "かりておきます",
+     "kr": "빌려 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "借りてしまいました",
+     "hira": "かりてしまいました",
+     "kr": "빌려 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "借りてもいいです",
+     "hira": "かりてもいいです",
+     "kr": "빌려도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "借りてはいけません",
+     "hira": "かりてはいけません",
+     "kr": "빌려서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "借りてばかりいます",
+     "hira": "かりてばかりいます",
+     "kr": "빌리고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "借りたがっています",
+     "hira": "かりたがっています",
+     "kr": "빌리고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "借りた",
+     "hira": "かりた",
+     "kr": "빌렸다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "借りたことがあります",
+     "hira": "かりたことがあります",
+     "kr": "빌린 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "借りた方がいいです",
+     "hira": "かりたほうがいいです",
+     "kr": "빌리는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "借りたばかりです",
+     "hira": "かりたばかりです",
+     "kr": "막 빌렸습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "借りたり します",
+     "hira": "かりたり します",
+     "kr": "빌리기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "借りるかも しれません",
+     "hira": "かりるかも しれません",
+     "kr": "빌릴지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "借りる 前に",
+     "hira": "かりる まえに",
+     "kr": "빌리기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "借りられる",
+     "hira": "かりられる",
+     "kr": "빌릴 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "借りられます",
+     "hira": "かりられます",
+     "kr": "빌릴 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "借りられません",
+     "hira": "かりられません",
+     "kr": "빌릴 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "借りることが できます",
+     "hira": "かりることが できます",
+     "kr": "빌릴 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "借りない",
+     "hira": "かりない",
+     "kr": "빌리지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "借りないで ください",
+     "hira": "かりないで ください",
+     "kr": "빌리지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "借りない 方が いいです",
+     "hira": "かりない ほうが いいです",
+     "kr": "빌리지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "借りなければ なりません",
+     "hira": "かりなければ なりません",
+     "kr": "빌려야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "借りなくても いいです",
+     "hira": "かりなくても いいです",
+     "kr": "빌리지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "借りないで",
+     "hira": "かりないで",
+     "kr": "빌리지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "借りよう",
+     "hira": "かりよう",
+     "kr": "빌리자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "借りようと 思います",
+     "hira": "かりようと おもいます",
+     "kr": "빌리려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "借りる つもりです",
+     "hira": "かりる つもりです",
+     "kr": "빌릴 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "借りる 予定です",
+     "hira": "かりる よていです",
+     "kr": "빌릴 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "借りるそうです",
+     "hira": "かりるそうです",
+     "kr": "빌린다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "借りそうです",
+     "hira": "かりそうです",
+     "kr": "빌릴 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "借りるようです",
+     "hira": "かりるようです",
+     "kr": "빌리는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "借りるみたいです",
+     "hira": "かりるみたいです",
+     "kr": "빌리는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "借りるらしいです",
+     "hira": "かりるらしいです",
+     "kr": "빌린다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "借りれば",
+     "hira": "かりれば",
+     "kr": "빌리면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "借りると",
+     "hira": "かりると",
+     "kr": "빌리면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "借りたら",
+     "hira": "かりたら",
+     "kr": "빌리면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "借りるなら",
+     "hira": "かりるなら",
+     "kr": "빌린다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "h10"
+  },
+  {
+   "cat": "2그룹 (1단 동사)",
+   "dict": "過ぎる",
+   "dictHira": "すぎる",
+   "kr": "지나다, 지나치다",
+   "kr_base": "지나다",
+   "rule": "어미 る 앞이 い단(ぎ): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "過ぎ",
+   "stemHira": "すぎ",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "過ぎます",
+     "hira": "すぎます",
+     "kr": "지납니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "過ぎません",
+     "hira": "すぎません",
+     "kr": "지나지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "過ぎました",
+     "hira": "すぎました",
+     "kr": "지났습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "過ぎませんでした",
+     "hira": "すぎませんでした",
+     "kr": "지나지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "過ぎたいです",
+     "hira": "すぎたいです",
+     "kr": "지나고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "過ぎに行きます",
+     "hira": "すぎにいきます",
+     "kr": "지나러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "過ぎましょう",
+     "hira": "すぎましょう",
+     "kr": "지납시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "過ぎませんか",
+     "hira": "すぎませんか",
+     "kr": "지나지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "過ぎて",
+     "hira": "すぎて",
+     "kr": "지나고 / 지나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "過ぎています",
+     "hira": "すぎています",
+     "kr": "지나고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "過ぎてください",
+     "hira": "すぎてください",
+     "kr": "지나 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "過ぎてから",
+     "hira": "すぎてから",
+     "kr": "지나고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "過ぎてみます",
+     "hira": "すぎてみます",
+     "kr": "지나 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "過ぎておきます",
+     "hira": "すぎておきます",
+     "kr": "지나 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "過ぎてしまいました",
+     "hira": "すぎてしまいました",
+     "kr": "지나 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "過ぎてもいいです",
+     "hira": "すぎてもいいです",
+     "kr": "지나도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "過ぎてはいけません",
+     "hira": "すぎてはいけません",
+     "kr": "지나서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "過ぎてばかりいます",
+     "hira": "すぎてばかりいます",
+     "kr": "지나고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "過ぎたがっています",
+     "hira": "すぎたがっています",
+     "kr": "지나고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "過ぎた",
+     "hira": "すぎた",
+     "kr": "지났다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "過ぎたことがあります",
+     "hira": "すぎたことがあります",
+     "kr": "지난 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "過ぎた方がいいです",
+     "hira": "すぎたほうがいいです",
+     "kr": "지나는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "過ぎたばかりです",
+     "hira": "すぎたばかりです",
+     "kr": "막 지났습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "過ぎたり します",
+     "hira": "すぎたり します",
+     "kr": "지나기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "過ぎるかも しれません",
+     "hira": "すぎるかも しれません",
+     "kr": "지날지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "過ぎる 前に",
+     "hira": "すぎる まえに",
+     "kr": "지나기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "過ぎられる",
+     "hira": "すぎられる",
+     "kr": "지날 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "過ぎられます",
+     "hira": "すぎられます",
+     "kr": "지날 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "過ぎられません",
+     "hira": "すぎられません",
+     "kr": "지날 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "過ぎることが できます",
+     "hira": "すぎることが できます",
+     "kr": "지날 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "過ぎない",
+     "hira": "すぎない",
+     "kr": "지나지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "過ぎないで ください",
+     "hira": "すぎないで ください",
+     "kr": "지나지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "過ぎない 方が いいです",
+     "hira": "すぎない ほうが いいです",
+     "kr": "지나지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "過ぎなければ なりません",
+     "hira": "すぎなければ なりません",
+     "kr": "지나야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "過ぎなくても いいです",
+     "hira": "すぎなくても いいです",
+     "kr": "지나지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "過ぎないで",
+     "hira": "すぎないで",
+     "kr": "지나지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "過ぎよう",
+     "hira": "すぎよう",
+     "kr": "지나자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "過ぎようと 思います",
+     "hira": "すぎようと おもいます",
+     "kr": "지나려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "過ぎる つもりです",
+     "hira": "すぎる つもりです",
+     "kr": "지날 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "過ぎる 予定です",
+     "hira": "すぎる よていです",
+     "kr": "지날 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "過ぎるそうです",
+     "hira": "すぎるそうです",
+     "kr": "지난다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "過ぎそうです",
+     "hira": "すぎそうです",
+     "kr": "지날 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "過ぎるようです",
+     "hira": "すぎるようです",
+     "kr": "지나는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "過ぎるみたいです",
+     "hira": "すぎるみたいです",
+     "kr": "지나는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "過ぎるらしいです",
+     "hira": "すぎるらしいです",
+     "kr": "지난다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "過ぎれば",
+     "hira": "すぎれば",
+     "kr": "지나면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "過ぎると",
+     "hira": "すぎると",
+     "kr": "지나면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "過ぎたら",
+     "hira": "すぎたら",
+     "kr": "지나면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "過ぎるなら",
+     "hira": "すぎるなら",
+     "kr": "지난다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "h10"
+  },
+  {
+   "cat": "2그룹 (1단 동사)",
+   "dict": "替える",
+   "dictHira": "かえる",
+   "kr": "바꾸다, 교환하다",
+   "kr_base": "바꾸다",
+   "rule": "어미 る 앞이 え단(え): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "替え",
+   "stemHira": "かえ",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "替えます",
+     "hira": "かえます",
+     "kr": "바꿉니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "替えません",
+     "hira": "かえません",
+     "kr": "바꾸지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "替えました",
+     "hira": "かえました",
+     "kr": "바꿨습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "替えませんでした",
+     "hira": "かえませんでした",
+     "kr": "바꾸지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "替えたいです",
+     "hira": "かえたいです",
+     "kr": "바꾸고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "替えに行きます",
+     "hira": "かえにいきます",
+     "kr": "바꾸러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "替えましょう",
+     "hira": "かえましょう",
+     "kr": "바꿉시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "替えませんか",
+     "hira": "かえませんか",
+     "kr": "바꾸지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "替えて",
+     "hira": "かえて",
+     "kr": "바꾸고 / 바꿔서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "替えています",
+     "hira": "かえています",
+     "kr": "바꾸고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "替えてください",
+     "hira": "かえてください",
+     "kr": "바꿔 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "替えてから",
+     "hira": "かえてから",
+     "kr": "바꾸고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "替えてみます",
+     "hira": "かえてみます",
+     "kr": "바꿔 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "替えておきます",
+     "hira": "かえておきます",
+     "kr": "바꿔 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "替えてしまいました",
+     "hira": "かえてしまいました",
+     "kr": "바꿔 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "替えてもいいです",
+     "hira": "かえてもいいです",
+     "kr": "바꿔도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "替えてはいけません",
+     "hira": "かえてはいけません",
+     "kr": "바꿔서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "替えてばかりいます",
+     "hira": "かえてばかりいます",
+     "kr": "바꾸고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "替えたがっています",
+     "hira": "かえたがっています",
+     "kr": "바꾸고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "替えた",
+     "hira": "かえた",
+     "kr": "바꿨다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "替えたことがあります",
+     "hira": "かえたことがあります",
+     "kr": "바꾼 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "替えた方がいいです",
+     "hira": "かえたほうがいいです",
+     "kr": "바꾸는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "替えたばかりです",
+     "hira": "かえたばかりです",
+     "kr": "막 바꿨습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "替えたり します",
+     "hira": "かえたり します",
+     "kr": "바꾸기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "替えるかも しれません",
+     "hira": "かえるかも しれません",
+     "kr": "바꿀지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "替える 前に",
+     "hira": "かえる まえに",
+     "kr": "바꾸기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "替えられる",
+     "hira": "かえられる",
+     "kr": "바꿀 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "替えられます",
+     "hira": "かえられます",
+     "kr": "바꿀 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "替えられません",
+     "hira": "かえられません",
+     "kr": "바꿀 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "替えることが できます",
+     "hira": "かえることが できます",
+     "kr": "바꿀 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "替えない",
+     "hira": "かえない",
+     "kr": "바꾸지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "替えないで ください",
+     "hira": "かえないで ください",
+     "kr": "바꾸지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "替えない 方が いいです",
+     "hira": "かえない ほうが いいです",
+     "kr": "바꾸지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "替えなければ なりません",
+     "hira": "かえなければ なりません",
+     "kr": "바꿔야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "替えなくても いいです",
+     "hira": "かえなくても いいです",
+     "kr": "바꾸지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "替えないで",
+     "hira": "かえないで",
+     "kr": "바꾸지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "替えよう",
+     "hira": "かえよう",
+     "kr": "바꾸자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "替えようと 思います",
+     "hira": "かえようと おもいます",
+     "kr": "바꾸려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "替える つもりです",
+     "hira": "かえる つもりです",
+     "kr": "바꿀 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "替える 予定です",
+     "hira": "かえる よていです",
+     "kr": "바꿀 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "替えるそうです",
+     "hira": "かえるそうです",
+     "kr": "바꾼다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "替えそうです",
+     "hira": "かえそうです",
+     "kr": "바꿀 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "替えるようです",
+     "hira": "かえるようです",
+     "kr": "바꾸는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "替えるみたいです",
+     "hira": "かえるみたいです",
+     "kr": "바꾸는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "替えるらしいです",
+     "hira": "かえるらしいです",
+     "kr": "바꾼다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "替えれば",
+     "hira": "かえれば",
+     "kr": "바꾸면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "替えると",
+     "hira": "かえると",
+     "kr": "바꾸면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "替えたら",
+     "hira": "かえたら",
+     "kr": "바꾸면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "替えるなら",
+     "hira": "かえるなら",
+     "kr": "바꾼다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "12"
+  },
+  {
+   "cat": "2그룹 (1단 동사)",
+   "dict": "見える",
+   "dictHira": "みえる",
+   "kr": "보이다",
+   "kr_base": "보이다",
+   "rule": "어미 る 앞이 え단(え): 어미 る를 떼고 ます 결합 | て형: 어미 る를 떼고 + て | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "見え",
+   "stemHira": "みえ",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "見えます",
+     "hira": "みえます",
+     "kr": "보입니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "見えません",
+     "hira": "みえません",
+     "kr": "보이지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "見えました",
+     "hira": "みえました",
+     "kr": "보였습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "見えませんでした",
+     "hira": "みえませんでした",
+     "kr": "보이지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "見えたいです",
+     "hira": "みえたいです",
+     "kr": "보이고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "見えに行きます",
+     "hira": "みえにいきます",
+     "kr": "보이러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "見えましょう",
+     "hira": "みえましょう",
+     "kr": "보입시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "見えませんか",
+     "hira": "みえませんか",
+     "kr": "보이지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "見えて",
+     "hira": "みえて",
+     "kr": "보이고 / 보여서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "見えています",
+     "hira": "みえています",
+     "kr": "보이고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "見えてください",
+     "hira": "みえてください",
+     "kr": "보여 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "見えてから",
+     "hira": "みえてから",
+     "kr": "보이고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "見えてみます",
+     "hira": "みえてみます",
+     "kr": "보여 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "見えておきます",
+     "hira": "みえておきます",
+     "kr": "보여 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "見えてしまいました",
+     "hira": "みえてしまいました",
+     "kr": "보여 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "見えてもいいです",
+     "hira": "みえてもいいです",
+     "kr": "보여도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "見えてはいけません",
+     "hira": "みえてはいけません",
+     "kr": "보여서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "見えてばかりいます",
+     "hira": "みえてばかりいます",
+     "kr": "보이고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "見えたがっています",
+     "hira": "みえたがっています",
+     "kr": "보이고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "見えた",
+     "hira": "みえた",
+     "kr": "보였다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "見えたことがあります",
+     "hira": "みえたことがあります",
+     "kr": "보인 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "見えた方がいいです",
+     "hira": "みえたほうがいいです",
+     "kr": "보이는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "見えたばかりです",
+     "hira": "みえたばかりです",
+     "kr": "막 보였습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "見えたり します",
+     "hira": "みえたり します",
+     "kr": "보이기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "見えるかも しれません",
+     "hira": "みえるかも しれません",
+     "kr": "보일지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "見える 前に",
+     "hira": "みえる まえに",
+     "kr": "보이기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "見えられる",
+     "hira": "みえられる",
+     "kr": "보일 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "見えられます",
+     "hira": "みえられます",
+     "kr": "보일 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "見えられません",
+     "hira": "みえられません",
+     "kr": "보일 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "見えることが できます",
+     "hira": "みえることが できます",
+     "kr": "보일 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "見えない",
+     "hira": "みえない",
+     "kr": "보이지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "見えないで ください",
+     "hira": "みえないで ください",
+     "kr": "보이지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "見えない 方が いいです",
+     "hira": "みえない ほうが いいです",
+     "kr": "보이지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "見えなければ なりません",
+     "hira": "みえなければ なりません",
+     "kr": "보여야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "見えなくても いいです",
+     "hira": "みえなくても いいです",
+     "kr": "보이지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "見えないで",
+     "hira": "みえないで",
+     "kr": "보이지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "見えよう",
+     "hira": "みえよう",
+     "kr": "보이자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "見えようと 思います",
+     "hira": "みえようと おもいます",
+     "kr": "보이려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "見える つもりです",
+     "hira": "みえる つもりです",
+     "kr": "보일 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "見える 予定です",
+     "hira": "みえる よていです",
+     "kr": "보일 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "見えるそうです",
+     "hira": "みえるそうです",
+     "kr": "보인다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "見えそうです",
+     "hira": "みえそうです",
+     "kr": "보일 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "見えるようです",
+     "hira": "みえるようです",
+     "kr": "보이는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "見えるみたいです",
+     "hira": "みえるみたいです",
+     "kr": "보이는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "見えるらしいです",
+     "hira": "みえるらしいです",
+     "kr": "보인다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "見えれば",
+     "hira": "みえれば",
+     "kr": "보이면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "見えると",
+     "hira": "みえると",
+     "kr": "보이면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "見えたら",
+     "hira": "みえたら",
+     "kr": "보이면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "見えるなら",
+     "hira": "みえるなら",
+     "kr": "보인다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "h10"
+  },
+  {
    "cat": "1그룹 (5단 동사)",
    "dict": "買う",
    "dictHira": "かう",
    "kr": "사다",
-   "rule": "어미 う ➔ い단(い) + ます | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 う ➔ い단(い) + ます | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "買い",
    "stemHira": "かい",
    "forms": [
@@ -12477,6 +18088,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "買うようです",
+     "hira": "かうようです",
+     "kr": "사는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "買うみたいです",
+     "hira": "かうみたいです",
+     "kr": "사는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "買うらしいです",
+     "hira": "かうらしいです",
+     "kr": "산다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "買えば",
+     "hira": "かえば",
+     "kr": "사면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "買うと",
+     "hira": "かうと",
+     "kr": "사면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "買ったら",
+     "hira": "かったら",
+     "kr": "사면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "買うなら",
+     "hira": "かうなら",
+     "kr": "산다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -12486,7 +18160,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "会う",
    "dictHira": "あう",
    "kr": "만나다",
-   "rule": "어미 う ➔ い단(い) + ます (조사 に와 함께 사용) | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 う ➔ い단(い) + ます (조사 に와 함께 사용) | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "会い",
    "stemHira": "あい",
    "forms": [
@@ -12855,6 +18529,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "会うようです",
+     "hira": "あうようです",
+     "kr": "만나는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "会うみたいです",
+     "hira": "あうみたいです",
+     "kr": "만나는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "会うらしいです",
+     "hira": "あうらしいです",
+     "kr": "만난다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "会えば",
+     "hira": "あえば",
+     "kr": "만나면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "会うと",
+     "hira": "あうと",
+     "kr": "만나면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "会ったら",
+     "hira": "あったら",
+     "kr": "만나면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "会うなら",
+     "hira": "あうなら",
+     "kr": "만난다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -12864,7 +18601,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "行く",
    "dictHira": "いく",
    "kr": "가다",
-   "rule": "어미 く ➔ い단(き) + ます | て형: ⚠️ 예외! 行く ➔ 行って (行いて ✕) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 く ➔ い단(き) + ます | て형: ⚠️ 예외! 行く ➔ 行って (行いて ✕) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "行き",
    "stemHira": "いき",
    "forms": [
@@ -13225,6 +18962,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "行くようです",
+     "hira": "いくようです",
+     "kr": "가는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "行くみたいです",
+     "hira": "いくみたいです",
+     "kr": "가는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "行くらしいです",
+     "hira": "いくらしいです",
+     "kr": "간다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "行けば",
+     "hira": "いけば",
+     "kr": "가면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "行くと",
+     "hira": "いくと",
+     "kr": "가면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "行ったら",
+     "hira": "いったら",
+     "kr": "가면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "行くなら",
+     "hira": "いくなら",
+     "kr": "간다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -13234,7 +19034,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "書く",
    "dictHira": "かく",
    "kr": "쓰다",
-   "rule": "어미 く ➔ い단(き) + ます | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 く ➔ い단(き) + ます | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "書き",
    "stemHira": "かき",
    "forms": [
@@ -13587,6 +19387,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "書くようです",
+     "hira": "かくようです",
+     "kr": "쓰는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "書くみたいです",
+     "hira": "かくみたいです",
+     "kr": "쓰는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "書くらしいです",
+     "hira": "かくらしいです",
+     "kr": "쓴다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "書けば",
+     "hira": "かけば",
+     "kr": "쓰면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "書くと",
+     "hira": "かくと",
+     "kr": "쓰면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "書いたら",
+     "hira": "かいたら",
+     "kr": "쓰면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "書くなら",
+     "hira": "かくなら",
+     "kr": "쓴다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -13596,7 +19459,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "聞く",
    "dictHira": "きく",
    "kr": "듣다 / 묻다",
-   "rule": "어미 く ➔ い단(き) + ます | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 く ➔ い단(き) + ます | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "聞き",
    "stemHira": "きき",
    "forms": [
@@ -13957,6 +19820,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "聞くようです",
+     "hira": "きくようです",
+     "kr": "듣는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "聞くみたいです",
+     "hira": "きくみたいです",
+     "kr": "듣는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "聞くらしいです",
+     "hira": "きくらしいです",
+     "kr": "듣는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "聞けば",
+     "hira": "きけば",
+     "kr": "들으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "聞くと",
+     "hira": "きくと",
+     "kr": "들으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "聞いたら",
+     "hira": "きいたら",
+     "kr": "들으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "聞くなら",
+     "hira": "きくなら",
+     "kr": "듣는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -13966,7 +19892,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "話す",
    "dictHira": "はなす",
    "kr": "이야기하다 / 말하다",
-   "rule": "어미 す ➔ い단(し) + ます | て형: す ➔ して | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 す ➔ い단(し) + ます | て형: す ➔ して | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "話し",
    "stemHira": "はなし",
    "forms": [
@@ -14327,6 +20253,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "話すようです",
+     "hira": "はなすようです",
+     "kr": "이야기하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "話すみたいです",
+     "hira": "はなすみたいです",
+     "kr": "이야기하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "話すらしいです",
+     "hira": "はなすらしいです",
+     "kr": "이야기한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "話せば",
+     "hira": "はなせば",
+     "kr": "이야기하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "話すと",
+     "hira": "はなすと",
+     "kr": "이야기하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "話したら",
+     "hira": "はなしたら",
+     "kr": "이야기하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "話すなら",
+     "hira": "はなすなら",
+     "kr": "이야기한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -14336,7 +20325,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "飲む",
    "dictHira": "のむ",
    "kr": "마시다",
-   "rule": "어미 む ➔ い단(み) + ます | て형: ぬ・む・ぶ ➔ んで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 む ➔ い단(み) + ます | て형: ぬ・む・ぶ ➔ んで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "飲み",
    "stemHira": "のみ",
    "forms": [
@@ -14705,6 +20694,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "飲むようです",
+     "hira": "のむようです",
+     "kr": "마시는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "飲むみたいです",
+     "hira": "のむみたいです",
+     "kr": "마시는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "飲むらしいです",
+     "hira": "のむらしいです",
+     "kr": "마신다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "飲めば",
+     "hira": "のめば",
+     "kr": "마시면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "飲むと",
+     "hira": "のむと",
+     "kr": "마시면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "飲んだら",
+     "hira": "のんだら",
+     "kr": "마시면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "飲むなら",
+     "hira": "のむなら",
+     "kr": "마신다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -14714,7 +20766,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "読む",
    "dictHira": "よむ",
    "kr": "읽다",
-   "rule": "어미 む ➔ い단(み) + ます | て형: ぬ・む・ぶ ➔ んで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 む ➔ い단(み) + ます | て형: ぬ・む・ぶ ➔ んで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "読み",
    "stemHira": "よみ",
    "forms": [
@@ -15067,6 +21119,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "読むようです",
+     "hira": "よむようです",
+     "kr": "읽는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "読むみたいです",
+     "hira": "よむみたいです",
+     "kr": "읽는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "読むらしいです",
+     "hira": "よむらしいです",
+     "kr": "읽는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "読めば",
+     "hira": "よめば",
+     "kr": "읽으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "読むと",
+     "hira": "よむと",
+     "kr": "읽으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "読んだら",
+     "hira": "よんだら",
+     "kr": "읽으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "読むなら",
+     "hira": "よむなら",
+     "kr": "읽는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -15076,7 +21191,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "作る",
    "dictHira": "つくる",
    "kr": "만들다",
-   "rule": "어미 る 앞이 う단(く)이므로 1그룹! る ➔ り + ます | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 う단(く)이므로 1그룹! る ➔ り + ます | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "作り",
    "stemHira": "つくり",
    "forms": [
@@ -15429,6 +21544,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "作るようです",
+     "hira": "つくるようです",
+     "kr": "만드는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "作るみたいです",
+     "hira": "つくるみたいです",
+     "kr": "만드는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "作るらしいです",
+     "hira": "つくるらしいです",
+     "kr": "만든다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "作れば",
+     "hira": "つくれば",
+     "kr": "만들면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "作ると",
+     "hira": "つくると",
+     "kr": "만들면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "作ったら",
+     "hira": "つくったら",
+     "kr": "만들면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "作るなら",
+     "hira": "つくるなら",
+     "kr": "만든다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -15438,7 +21616,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "乗る",
    "dictHira": "のる",
    "kr": "타다",
-   "rule": "어미 る 앞이 お단(の)이므로 1그룹! る ➔ り + ます (조사 に 사용) | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 る 앞이 お단(の)이므로 1그룹! る ➔ り + ます (조사 に 사용) | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "乗り",
    "stemHira": "のり",
    "forms": [
@@ -15791,6 +21969,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "乗るようです",
+     "hira": "のるようです",
+     "kr": "타는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "乗るみたいです",
+     "hira": "のるみたいです",
+     "kr": "타는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "乗るらしいです",
+     "hira": "のるらしいです",
+     "kr": "탄다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "乗れば",
+     "hira": "のれば",
+     "kr": "타면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "乗ると",
+     "hira": "のると",
+     "kr": "타면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "乗ったら",
+     "hira": "のったら",
+     "kr": "타면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "乗るなら",
+     "hira": "のるなら",
+     "kr": "탄다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -15801,7 +22042,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "まつ",
    "kr": "기다리다",
    "kr_base": "기다리다",
-   "rule": "어미 「つ」를 い단 「ち」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「つ」를 い단 「ち」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "待ち",
    "stemHira": "まち",
    "forms": [
@@ -16170,6 +22411,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "待つようです",
+     "hira": "まつようです",
+     "kr": "기다리는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "待つみたいです",
+     "hira": "まつみたいです",
+     "kr": "기다리는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "待つらしいです",
+     "hira": "まつらしいです",
+     "kr": "기다린다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "待てば",
+     "hira": "まてば",
+     "kr": "기다리면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "待つと",
+     "hira": "まつと",
+     "kr": "기다리면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "待ったら",
+     "hira": "まったら",
+     "kr": "기다리면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "待つなら",
+     "hira": "まつなら",
+     "kr": "기다린다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h1"
@@ -16180,7 +22484,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "おわる",
    "kr": "끝나다",
    "kr_base": "끝나다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "終わり",
    "stemHira": "おわり",
    "forms": [
@@ -16433,6 +22737,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "終わるようです",
+     "hira": "おわるようです",
+     "kr": "끝나는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "終わるみたいです",
+     "hira": "おわるみたいです",
+     "kr": "끝나는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "終わるらしいです",
+     "hira": "おわるらしいです",
+     "kr": "끝난다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "終われば",
+     "hira": "おわれば",
+     "kr": "끝나면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "終わると",
+     "hira": "おわると",
+     "kr": "끝나면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "終わったら",
+     "hira": "おわったら",
+     "kr": "끝나면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "終わるなら",
+     "hira": "おわるなら",
+     "kr": "끝난다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h1"
@@ -16443,7 +22810,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "あそぶ",
    "kr": "놀다",
    "kr_base": "놀다",
-   "rule": "어미 「ぶ」를 い단 「び」로 바꾸고 ます 결합 | て형: ぬ・む・ぶ ➔ んで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「ぶ」를 い단 「び」로 바꾸고 ます 결합 | て형: ぬ・む・ぶ ➔ んで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "遊び",
    "stemHira": "あそび",
    "forms": [
@@ -16812,6 +23179,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "遊ぶようです",
+     "hira": "あそぶようです",
+     "kr": "노는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "遊ぶみたいです",
+     "hira": "あそぶみたいです",
+     "kr": "노는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "遊ぶらしいです",
+     "hira": "あそぶらしいです",
+     "kr": "논다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "遊べば",
+     "hira": "あそべば",
+     "kr": "놀면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "遊ぶと",
+     "hira": "あそぶと",
+     "kr": "놀면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "遊んだら",
+     "hira": "あそんだら",
+     "kr": "놀면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "遊ぶなら",
+     "hira": "あそぶなら",
+     "kr": "논다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "14"
@@ -16822,7 +23252,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "あるく",
    "kr": "걷다",
    "kr_base": "걷다",
-   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "歩き",
    "stemHira": "あるき",
    "forms": [
@@ -17191,6 +23621,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "歩くようです",
+     "hira": "あるくようです",
+     "kr": "걷는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "歩くみたいです",
+     "hira": "あるくみたいです",
+     "kr": "걷는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "歩くらしいです",
+     "hira": "あるくらしいです",
+     "kr": "걷는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "歩けば",
+     "hira": "あるけば",
+     "kr": "걸으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "歩くと",
+     "hira": "あるくと",
+     "kr": "걸으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "歩いたら",
+     "hira": "あるいたら",
+     "kr": "걸으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "歩くなら",
+     "hira": "あるくなら",
+     "kr": "걷는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "15"
@@ -17201,7 +23694,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "ひく",
    "kr": "(악기를) 치다·연주하다",
    "kr_base": "치다",
-   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "弾き",
    "stemHira": "ひき",
    "forms": [
@@ -17570,6 +24063,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "弾くようです",
+     "hira": "ひくようです",
+     "kr": "치는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "弾くみたいです",
+     "hira": "ひくみたいです",
+     "kr": "치는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "弾くらしいです",
+     "hira": "ひくらしいです",
+     "kr": "친다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "弾けば",
+     "hira": "ひけば",
+     "kr": "치면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "弾くと",
+     "hira": "ひくと",
+     "kr": "치면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "弾いたら",
+     "hira": "ひいたら",
+     "kr": "치면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "弾くなら",
+     "hira": "ひくなら",
+     "kr": "친다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "15"
@@ -17580,7 +24136,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "あらう",
    "kr": "씻다",
    "kr_base": "씻다",
-   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "洗い",
    "stemHira": "あらい",
    "forms": [
@@ -17949,6 +24505,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "洗うようです",
+     "hira": "あらうようです",
+     "kr": "씻는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "洗うみたいです",
+     "hira": "あらうみたいです",
+     "kr": "씻는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "洗うらしいです",
+     "hira": "あらうらしいです",
+     "kr": "씻는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "洗えば",
+     "hira": "あらえば",
+     "kr": "씻으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "洗うと",
+     "hira": "あらうと",
+     "kr": "씻으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "洗ったら",
+     "hira": "あらったら",
+     "kr": "씻으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "洗うなら",
+     "hira": "あらうなら",
+     "kr": "씻는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h1"
@@ -17959,7 +24578,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "ならう",
    "kr": "배우다",
    "kr_base": "배우다",
-   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "習い",
    "stemHira": "ならい",
    "forms": [
@@ -18328,6 +24947,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "習うようです",
+     "hira": "ならうようです",
+     "kr": "배우는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "習うみたいです",
+     "hira": "ならうみたいです",
+     "kr": "배우는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "習うらしいです",
+     "hira": "ならうらしいです",
+     "kr": "배운다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "習えば",
+     "hira": "ならえば",
+     "kr": "배우면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "習うと",
+     "hira": "ならうと",
+     "kr": "배우면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "習ったら",
+     "hira": "ならったら",
+     "kr": "배우면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "習うなら",
+     "hira": "ならうなら",
+     "kr": "배운다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "15"
@@ -18338,7 +25020,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "とる",
    "kr": "(사진을) 찍다",
    "kr_base": "찍다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "撮り",
    "stemHira": "とり",
    "forms": [
@@ -18707,6 +25389,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "撮るようです",
+     "hira": "とるようです",
+     "kr": "찍는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "撮るみたいです",
+     "hira": "とるみたいです",
+     "kr": "찍는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "撮るらしいです",
+     "hira": "とるらしいです",
+     "kr": "찍는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "撮れば",
+     "hira": "とれば",
+     "kr": "찍으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "撮ると",
+     "hira": "とると",
+     "kr": "찍으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "撮ったら",
+     "hira": "とったら",
+     "kr": "찍으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "撮るなら",
+     "hira": "とるなら",
+     "kr": "찍는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h1"
@@ -18717,7 +25462,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "およぐ",
    "kr": "헤엄치다 / 수영하다",
    "kr_base": "수영하다",
-   "rule": "어미 「ぐ」를 い단 「ぎ」로 바꾸고 ます 결합 | て형: ぐ ➔ いで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「ぐ」를 い단 「ぎ」로 바꾸고 ます 결합 | て형: ぐ ➔ いで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "泳ぎ",
    "stemHira": "およぎ",
    "forms": [
@@ -19086,6 +25831,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "泳ぐようです",
+     "hira": "およぐようです",
+     "kr": "수영하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "泳ぐみたいです",
+     "hira": "およぐみたいです",
+     "kr": "수영하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "泳ぐらしいです",
+     "hira": "およぐらしいです",
+     "kr": "수영한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "泳げば",
+     "hira": "およげば",
+     "kr": "수영하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "泳ぐと",
+     "hira": "およぐと",
+     "kr": "수영하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "泳いだら",
+     "hira": "およいだら",
+     "kr": "수영하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "泳ぐなら",
+     "hira": "およぐなら",
+     "kr": "수영한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h1"
@@ -19096,7 +25904,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "ふる",
    "kr": "(비·눈이) 내리다",
    "kr_base": "내리다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "降り",
    "stemHira": "ふり",
    "forms": [
@@ -19263,6 +26071,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "降るようです",
+     "hira": "ふるようです",
+     "kr": "내리는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "降るみたいです",
+     "hira": "ふるみたいです",
+     "kr": "내리는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "降るらしいです",
+     "hira": "ふるらしいです",
+     "kr": "내린다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "降れば",
+     "hira": "ふれば",
+     "kr": "내리면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "降ると",
+     "hira": "ふると",
+     "kr": "내리면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "降ったら",
+     "hira": "ふったら",
+     "kr": "내리면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "降るなら",
+     "hira": "ふるなら",
+     "kr": "내린다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h2"
@@ -19273,7 +26144,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "ふく",
    "kr": "(바람이) 불다",
    "kr_base": "불다",
-   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "吹き",
    "stemHira": "ふき",
    "forms": [
@@ -19440,6 +26311,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "吹くようです",
+     "hira": "ふくようです",
+     "kr": "부는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "吹くみたいです",
+     "hira": "ふくみたいです",
+     "kr": "부는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "吹くらしいです",
+     "hira": "ふくらしいです",
+     "kr": "분다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "吹けば",
+     "hira": "ふけば",
+     "kr": "불면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "吹くと",
+     "hira": "ふくと",
+     "kr": "불면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "吹いたら",
+     "hira": "ふいたら",
+     "kr": "불면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "吹くなら",
+     "hira": "ふくなら",
+     "kr": "분다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h2"
@@ -19450,7 +26384,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "すむ",
    "kr": "살다 (~に 住む)",
    "kr_base": "살다",
-   "rule": "어미 「む」를 い단 「み」로 바꾸고 ます 결합 | て형: ぬ・む・ぶ ➔ んで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「む」를 い단 「み」로 바꾸고 ます 결합 | て형: ぬ・む・ぶ ➔ んで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "住み",
    "stemHira": "すみ",
    "forms": [
@@ -19819,6 +26753,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "住むようです",
+     "hira": "すむようです",
+     "kr": "사는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "住むみたいです",
+     "hira": "すむみたいです",
+     "kr": "사는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "住むらしいです",
+     "hira": "すむらしいです",
+     "kr": "산다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "住めば",
+     "hira": "すめば",
+     "kr": "살면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "住むと",
+     "hira": "すむと",
+     "kr": "살면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "住んだら",
+     "hira": "すんだら",
+     "kr": "살면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "住むなら",
+     "hira": "すむなら",
+     "kr": "산다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h2"
@@ -19829,7 +26826,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "もつ",
    "kr": "가지다, 들다",
    "kr_base": "가지다",
-   "rule": "어미 「つ」를 い단 「ち」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「つ」를 い단 「ち」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "持ち",
    "stemHira": "もち",
    "forms": [
@@ -20198,6 +27195,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "持つようです",
+     "hira": "もつようです",
+     "kr": "가지는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "持つみたいです",
+     "hira": "もつみたいです",
+     "kr": "가지는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "持つらしいです",
+     "hira": "もつらしいです",
+     "kr": "가진다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "持てば",
+     "hira": "もてば",
+     "kr": "가지면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "持つと",
+     "hira": "もつと",
+     "kr": "가지면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "持ったら",
+     "hira": "もったら",
+     "kr": "가지면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "持つなら",
+     "hira": "もつなら",
+     "kr": "가진다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h2"
@@ -20208,7 +27268,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "かぶる",
    "kr": "(모자를) 쓰다",
    "kr_base": "쓰다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "かぶり",
    "stemHira": "かぶり",
    "forms": [
@@ -20577,6 +27637,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "かぶるようです",
+     "hira": "かぶるようです",
+     "kr": "쓰는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "かぶるみたいです",
+     "hira": "かぶるみたいです",
+     "kr": "쓰는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "かぶるらしいです",
+     "hira": "かぶるらしいです",
+     "kr": "쓴다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "かぶれば",
+     "hira": "かぶれば",
+     "kr": "쓰면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "かぶると",
+     "hira": "かぶると",
+     "kr": "쓰면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "かぶったら",
+     "hira": "かぶったら",
+     "kr": "쓰면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "かぶるなら",
+     "hira": "かぶるなら",
+     "kr": "쓴다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h2"
@@ -20587,7 +27710,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "はく",
    "kr": "(하의·신발을) 입다/신다",
    "kr_base": "신다",
-   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "はき",
    "stemHira": "はき",
    "forms": [
@@ -20956,6 +28079,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "はくようです",
+     "hira": "はくようです",
+     "kr": "신는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "はくみたいです",
+     "hira": "はくみたいです",
+     "kr": "신는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "はくらしいです",
+     "hira": "はくらしいです",
+     "kr": "신는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "はけば",
+     "hira": "はけば",
+     "kr": "신으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "はくと",
+     "hira": "はくと",
+     "kr": "신으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "はいたら",
+     "hira": "はいたら",
+     "kr": "신으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "はくなら",
+     "hira": "はくなら",
+     "kr": "신는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "h2"
@@ -20966,7 +28152,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "すわる",
    "kr": "앉다",
    "kr_base": "앉다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "座り",
    "stemHira": "すわり",
    "forms": [
@@ -21335,6 +28521,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "座るようです",
+     "hira": "すわるようです",
+     "kr": "앉는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "座るみたいです",
+     "hira": "すわるみたいです",
+     "kr": "앉는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "座るらしいです",
+     "hira": "すわるらしいです",
+     "kr": "앉는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "座れば",
+     "hira": "すわれば",
+     "kr": "앉으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "座ると",
+     "hira": "すわると",
+     "kr": "앉으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "座ったら",
+     "hira": "すわったら",
+     "kr": "앉으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "座るなら",
+     "hira": "すわるなら",
+     "kr": "앉는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -21346,7 +28595,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "さがす",
    "kr": "찾다",
    "kr_base": "찾다",
-   "rule": "어미 「す」를 い단 「し」로 바꾸고 ます 결합 | て형: す ➔ して | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「す」를 い단 「し」로 바꾸고 ます 결합 | て형: す ➔ して | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "探し",
    "stemHira": "さがし",
    "forms": [
@@ -21715,6 +28964,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "探すようです",
+     "hira": "さがすようです",
+     "kr": "찾는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "探すみたいです",
+     "hira": "さがすみたいです",
+     "kr": "찾는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "探すらしいです",
+     "hira": "さがすらしいです",
+     "kr": "찾는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "探せば",
+     "hira": "さがせば",
+     "kr": "찾으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "探すと",
+     "hira": "さがすと",
+     "kr": "찾으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "探したら",
+     "hira": "さがしたら",
+     "kr": "찾으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "探すなら",
+     "hira": "さがすなら",
+     "kr": "찾는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -21726,7 +29038,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "なく",
    "kr": "울다",
    "kr_base": "울다",
-   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "泣き",
    "stemHira": "なき",
    "forms": [
@@ -22095,6 +29407,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "泣くようです",
+     "hira": "なくようです",
+     "kr": "우는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "泣くみたいです",
+     "hira": "なくみたいです",
+     "kr": "우는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "泣くらしいです",
+     "hira": "なくらしいです",
+     "kr": "운다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "泣けば",
+     "hira": "なけば",
+     "kr": "울면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "泣くと",
+     "hira": "なくと",
+     "kr": "울면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "泣いたら",
+     "hira": "ないたら",
+     "kr": "울면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "泣くなら",
+     "hira": "なくなら",
+     "kr": "운다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -22106,7 +29481,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "はたらく",
    "kr": "일하다",
    "kr_base": "일하다",
-   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "働き",
    "stemHira": "はたらき",
    "forms": [
@@ -22475,6 +29850,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "働くようです",
+     "hira": "はたらくようです",
+     "kr": "일하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "働くみたいです",
+     "hira": "はたらくみたいです",
+     "kr": "일하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "働くらしいです",
+     "hira": "はたらくらしいです",
+     "kr": "일한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "働けば",
+     "hira": "はたらけば",
+     "kr": "일하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "働くと",
+     "hira": "はたらくと",
+     "kr": "일하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "働いたら",
+     "hira": "はたらいたら",
+     "kr": "일하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "働くなら",
+     "hira": "はたらくなら",
+     "kr": "일한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -22486,7 +29924,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "かよう",
    "kr": "다니다 (~に 通う)",
    "kr_base": "다니다",
-   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "通い",
    "stemHira": "かよい",
    "forms": [
@@ -22855,6 +30293,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "通うようです",
+     "hira": "かようようです",
+     "kr": "다니는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "通うみたいです",
+     "hira": "かようみたいです",
+     "kr": "다니는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "通うらしいです",
+     "hira": "かようらしいです",
+     "kr": "다닌다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "通えば",
+     "hira": "かよえば",
+     "kr": "다니면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "通うと",
+     "hira": "かようと",
+     "kr": "다니면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "通ったら",
+     "hira": "かよったら",
+     "kr": "다니면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "通うなら",
+     "hira": "かようなら",
+     "kr": "다닌다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -22866,7 +30367,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "がんばる",
    "kr": "열심히 하다, 힘내다",
    "kr_base": "힘내다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "頑張り",
    "stemHira": "がんばり",
    "forms": [
@@ -23235,6 +30736,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "頑張るようです",
+     "hira": "がんばるようです",
+     "kr": "힘내는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "頑張るみたいです",
+     "hira": "がんばるみたいです",
+     "kr": "힘내는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "頑張るらしいです",
+     "hira": "がんばるらしいです",
+     "kr": "힘낸다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "頑張れば",
+     "hira": "がんばれば",
+     "kr": "힘내면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "頑張ると",
+     "hira": "がんばると",
+     "kr": "힘내면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "頑張ったら",
+     "hira": "がんばったら",
+     "kr": "힘내면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "頑張るなら",
+     "hira": "がんばるなら",
+     "kr": "힘낸다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -23246,7 +30810,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "しぬ",
    "kr": "죽다 (유일한 ぬ 동사)",
    "kr_base": "죽다",
-   "rule": "어미 「ぬ」를 い단 「に」로 바꾸고 ます 결합 | て형: ぬ・む・ぶ ➔ んで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「ぬ」를 い단 「に」로 바꾸고 ます 결합 | て형: ぬ・む・ぶ ➔ んで | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "死に",
    "stemHira": "しに",
    "forms": [
@@ -23412,6 +30976,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "死ぬようです",
+     "hira": "しぬようです",
+     "kr": "죽는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "死ぬみたいです",
+     "hira": "しぬみたいです",
+     "kr": "죽는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "死ぬらしいです",
+     "hira": "しぬらしいです",
+     "kr": "죽는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "死ねば",
+     "hira": "しねば",
+     "kr": "죽으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "死ぬと",
+     "hira": "しぬと",
+     "kr": "죽으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "死んだら",
+     "hira": "しんだら",
+     "kr": "죽으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "死ぬなら",
+     "hira": "しぬなら",
+     "kr": "죽는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -23423,7 +31050,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "ふとる",
    "kr": "살찌다",
    "kr_base": "살찌다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "太り",
    "stemHira": "ふとり",
    "forms": [
@@ -23724,6 +31351,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "太るようです",
+     "hira": "ふとるようです",
+     "kr": "살찌는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "太るみたいです",
+     "hira": "ふとるみたいです",
+     "kr": "살찌는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "太るらしいです",
+     "hira": "ふとるらしいです",
+     "kr": "살찐다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "太れば",
+     "hira": "ふとれば",
+     "kr": "살찌면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "太ると",
+     "hira": "ふとると",
+     "kr": "살찌면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "太ったら",
+     "hira": "ふとったら",
+     "kr": "살찌면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "太るなら",
+     "hira": "ふとるなら",
+     "kr": "살찐다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 4,
@@ -23735,7 +31425,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "やすむ",
    "kr": "쉬다",
    "kr_base": "쉬다",
-   "rule": "어미 「む」를 い단 「み」로 바꾸고 ます 결합 | て형: ぬ・む・ぶ ➔ んで | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「む」를 い단 「み」로 바꾸고 ます 결합 | て형: ぬ・む・ぶ ➔ んで | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "休み",
    "stemHira": "やすみ",
    "forms": [
@@ -24104,6 +31794,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "休むようです",
+     "hira": "やすむようです",
+     "kr": "쉬는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "休むみたいです",
+     "hira": "やすむみたいです",
+     "kr": "쉬는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "休むらしいです",
+     "hira": "やすむらしいです",
+     "kr": "쉰다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "休めば",
+     "hira": "やすめば",
+     "kr": "쉬면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "休むと",
+     "hira": "やすむと",
+     "kr": "쉬면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "休んだら",
+     "hira": "やすんだら",
+     "kr": "쉬면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "休むなら",
+     "hira": "やすむなら",
+     "kr": "쉰다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 5,
@@ -24115,7 +31868,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "つく",
    "kr": "도착하다 (~に 着く)",
    "kr_base": "도착하다",
-   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "着き",
    "stemHira": "つき",
    "forms": [
@@ -24484,6 +32237,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "着くようです",
+     "hira": "つくようです",
+     "kr": "도착하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "着くみたいです",
+     "hira": "つくみたいです",
+     "kr": "도착하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "着くらしいです",
+     "hira": "つくらしいです",
+     "kr": "도착한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "着けば",
+     "hira": "つけば",
+     "kr": "도착하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "着くと",
+     "hira": "つくと",
+     "kr": "도착하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "着いたら",
+     "hira": "ついたら",
+     "kr": "도착하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "着くなら",
+     "hira": "つくなら",
+     "kr": "도착한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 5,
@@ -24495,7 +32311,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "わらう",
    "kr": "웃다",
    "kr_base": "웃다",
-   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "笑い",
    "stemHira": "わらい",
    "forms": [
@@ -24864,6 +32680,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "笑うようです",
+     "hira": "わらうようです",
+     "kr": "웃는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "笑うみたいです",
+     "hira": "わらうみたいです",
+     "kr": "웃는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "笑うらしいです",
+     "hira": "わらうらしいです",
+     "kr": "웃는다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "笑えば",
+     "hira": "わらえば",
+     "kr": "웃으면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "笑うと",
+     "hira": "わらうと",
+     "kr": "웃으면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "笑ったら",
+     "hira": "わらったら",
+     "kr": "웃으면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "笑うなら",
+     "hira": "わらうなら",
+     "kr": "웃는다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 6,
@@ -24875,7 +32754,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "くもる",
    "kr": "흐리다",
    "kr_base": "흐리다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "曇り",
    "stemHira": "くもり",
    "forms": [
@@ -25042,6 +32921,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "曇るようです",
+     "hira": "くもるようです",
+     "kr": "흐리는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "曇るみたいです",
+     "hira": "くもるみたいです",
+     "kr": "흐리는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "曇るらしいです",
+     "hira": "くもるらしいです",
+     "kr": "흐린다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "曇れば",
+     "hira": "くもれば",
+     "kr": "흐리면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "曇ると",
+     "hira": "くもると",
+     "kr": "흐리면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "曇ったら",
+     "hira": "くもったら",
+     "kr": "흐리면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "曇るなら",
+     "hira": "くもるなら",
+     "kr": "흐린다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 6,
@@ -25053,7 +32995,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "おどる",
    "kr": "춤추다",
    "kr_base": "춤추다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "踊り",
    "stemHira": "おどり",
    "forms": [
@@ -25422,6 +33364,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "踊るようです",
+     "hira": "おどるようです",
+     "kr": "춤추는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "踊るみたいです",
+     "hira": "おどるみたいです",
+     "kr": "춤추는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "踊るらしいです",
+     "hira": "おどるらしいです",
+     "kr": "춤춘다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "踊れば",
+     "hira": "おどれば",
+     "kr": "춤추면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "踊ると",
+     "hira": "おどると",
+     "kr": "춤추면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "踊ったら",
+     "hira": "おどったら",
+     "kr": "춤추면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "踊るなら",
+     "hira": "おどるなら",
+     "kr": "춤춘다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 6,
@@ -25433,7 +33438,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "やる",
    "kr": "하다 (회화체)",
    "kr_base": "하다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "やり",
    "stemHira": "やり",
    "forms": [
@@ -25802,6 +33807,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "やるようです",
+     "hira": "やるようです",
+     "kr": "하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "やるみたいです",
+     "hira": "やるみたいです",
+     "kr": "하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "やるらしいです",
+     "hira": "やるらしいです",
+     "kr": "한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "やれば",
+     "hira": "やれば",
+     "kr": "하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "やると",
+     "hira": "やると",
+     "kr": "하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "やったら",
+     "hira": "やったら",
+     "kr": "하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "やるなら",
+     "hira": "やるなら",
+     "kr": "한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 6,
@@ -25813,7 +33881,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "つかう",
    "kr": "사용하다",
    "kr_base": "사용하다",
-   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "使い",
    "stemHira": "つかい",
    "forms": [
@@ -26182,6 +34250,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "使うようです",
+     "hira": "つかうようです",
+     "kr": "사용하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "使うみたいです",
+     "hira": "つかうみたいです",
+     "kr": "사용하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "使うらしいです",
+     "hira": "つかうらしいです",
+     "kr": "사용한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "使えば",
+     "hira": "つかえば",
+     "kr": "사용하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "使うと",
+     "hira": "つかうと",
+     "kr": "사용하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "使ったら",
+     "hira": "つかったら",
+     "kr": "사용하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "使うなら",
+     "hira": "つかうなら",
+     "kr": "사용한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 8,
@@ -26193,7 +34324,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "いう",
    "kr": "말하다",
    "kr_base": "말하다",
-   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "言い",
    "stemHira": "いい",
    "forms": [
@@ -26562,6 +34693,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "言うようです",
+     "hira": "いうようです",
+     "kr": "말하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "言うみたいです",
+     "hira": "いうみたいです",
+     "kr": "말하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "言うらしいです",
+     "hira": "いうらしいです",
+     "kr": "말한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "言えば",
+     "hira": "いえば",
+     "kr": "말하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "言うと",
+     "hira": "いうと",
+     "kr": "말하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "言ったら",
+     "hira": "いったら",
+     "kr": "말하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "言うなら",
+     "hira": "いうなら",
+     "kr": "말한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 8,
@@ -26573,7 +34767,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "うたう",
    "kr": "(노래를) 부르다",
    "kr_base": "부르다",
-   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "歌い",
    "stemHira": "うたい",
    "forms": [
@@ -26942,6 +35136,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "歌うようです",
+     "hira": "うたうようです",
+     "kr": "부르는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "歌うみたいです",
+     "hira": "うたうみたいです",
+     "kr": "부르는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "歌うらしいです",
+     "hira": "うたうらしいです",
+     "kr": "부른다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "歌えば",
+     "hira": "うたえば",
+     "kr": "부르면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "歌うと",
+     "hira": "うたうと",
+     "kr": "부르면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "歌ったら",
+     "hira": "うたったら",
+     "kr": "부르면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "歌うなら",
+     "hira": "うたうなら",
+     "kr": "부른다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 8,
@@ -26953,7 +35210,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "すう",
    "kr": "(담배를) 피우다",
    "kr_base": "피우다",
-   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "吸い",
    "stemHira": "すい",
    "forms": [
@@ -27322,6 +35579,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "吸うようです",
+     "hira": "すうようです",
+     "kr": "피우는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "吸うみたいです",
+     "hira": "すうみたいです",
+     "kr": "피우는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "吸うらしいです",
+     "hira": "すうらしいです",
+     "kr": "피운다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "吸えば",
+     "hira": "すえば",
+     "kr": "피우면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "吸うと",
+     "hira": "すうと",
+     "kr": "피우면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "吸ったら",
+     "hira": "すったら",
+     "kr": "피우면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "吸うなら",
+     "hira": "すうなら",
+     "kr": "피운다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
@@ -27333,7 +35653,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "はらう",
    "kr": "지불하다, (돈을) 내다",
    "kr_base": "내다",
-   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "어미 「う」를 い단 「い」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "払い",
    "stemHira": "はらい",
    "forms": [
@@ -27702,6 +36022,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "払うようです",
+     "hira": "はらうようです",
+     "kr": "내는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "払うみたいです",
+     "hira": "はらうみたいです",
+     "kr": "내는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "払うらしいです",
+     "hira": "はらうらしいです",
+     "kr": "낸다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "払えば",
+     "hira": "はらえば",
+     "kr": "내면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "払うと",
+     "hira": "はらうと",
+     "kr": "내면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "払ったら",
+     "hira": "はらったら",
+     "kr": "내면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "払うなら",
+     "hira": "はらうなら",
+     "kr": "낸다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
@@ -27713,7 +36096,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "さわる",
    "kr": "손대다, 만지다 (~に 触る)",
    "kr_base": "손대다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "触り",
    "stemHira": "さわり",
    "forms": [
@@ -28082,6 +36465,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "触るようです",
+     "hira": "さわるようです",
+     "kr": "손대는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "触るみたいです",
+     "hira": "さわるみたいです",
+     "kr": "손대는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "触るらしいです",
+     "hira": "さわるらしいです",
+     "kr": "손댄다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "触れば",
+     "hira": "さわれば",
+     "kr": "손대면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "触ると",
+     "hira": "さわると",
+     "kr": "손대면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "触ったら",
+     "hira": "さわったら",
+     "kr": "손대면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "触るなら",
+     "hira": "さわるなら",
+     "kr": "손댄다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
@@ -28093,7 +36539,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "いそぐ",
    "kr": "서두르다",
    "kr_base": "서두르다",
-   "rule": "어미 「ぐ」를 い단 「ぎ」로 바꾸고 ます 결합 | て형: ぐ ➔ いで | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "어미 「ぐ」를 い단 「ぎ」로 바꾸고 ます 결합 | て형: ぐ ➔ いで | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "急ぎ",
    "stemHira": "いそぎ",
    "forms": [
@@ -28462,6 +36908,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "急ぐようです",
+     "hira": "いそぐようです",
+     "kr": "서두르는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "急ぐみたいです",
+     "hira": "いそぐみたいです",
+     "kr": "서두르는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "急ぐらしいです",
+     "hira": "いそぐらしいです",
+     "kr": "서두른다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "急げば",
+     "hira": "いそげば",
+     "kr": "서두르면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "急ぐと",
+     "hira": "いそぐと",
+     "kr": "서두르면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "急いだら",
+     "hira": "いそいだら",
+     "kr": "서두르면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "急ぐなら",
+     "hira": "いそぐなら",
+     "kr": "서두른다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
@@ -28473,7 +36982,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "のぼる",
    "kr": "(산에) 오르다 (~に 登る)",
    "kr_base": "오르다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "登り",
    "stemHira": "のぼり",
    "forms": [
@@ -28842,6 +37351,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "登るようです",
+     "hira": "のぼるようです",
+     "kr": "오르는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "登るみたいです",
+     "hira": "のぼるみたいです",
+     "kr": "오르는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "登るらしいです",
+     "hira": "のぼるらしいです",
+     "kr": "오른다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "登れば",
+     "hira": "のぼれば",
+     "kr": "오르면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "登ると",
+     "hira": "のぼると",
+     "kr": "오르면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "登ったら",
+     "hira": "のぼったら",
+     "kr": "오르면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "登るなら",
+     "hira": "のぼるなら",
+     "kr": "오른다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
@@ -28853,7 +37425,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "こむ",
    "kr": "(길이) 막히다, 붐비다",
    "kr_base": "붐비다",
-   "rule": "어미 「む」를 い단 「み」로 바꾸고 ます 결합 | て형: ぬ・む・ぶ ➔ んで | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "어미 「む」를 い단 「み」로 바꾸고 ます 결합 | て형: ぬ・む・ぶ ➔ んで | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "混み",
    "stemHira": "こみ",
    "forms": [
@@ -29222,17 +37794,2295 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "混むようです",
+     "hira": "こむようです",
+     "kr": "붐비는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "混むみたいです",
+     "hira": "こむみたいです",
+     "kr": "붐비는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "混むらしいです",
+     "hira": "こむらしいです",
+     "kr": "붐빈다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "混めば",
+     "hira": "こめば",
+     "kr": "붐비면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "混むと",
+     "hira": "こむと",
+     "kr": "붐비면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "混んだら",
+     "hira": "こんだら",
+     "kr": "붐비면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "混むなら",
+     "hira": "こむなら",
+     "kr": "붐빈다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
    "fromLesson": "h8"
   },
   {
+   "cat": "1그룹 (5단 동사)",
+   "dict": "引く",
+   "dictHira": "ひく",
+   "kr": "(감기에) 걸리다, 끌다",
+   "kr_base": "걸리다",
+   "rule": "어미 「く」를 い단 「き」로 바꾸고 ます 결합 | て형: く ➔ いて | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "引き",
+   "stemHira": "ひき",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "引きます",
+     "hira": "ひきます",
+     "kr": "걸립니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "引きません",
+     "hira": "ひきません",
+     "kr": "걸리지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "引きました",
+     "hira": "ひきました",
+     "kr": "걸렸습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "引きませんでした",
+     "hira": "ひきませんでした",
+     "kr": "걸리지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "引きたいです",
+     "hira": "ひきたいです",
+     "kr": "걸리고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "引きに行きます",
+     "hira": "ひきにいきます",
+     "kr": "걸리러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "引きましょう",
+     "hira": "ひきましょう",
+     "kr": "걸립시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "引きませんか",
+     "hira": "ひきませんか",
+     "kr": "걸리지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "引いて",
+     "hira": "ひいて",
+     "kr": "걸리고 / 걸려서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "引いています",
+     "hira": "ひいています",
+     "kr": "걸리고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "引いてください",
+     "hira": "ひいてください",
+     "kr": "걸려 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "引いてから",
+     "hira": "ひいてから",
+     "kr": "걸리고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "引いてみます",
+     "hira": "ひいてみます",
+     "kr": "걸려 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "引いておきます",
+     "hira": "ひいておきます",
+     "kr": "걸려 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "引いてしまいました",
+     "hira": "ひいてしまいました",
+     "kr": "걸려 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "引いてもいいです",
+     "hira": "ひいてもいいです",
+     "kr": "걸려도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "引いてはいけません",
+     "hira": "ひいてはいけません",
+     "kr": "걸려서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "引いてばかりいます",
+     "hira": "ひいてばかりいます",
+     "kr": "걸리고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "引きたがっています",
+     "hira": "ひきたがっています",
+     "kr": "걸리고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "引いた",
+     "hira": "ひいた",
+     "kr": "걸렸다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "引いたことがあります",
+     "hira": "ひいたことがあります",
+     "kr": "걸린 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "引いた方がいいです",
+     "hira": "ひいたほうがいいです",
+     "kr": "걸리는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "引いたばかりです",
+     "hira": "ひいたばかりです",
+     "kr": "막 걸렸습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "引いたり します",
+     "hira": "ひいたり します",
+     "kr": "걸리기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "引くかも しれません",
+     "hira": "ひくかも しれません",
+     "kr": "걸릴지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "引く 前に",
+     "hira": "ひく まえに",
+     "kr": "걸리기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "引ける",
+     "hira": "ひける",
+     "kr": "걸릴 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "引けます",
+     "hira": "ひけます",
+     "kr": "걸릴 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "引けません",
+     "hira": "ひけません",
+     "kr": "걸릴 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "引くことが できます",
+     "hira": "ひくことが できます",
+     "kr": "걸릴 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "引かない",
+     "hira": "ひかない",
+     "kr": "걸리지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "引かないで ください",
+     "hira": "ひかないで ください",
+     "kr": "걸리지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "引かない 方が いいです",
+     "hira": "ひかない ほうが いいです",
+     "kr": "걸리지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "引かなければ なりません",
+     "hira": "ひかなければ なりません",
+     "kr": "걸려야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "引かなくても いいです",
+     "hira": "ひかなくても いいです",
+     "kr": "걸리지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "引かないで",
+     "hira": "ひかないで",
+     "kr": "걸리지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "引こう",
+     "hira": "ひこう",
+     "kr": "걸리자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "引こうと 思います",
+     "hira": "ひこうと おもいます",
+     "kr": "걸리려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "引く つもりです",
+     "hira": "ひく つもりです",
+     "kr": "걸릴 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "引く 予定です",
+     "hira": "ひく よていです",
+     "kr": "걸릴 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "引くそうです",
+     "hira": "ひくそうです",
+     "kr": "걸린다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "引きそうです",
+     "hira": "ひきそうです",
+     "kr": "걸릴 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "引くようです",
+     "hira": "ひくようです",
+     "kr": "걸리는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "引くみたいです",
+     "hira": "ひくみたいです",
+     "kr": "걸리는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "引くらしいです",
+     "hira": "ひくらしいです",
+     "kr": "걸린다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "引けば",
+     "hira": "ひけば",
+     "kr": "걸리면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "引くと",
+     "hira": "ひくと",
+     "kr": "걸리면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "引いたら",
+     "hira": "ひいたら",
+     "kr": "걸리면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "引くなら",
+     "hira": "ひくなら",
+     "kr": "걸린다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "15"
+  },
+  {
+   "cat": "1그룹 (5단 동사)",
+   "dict": "曲がる",
+   "dictHira": "まがる",
+   "kr": "돌다, 꺾다",
+   "kr_base": "돌다",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "曲がり",
+   "stemHira": "まがり",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "曲がります",
+     "hira": "まがります",
+     "kr": "돕니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "曲がりません",
+     "hira": "まがりません",
+     "kr": "돌지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "曲がりました",
+     "hira": "まがりました",
+     "kr": "돌았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "曲がりませんでした",
+     "hira": "まがりませんでした",
+     "kr": "돌지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "曲がりたいです",
+     "hira": "まがりたいです",
+     "kr": "돌고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "曲がりに行きます",
+     "hira": "まがりにいきます",
+     "kr": "돌러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "曲がりましょう",
+     "hira": "まがりましょう",
+     "kr": "돕시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "曲がりませんか",
+     "hira": "まがりませんか",
+     "kr": "돌지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "曲がって",
+     "hira": "まがって",
+     "kr": "돌고 / 돌아서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "曲がっています",
+     "hira": "まがっています",
+     "kr": "돌고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "曲がってください",
+     "hira": "まがってください",
+     "kr": "돌아 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "曲がってから",
+     "hira": "まがってから",
+     "kr": "돌고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "曲がってみます",
+     "hira": "まがってみます",
+     "kr": "돌아 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "曲がっておきます",
+     "hira": "まがっておきます",
+     "kr": "돌아 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "曲がってしまいました",
+     "hira": "まがってしまいました",
+     "kr": "돌아 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "曲がってもいいです",
+     "hira": "まがってもいいです",
+     "kr": "돌아도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "曲がってはいけません",
+     "hira": "まがってはいけません",
+     "kr": "돌아서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "曲がってばかりいます",
+     "hira": "まがってばかりいます",
+     "kr": "돌고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "曲がりたがっています",
+     "hira": "まがりたがっています",
+     "kr": "돌고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "曲がった",
+     "hira": "まがった",
+     "kr": "돌았다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "曲がったことがあります",
+     "hira": "まがったことがあります",
+     "kr": "돈 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "曲がった方がいいです",
+     "hira": "まがったほうがいいです",
+     "kr": "도는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "曲がったばかりです",
+     "hira": "まがったばかりです",
+     "kr": "막 돌았습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "曲がったり します",
+     "hira": "まがったり します",
+     "kr": "돌기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "曲がるかも しれません",
+     "hira": "まがるかも しれません",
+     "kr": "돌지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "曲がる 前に",
+     "hira": "まがる まえに",
+     "kr": "돌기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "曲がれる",
+     "hira": "まがれる",
+     "kr": "돌 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "曲がれます",
+     "hira": "まがれます",
+     "kr": "돌 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "曲がれません",
+     "hira": "まがれません",
+     "kr": "돌 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "曲がることが できます",
+     "hira": "まがることが できます",
+     "kr": "돌 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "曲がらない",
+     "hira": "まがらない",
+     "kr": "돌지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "曲がらないで ください",
+     "hira": "まがらないで ください",
+     "kr": "돌지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "曲がらない 方が いいです",
+     "hira": "まがらない ほうが いいです",
+     "kr": "돌지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "曲がらなければ なりません",
+     "hira": "まがらなければ なりません",
+     "kr": "돌아야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "曲がらなくても いいです",
+     "hira": "まがらなくても いいです",
+     "kr": "돌지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "曲がらないで",
+     "hira": "まがらないで",
+     "kr": "돌지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "曲がろう",
+     "hira": "まがろう",
+     "kr": "돌자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "曲がろうと 思います",
+     "hira": "まがろうと おもいます",
+     "kr": "돌려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "曲がる つもりです",
+     "hira": "まがる つもりです",
+     "kr": "돌 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "曲がる 予定です",
+     "hira": "まがる よていです",
+     "kr": "돌 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "曲がるそうです",
+     "hira": "まがるそうです",
+     "kr": "돈다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "曲がりそうです",
+     "hira": "まがりそうです",
+     "kr": "돌 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "曲がるようです",
+     "hira": "まがるようです",
+     "kr": "도는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "曲がるみたいです",
+     "hira": "まがるみたいです",
+     "kr": "도는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "曲がるらしいです",
+     "hira": "まがるらしいです",
+     "kr": "돈다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "曲がれば",
+     "hira": "まがれば",
+     "kr": "돌면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "曲がると",
+     "hira": "まがると",
+     "kr": "돌면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "曲がったら",
+     "hira": "まがったら",
+     "kr": "돌면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "曲がるなら",
+     "hira": "まがるなら",
+     "kr": "돈다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "h10"
+  },
+  {
+   "cat": "1그룹 (5단 동사)",
+   "dict": "足す",
+   "dictHira": "たす",
+   "kr": "더하다",
+   "kr_base": "더하다",
+   "rule": "어미 「す」를 い단 「し」로 바꾸고 ます 결합 | て형: す ➔ して | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "足し",
+   "stemHira": "たし",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "足します",
+     "hira": "たします",
+     "kr": "더합니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "足しません",
+     "hira": "たしません",
+     "kr": "더하지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "足しました",
+     "hira": "たしました",
+     "kr": "더했습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "足しませんでした",
+     "hira": "たしませんでした",
+     "kr": "더하지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "足したいです",
+     "hira": "たしたいです",
+     "kr": "더하고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "足しに行きます",
+     "hira": "たしにいきます",
+     "kr": "더하러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "足しましょう",
+     "hira": "たしましょう",
+     "kr": "더합시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "足しませんか",
+     "hira": "たしませんか",
+     "kr": "더하지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "足して",
+     "hira": "たして",
+     "kr": "더하고 / 더해서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "足しています",
+     "hira": "たしています",
+     "kr": "더하고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "足してください",
+     "hira": "たしてください",
+     "kr": "더해 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "足してから",
+     "hira": "たしてから",
+     "kr": "더하고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "足してみます",
+     "hira": "たしてみます",
+     "kr": "더해 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "足しておきます",
+     "hira": "たしておきます",
+     "kr": "더해 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "足してしまいました",
+     "hira": "たしてしまいました",
+     "kr": "더해 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "足してもいいです",
+     "hira": "たしてもいいです",
+     "kr": "더해도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "足してはいけません",
+     "hira": "たしてはいけません",
+     "kr": "더해서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "足してばかりいます",
+     "hira": "たしてばかりいます",
+     "kr": "더하고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "足したがっています",
+     "hira": "たしたがっています",
+     "kr": "더하고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "足した",
+     "hira": "たした",
+     "kr": "더했다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "足したことがあります",
+     "hira": "たしたことがあります",
+     "kr": "더한 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "足した方がいいです",
+     "hira": "たしたほうがいいです",
+     "kr": "더하는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "足したばかりです",
+     "hira": "たしたばかりです",
+     "kr": "막 더했습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "足したり します",
+     "hira": "たしたり します",
+     "kr": "더하기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "足すかも しれません",
+     "hira": "たすかも しれません",
+     "kr": "더할지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "足す 前に",
+     "hira": "たす まえに",
+     "kr": "더하기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "足せる",
+     "hira": "たせる",
+     "kr": "더할 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "足せます",
+     "hira": "たせます",
+     "kr": "더할 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "足せません",
+     "hira": "たせません",
+     "kr": "더할 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "足すことが できます",
+     "hira": "たすことが できます",
+     "kr": "더할 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "足さない",
+     "hira": "たさない",
+     "kr": "더하지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "足さないで ください",
+     "hira": "たさないで ください",
+     "kr": "더하지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "足さない 方が いいです",
+     "hira": "たさない ほうが いいです",
+     "kr": "더하지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "足さなければ なりません",
+     "hira": "たさなければ なりません",
+     "kr": "더해야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "足さなくても いいです",
+     "hira": "たさなくても いいです",
+     "kr": "더하지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "足さないで",
+     "hira": "たさないで",
+     "kr": "더하지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "足そう",
+     "hira": "たそう",
+     "kr": "더하자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "足そうと 思います",
+     "hira": "たそうと おもいます",
+     "kr": "더하려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "足す つもりです",
+     "hira": "たす つもりです",
+     "kr": "더할 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "足す 予定です",
+     "hira": "たす よていです",
+     "kr": "더할 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "足すそうです",
+     "hira": "たすそうです",
+     "kr": "더한다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "足しそうです",
+     "hira": "たしそうです",
+     "kr": "더할 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "足すようです",
+     "hira": "たすようです",
+     "kr": "더하는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "足すみたいです",
+     "hira": "たすみたいです",
+     "kr": "더하는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "足すらしいです",
+     "hira": "たすらしいです",
+     "kr": "더한다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "足せば",
+     "hira": "たせば",
+     "kr": "더하면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "足すと",
+     "hira": "たすと",
+     "kr": "더하면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "足したら",
+     "hira": "たしたら",
+     "kr": "더하면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "足すなら",
+     "hira": "たすなら",
+     "kr": "더한다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "h10"
+  },
+  {
+   "cat": "1그룹 (5단 동사)",
+   "dict": "押す",
+   "dictHira": "おす",
+   "kr": "(버튼을) 누르다",
+   "kr_base": "누르다",
+   "rule": "어미 「す」를 い단 「し」로 바꾸고 ます 결합 | て형: す ➔ して | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "押し",
+   "stemHira": "おし",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "押します",
+     "hira": "おします",
+     "kr": "누릅니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "押しません",
+     "hira": "おしません",
+     "kr": "누르지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "押しました",
+     "hira": "おしました",
+     "kr": "눌렀습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "押しませんでした",
+     "hira": "おしませんでした",
+     "kr": "누르지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "押したいです",
+     "hira": "おしたいです",
+     "kr": "누르고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "押しに行きます",
+     "hira": "おしにいきます",
+     "kr": "누르러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "押しましょう",
+     "hira": "おしましょう",
+     "kr": "누릅시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "押しませんか",
+     "hira": "おしませんか",
+     "kr": "누르지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "押して",
+     "hira": "おして",
+     "kr": "누르고 / 눌러서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "押しています",
+     "hira": "おしています",
+     "kr": "누르고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "押してください",
+     "hira": "おしてください",
+     "kr": "눌러 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "押してから",
+     "hira": "おしてから",
+     "kr": "누르고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "押してみます",
+     "hira": "おしてみます",
+     "kr": "눌러 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "押しておきます",
+     "hira": "おしておきます",
+     "kr": "눌러 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "押してしまいました",
+     "hira": "おしてしまいました",
+     "kr": "눌러 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "押してもいいです",
+     "hira": "おしてもいいです",
+     "kr": "눌러도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "押してはいけません",
+     "hira": "おしてはいけません",
+     "kr": "눌러서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "押してばかりいます",
+     "hira": "おしてばかりいます",
+     "kr": "누르고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "押したがっています",
+     "hira": "おしたがっています",
+     "kr": "누르고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "押した",
+     "hira": "おした",
+     "kr": "눌렀다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "押したことがあります",
+     "hira": "おしたことがあります",
+     "kr": "누른 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "押した方がいいです",
+     "hira": "おしたほうがいいです",
+     "kr": "누르는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "押したばかりです",
+     "hira": "おしたばかりです",
+     "kr": "막 눌렀습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "押したり します",
+     "hira": "おしたり します",
+     "kr": "누르기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "押すかも しれません",
+     "hira": "おすかも しれません",
+     "kr": "누를지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "押す 前に",
+     "hira": "おす まえに",
+     "kr": "누르기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "押せる",
+     "hira": "おせる",
+     "kr": "누를 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "押せます",
+     "hira": "おせます",
+     "kr": "누를 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "押せません",
+     "hira": "おせません",
+     "kr": "누를 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "押すことが できます",
+     "hira": "おすことが できます",
+     "kr": "누를 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "押さない",
+     "hira": "おさない",
+     "kr": "누르지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "押さないで ください",
+     "hira": "おさないで ください",
+     "kr": "누르지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "押さない 方が いいです",
+     "hira": "おさない ほうが いいです",
+     "kr": "누르지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "押さなければ なりません",
+     "hira": "おさなければ なりません",
+     "kr": "눌러야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "押さなくても いいです",
+     "hira": "おさなくても いいです",
+     "kr": "누르지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "押さないで",
+     "hira": "おさないで",
+     "kr": "누르지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "押そう",
+     "hira": "おそう",
+     "kr": "누르자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "押そうと 思います",
+     "hira": "おそうと おもいます",
+     "kr": "누르려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "押す つもりです",
+     "hira": "おす つもりです",
+     "kr": "누를 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "押す 予定です",
+     "hira": "おす よていです",
+     "kr": "누를 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "押すそうです",
+     "hira": "おすそうです",
+     "kr": "누른다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "押しそうです",
+     "hira": "おしそうです",
+     "kr": "누를 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "押すようです",
+     "hira": "おすようです",
+     "kr": "누르는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "押すみたいです",
+     "hira": "おすみたいです",
+     "kr": "누르는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "押すらしいです",
+     "hira": "おすらしいです",
+     "kr": "누른다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "押せば",
+     "hira": "おせば",
+     "kr": "누르면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "押すと",
+     "hira": "おすと",
+     "kr": "누르면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "押したら",
+     "hira": "おしたら",
+     "kr": "누르면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "押すなら",
+     "hira": "おすなら",
+     "kr": "누른다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "h10"
+  },
+  {
+   "cat": "1그룹 (5단 동사)",
+   "dict": "かかる",
+   "dictHira": "かかる",
+   "kr": "(시간·돈이) 걸리다",
+   "kr_base": "걸리다",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "stem": "かかり",
+   "stemHira": "かかり",
+   "forms": [
+    {
+     "label": "현재 긍정 (~ます)",
+     "ja": "かかります",
+     "hira": "かかります",
+     "kr": "걸립니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "현재 부정 (~ません)",
+     "ja": "かかりません",
+     "hira": "かかりません",
+     "kr": "걸리지 않습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 긍정 (~ました)",
+     "ja": "かかりました",
+     "hira": "かかりました",
+     "kr": "걸렸습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "과거 부정 (~ませんでした)",
+     "ja": "かかりませんでした",
+     "hira": "かかりませんでした",
+     "kr": "걸리지 않았습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "희망 (~たいです)",
+     "ja": "かかりたいです",
+     "hira": "かかりたいです",
+     "kr": "걸리고 싶습니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "목적 (~に行きます)",
+     "ja": "かかりに行きます",
+     "hira": "かかりにいきます",
+     "kr": "걸리러 갑니다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "청유 (~ましょう)",
+     "ja": "かかりましょう",
+     "hira": "かかりましょう",
+     "kr": "걸립시다",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "권유 (~ませんか)",
+     "ja": "かかりませんか",
+     "hira": "かかりませんか",
+     "kr": "걸리지 않을래요?",
+     "fam": "ます형",
+     "fromLesson": "12"
+    },
+    {
+     "label": "て형 (~て: ~하고/~해서)",
+     "ja": "かかって",
+     "hira": "かかって",
+     "kr": "걸리고 / 걸려서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "진행 (~ています)",
+     "ja": "かかっています",
+     "hira": "かかっています",
+     "kr": "걸리고 있습니다",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "요청 (~てください)",
+     "ja": "かかってください",
+     "hira": "かかってください",
+     "kr": "걸려 주세요",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "순서 (~てから)",
+     "ja": "かかってから",
+     "hira": "かかってから",
+     "kr": "걸리고 나서",
+     "fam": "て형",
+     "fromLesson": "h1"
+    },
+    {
+     "label": "~てみます (~해 봅니다)",
+     "ja": "かかってみます",
+     "hira": "かかってみます",
+     "kr": "걸려 봅니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~ておきます (~해 둡니다)",
+     "ja": "かかっておきます",
+     "hira": "かかっておきます",
+     "kr": "걸려 둡니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てしまいました (~해 버렸습니다)",
+     "ja": "かかってしまいました",
+     "hira": "かかってしまいました",
+     "kr": "걸려 버렸습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てもいいです (~해도 됩니다)",
+     "ja": "かかってもいいです",
+     "hira": "かかってもいいです",
+     "kr": "걸려도 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てはいけません (~하면 안 됩니다)",
+     "ja": "かかってはいけません",
+     "hira": "かかってはいけません",
+     "kr": "걸려서는 안 됩니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~てばかりいます (~하고만 있습니다)",
+     "ja": "かかってばかりいます",
+     "hira": "かかってばかりいます",
+     "kr": "걸리고만 있습니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "~たがっています (3인칭: ~하고 싶어 합니다)",
+     "ja": "かかりたがっています",
+     "hira": "かかりたがっています",
+     "kr": "걸리고 싶어 합니다",
+     "since": 4,
+     "fam": "て형Ⅱ",
+     "fromLesson": "h3"
+    },
+    {
+     "label": "た형 (보통형 과거: ~했다)",
+     "ja": "かかった",
+     "hira": "かかった",
+     "kr": "걸렸다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たことがあります (~한 적이 있습니다)",
+     "ja": "かかったことがあります",
+     "hira": "かかったことがあります",
+     "kr": "걸린 적이 있습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~た方がいいです (~하는 편이 좋습니다)",
+     "ja": "かかった方がいいです",
+     "hira": "かかったほうがいいです",
+     "kr": "걸리는 편이 좋습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たばかりです (막 ~했습니다)",
+     "ja": "かかったばかりです",
+     "hira": "かかったばかりです",
+     "kr": "막 걸렸습니다",
+     "fam": "た형",
+     "since": 5,
+     "fromLesson": "h4"
+    },
+    {
+     "label": "~たり します (~하기도 하고 ~하기도 합니다)",
+     "ja": "かかったり します",
+     "hira": "かかったり します",
+     "kr": "걸리기도 합니다",
+     "fam": "た형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~かもしれません (~할지도 모릅니다)",
+     "ja": "かかるかも しれません",
+     "hira": "かかるかも しれません",
+     "kr": "걸릴지도 모릅니다",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "~前に (~하기 전에)",
+     "ja": "かかる 前に",
+     "hira": "かかる まえに",
+     "kr": "걸리기 전에",
+     "fam": "기본형",
+     "since": 6,
+     "fromLesson": "h5"
+    },
+    {
+     "label": "가능형 (~할 수 있다)",
+     "ja": "かかれる",
+     "hira": "かかれる",
+     "kr": "걸릴 수 있다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 정중 (~られます / ~えます)",
+     "ja": "かかれます",
+     "hira": "かかれます",
+     "kr": "걸릴 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "가능 부정 (~られません / ~えません)",
+     "ja": "かかれません",
+     "hira": "かかれません",
+     "kr": "걸릴 수 없습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "~ことが できます (= 가능형)",
+     "ja": "かかることが できます",
+     "hira": "かかることが できます",
+     "kr": "걸릴 수 있습니다",
+     "fam": "가능형",
+     "since": 8,
+     "fromLesson": "h6"
+    },
+    {
+     "label": "ない형 (~ない: ~하지 않다)",
+     "ja": "かからない",
+     "hira": "かからない",
+     "kr": "걸리지 않다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで ください (~하지 마세요)",
+     "ja": "かからないで ください",
+     "hira": "かからないで ください",
+     "kr": "걸리지 마세요",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ない 方が いいです (~하지 않는 편이 좋습니다)",
+     "ja": "かからない 方が いいです",
+     "hira": "かからない ほうが いいです",
+     "kr": "걸리지 않는 편이 좋습니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なければ なりません (~해야 합니다)",
+     "ja": "かからなければ なりません",
+     "hira": "かからなければ なりません",
+     "kr": "걸려야 합니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~なくても いいです (~하지 않아도 됩니다)",
+     "ja": "かからなくても いいです",
+     "hira": "かからなくても いいです",
+     "kr": "걸리지 않아도 됩니다",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "~ないで (~하지 않고)",
+     "ja": "かからないで",
+     "hira": "かからないで",
+     "kr": "걸리지 않고",
+     "fam": "ない형",
+     "since": 9,
+     "fromLesson": "h7"
+    },
+    {
+     "label": "의지형 (~(よ)う: ~하자)",
+     "ja": "かかろう",
+     "hira": "かかろう",
+     "kr": "걸리자",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~(よ)うと 思います (~하려고 합니다)",
+     "ja": "かかろうと 思います",
+     "hira": "かかろうと おもいます",
+     "kr": "걸리려고 합니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~つもりです (~할 생각입니다)",
+     "ja": "かかる つもりです",
+     "hira": "かかる つもりです",
+     "kr": "걸릴 생각입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "~予定です (~할 예정입니다)",
+     "ja": "かかる 予定です",
+     "hira": "かかる よていです",
+     "kr": "걸릴 예정입니다",
+     "fam": "의지형",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "전문 ~そうです (~한다고 합니다)",
+     "ja": "かかるそうです",
+     "hira": "かかるそうです",
+     "kr": "걸린다고 합니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~そうです (~할 것 같습니다)",
+     "ja": "かかりそうです",
+     "hira": "かかりそうです",
+     "kr": "걸릴 것 같습니다",
+     "fam": "そうだ",
+     "since": 9,
+     "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "かかるようです",
+     "hira": "かかるようです",
+     "kr": "걸리는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "かかるみたいです",
+     "hira": "かかるみたいです",
+     "kr": "걸리는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "かかるらしいです",
+     "hira": "かかるらしいです",
+     "kr": "걸린다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "かかれば",
+     "hira": "かかれば",
+     "kr": "걸리면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "かかると",
+     "hira": "かかると",
+     "kr": "걸리면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "かかったら",
+     "hira": "かかったら",
+     "kr": "걸리면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "かかるなら",
+     "hira": "かかるなら",
+     "kr": "걸린다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    }
+   ],
+   "since": 10,
+   "fromLesson": "15"
+  },
+  {
    "cat": "예외 1그룹 (필수 암기)",
    "dict": "帰る",
    "dictHira": "かえる",
    "kr": "돌아가다 / 귀가하다",
-   "rule": "⚠️ 형태는 2그룹(え단+る) 같지만 1그룹! る ➔ り + ます (帰ります) | て형: う・つ・る ➔ って (⚠️ 예외 1그룹이라 る ➔ って) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "⚠️ 형태는 2그룹(え단+る) 같지만 1그룹! る ➔ り + ます (帰ります) | て형: う・つ・る ➔ って (⚠️ 예외 1그룹이라 る ➔ って) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "帰り",
    "stemHira": "かえり",
    "forms": [
@@ -29585,6 +40435,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "帰るようです",
+     "hira": "かえるようです",
+     "kr": "돌아가는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "帰るみたいです",
+     "hira": "かえるみたいです",
+     "kr": "돌아가는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "帰るらしいです",
+     "hira": "かえるらしいです",
+     "kr": "돌아간다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "帰れば",
+     "hira": "かえれば",
+     "kr": "돌아가면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "帰ると",
+     "hira": "かえると",
+     "kr": "돌아가면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "帰ったら",
+     "hira": "かえったら",
+     "kr": "돌아가면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "帰るなら",
+     "hira": "かえるなら",
+     "kr": "돌아간다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -29594,7 +40507,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "知る",
    "dictHira": "しる",
    "kr": "알다",
-   "rule": "⚠️ 형태는 2그룹(い단+る) 같지만 1그룹! る ➔ り + ます (知ります) | て형: う・つ・る ➔ って (⚠️ 예외 1그룹이라 る ➔ って) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "⚠️ 형태는 2그룹(い단+る) 같지만 1그룹! る ➔ り + ます (知ります) | て형: う・つ・る ➔ って (⚠️ 예외 1그룹이라 る ➔ って) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "知り",
    "stemHira": "しり",
    "forms": [
@@ -29832,6 +40745,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "知るようです",
+     "hira": "しるようです",
+     "kr": "아는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "知るみたいです",
+     "hira": "しるみたいです",
+     "kr": "아는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "知るらしいです",
+     "hira": "しるらしいです",
+     "kr": "안다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "知れば",
+     "hira": "しれば",
+     "kr": "알면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "知ると",
+     "hira": "しると",
+     "kr": "알면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "知ったら",
+     "hira": "しったら",
+     "kr": "알면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "知るなら",
+     "hira": "しるなら",
+     "kr": "안다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -29841,7 +40817,7 @@ window.LESSONS_DB["verb"] = {
    "dict": "入る",
    "dictHira": "はいる",
    "kr": "들어가다 / 들어오다",
-   "rule": "⚠️ 형태는 2그룹(い단+る) 같지만 1그룹! る ➔ り + ます (入ります) | て형: う・つ・る ➔ って (⚠️ 예외 1그룹이라 る ➔ って) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう",
+   "rule": "⚠️ 형태는 2그룹(い단+る) 같지만 1그룹! る ➔ り + ます (入ります) | て형: う・つ・る ➔ って (⚠️ 예외 1그룹이라 る ➔ って) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | た형: て형과 같은 규칙 (て➔た, で➔だ) | たり형: た형 + り / 기본형 + かもしれない・前に | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "入り",
    "stemHira": "はいり",
    "forms": [
@@ -30194,6 +41170,69 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "入るようです",
+     "hira": "はいるようです",
+     "kr": "들어가는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "入るみたいです",
+     "hira": "はいるみたいです",
+     "kr": "들어가는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "入るらしいです",
+     "hira": "はいるらしいです",
+     "kr": "들어간다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "入れば",
+     "hira": "はいれば",
+     "kr": "들어가면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "入ると",
+     "hira": "はいると",
+     "kr": "들어가면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "入ったら",
+     "hira": "はいったら",
+     "kr": "들어가면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "入るなら",
+     "hira": "はいるなら",
+     "kr": "들어간다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "fromLesson": "12"
@@ -30204,7 +41243,7 @@ window.LESSONS_DB["verb"] = {
    "dictHira": "はしる",
    "kr": "달리다 (★ 예외 1그룹)",
    "kr_base": "달리다",
-   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って (⚠️ 예외 1그룹이라 る ➔ って) | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる",
+   "rule": "어미 「る」를 い단 「り」로 바꾸고 ます 결합 | て형: う・つ・る ➔ って (⚠️ 예외 1그룹이라 る ➔ って) | ない형: 1그룹 u단➔a단+ない(う➔わ) · 2그룹 る➔ない · 来ない · しない | 의지형: o단+う · よう · 来よう · しよう | 가능형: 1그룹 u단➔e단+る · 2그룹 る➔られる · 来る➔来られる · する➔できる | たり형: た형 + り / 기본형 + かもしれない・前に | た형: て형과 같은 규칙 (て➔た, で➔だ) | て형Ⅱ: ~てみる・~ておく・~てしまう・~てもいい・~てはいけない・~てばかりいる / ~たがる | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば",
    "stem": "走り",
    "stemHira": "はしり",
    "forms": [
@@ -30573,13 +41612,76 @@ window.LESSONS_DB["verb"] = {
      "fam": "そうだ",
      "since": 9,
      "fromLesson": "h8"
+    },
+    {
+     "label": "추측 ~ようです (~하는 것 같습니다)",
+     "ja": "走るようです",
+     "hira": "はしるようです",
+     "kr": "달리는 것 같습니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측 ~みたいです (~하는 것 같습니다 · 회화)",
+     "ja": "走るみたいです",
+     "hira": "はしるみたいです",
+     "kr": "달리는 것 같습니다 (회화)",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "추측·전문 ~らしいです (~한다고 합니다)",
+     "ja": "走るらしいです",
+     "hira": "はしるらしいです",
+     "kr": "달린다고 합니다",
+     "fam": "ようだ·らしい",
+     "since": 10,
+     "fromLesson": "h9"
+    },
+    {
+     "label": "가정 ~ば (~하면)",
+     "ja": "走れば",
+     "hira": "はしれば",
+     "kr": "달리면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~と (~하면: 법칙·결과)",
+     "ja": "走ると",
+     "hira": "はしると",
+     "kr": "달리면 (당연한 결과)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~たら (~한다면)",
+     "ja": "走ったら",
+     "hira": "はしったら",
+     "kr": "달리면 (가정·조건)",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
+    },
+    {
+     "label": "가정 ~なら (~한다면: 화제)",
+     "ja": "走るなら",
+     "hira": "はしるなら",
+     "kr": "달린다면",
+     "fam": "가정형",
+     "since": 10,
+     "fromLesson": "h10"
     }
    ],
    "since": 9,
    "fromLesson": "h7"
   }
  ],
- "updatedIn": 9,
+ "updatedIn": 10,
  "card": {
   "badge": "ます형 8대 + て형 4대 응용",
   "title": "일본어 동사 활용 익히기",

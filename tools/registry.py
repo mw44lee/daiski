@@ -34,6 +34,8 @@ LESSONS = [
     ('h6', 'data/lessons/h06.js', 'audio/h06.mp3'),
     ('h7', 'data/lessons/h07.js', 'audio/h07.mp3'),
     ('h8', 'data/lessons/h08.js', 'audio/h08.mp3'),
+    ('h9', 'data/lessons/h09.js', 'audio/h09.mp3'),
+    ('h10', 'data/lessons/h10.js', 'audio/h10.mp3'),
 ]
 
 SPECIALS = [

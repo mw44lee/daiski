@@ -1,7 +1,7 @@
 # 다이스키 일본어 학습 포털 — 작업 규칙
 
 ## 이 프로젝트
-다이스키 일본어 교재 단원(상 1~15과, 하 1~8과)과 특강 10개를 공부하는 정적 웹앱. 서버 없이 동작하며 GitHub Pages로 공개된다: https://mw44lee.github.io/daiski/ (저장소 `mw44lee/daiski`, **공개**). 자세한 구조는 `README.md`.
+다이스키 일본어 교재 단원(상 1~15과, 하 1~10과)과 특강 10개를 공부하는 정적 웹앱. 서버 없이 동작하며 GitHub Pages로 공개된다: https://mw44lee.github.io/daiski/ (저장소 `mw44lee/daiski`, **공개**). 자세한 구조는 `README.md`.
 
 - `index.html` 화면, `js/*.js` 앱 로직(기능별 10개 파일, 순서·규칙은 `README.md` "앱 코드 파일"), `data/` 단원·특강 데이터, `audio/` 음성, `tools/` 데이터 생성·검증 스크립트
 - `materials/`(원본 PDF·음성), `legacy/`는 git 제외
