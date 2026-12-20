@@ -1,10 +1,10 @@
 # 다이스키 일본어 학습기 (상·하 통합)
 
-다이스키 일본어 **(상) 1~15과**, **(하) 1~10과**와 **특강 10개**를 한 곳에서 공부하는 웹앱입니다.
+다이스키 일본어 **(상) 1~15과**, **(하) 1~12과**와 **특강 10개**를 한 곳에서 공부하는 웹앱입니다.
 서버 없이 정적 파일만으로 동작하며 GitHub Pages로 공개됩니다: https://mw44lee.github.io/daiski/
 
 - (상) 1·2과: 히라가나 · 가타카나 (오십음도, 글자 퀴즈)
-- (상) 3~15과, (하) 1~10과: 단문 · 단어 · 문법 · 활용 · 숙제 · 모의고사
+- (상) 3~15과, (하) 1~12과: 단문 · 단어 · 문법 · 활용 · 숙제 · 모의고사
 - 특강 10개: 동사 · い형용사 · な형용사 · 명사 · 조수사 · 숫자·시간 · 날짜 · 가족 호칭 · 위치 명사 · こそあど
 
 ## 실행
@@ -43,7 +43,7 @@ python -I tools/serve.py
 | `data/changelog.js` | 업데이트 기록 (NEW·UPDATE 표시 기준, `tools/source/changelog.js`를 복사) |
 | `data/furigana.js` | 후리가나 사전 (긴 단어부터 적용, 스크립트가 생성) |
 | `data/lessons/s01.js` ~ `s15.js` | (상) 1~15과 — 단원 키 `"1"` ~ `"15"` |
-| `data/lessons/h01.js` ~ `h10.js` | (하) 1~10과 — 단원 키 `"h1"` ~ `"h10"` |
+| `data/lessons/h01.js` ~ `h12.js` | (하) 1~12과 — 단원 키 `"h1"` ~ `"h12"` |
 | `data/special/*.js` | 특강 10개 — 키 `verb` `iadj` `naadj` `noun` `counter` `number` `date` `family` `location` `kosoado` |
 | `audio/` | 음성 (단원별 MP3/M4A 1개, 문장마다 `[시작초, 끝초]` 구간 재생 · `*_reading.mp3`는 읽어봅시다 음성) |
 | `tools/` | 데이터 생성·검증 스크립트, 로컬 서버 |
@@ -52,7 +52,7 @@ python -I tools/serve.py
 | `materials/` | 원본 PDF·음성 (git 제외) |
 | `legacy/` | 분리 전 단일 HTML (git 제외) |
 
-음성: (상) 1·2과와 특강은 기기 음성(TTS), (상) 3~15과·(하) 1~10과는 음성 파일. (상) 5·6·8·9과는 카나우 음성(원어민 아님)이며 카드에 표시됩니다.
+음성: (상) 1·2과와 특강은 기기 음성(TTS), (상) 3~15과·(하) 1~12과는 음성 파일. (상) 5·6·8·9과는 카나우 음성(원어민 아님)이며 카드에 표시됩니다.
 
 ## 데이터 수정 방법
 
@@ -65,7 +65,7 @@ python -I tools/validate.py        # 데이터·연결 검사 — 0 problem(s)�
 
 | 무엇을 고칠 때 | 원본 |
 | --- | --- |
-| (하) 1~10과 | `tools/content_h1.py`·`content_h1_sentences.py`, `content_h2.py` ~ `content_h10.py` |
+| (하) 1~12과 | `tools/content_h1.py`·`content_h1_sentences.py`, `content_h2.py` ~ `content_h12.py` |
 | (상) 1·2과 (가나) | `tools/content_kana.py` |
 | (상) 3~11과 | `tools/content_sang.py` |
 | こそあど 특강, 상권용 특강 보강 | `tools/content_sang_special.py` |

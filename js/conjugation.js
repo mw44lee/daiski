@@ -9,7 +9,7 @@
     let currentConjFam = 'all';
 
     // --- 배운 범위 (동사 특강): 항목·활용형의 fromLesson 이 고른 단원 이하인 것만 보여 준다 ---
-    const LESSON_ORDER = [...Array.from({ length: 15 }, (_, i) => String(i + 1)), ...Array.from({ length: 8 }, (_, i) => `h${i + 1}`)];
+    const LESSON_ORDER = [...Array.from({ length: 15 }, (_, i) => String(i + 1)), ...Array.from({ length: 12 }, (_, i) => `h${i + 1}`)];
     const lessonRank = k => { const i = LESSON_ORDER.indexOf(String(k)); return i < 0 ? 999 : i; };
     let currentConjRange = 'all';
     let pendingConjRange = null; // 단원 → 특강 연결로 들어올 때 그 단원으로 범위를 맞춘다
@@ -53,7 +53,7 @@
       renderConjRange();
       setConjFam(currentConjFam);
     }
-    const FAM_ORDER = ['ます형', 'て형', 'て형Ⅱ', 'た형', '기본형', '가능형', 'ない형', '의지형', 'そうだ', 'ようだ·らしい', '가정형'];
+    const FAM_ORDER = ['ます형', 'て형', 'て형Ⅱ', 'た형', '기본형', '가능형', 'ない형', '의지형', 'そうだ', 'ようだ·らしい', '가정형', '수수표현', '수동형'];
     function famOf(f) { return f.fam || '기본'; }
     function formsInFam(item) {
       return (item.forms || []).filter(f => currentConjFam === 'all' || famOf(f) === currentConjFam);

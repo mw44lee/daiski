@@ -849,18 +849,82 @@ window.LESSONS_DB = {
   "wordCount": 62,
   "hasAudio": true
  },
+ "h11": {
+  "id": "h11",
+  "label": "11(하)",
+  "book": "하",
+  "lessonNo": 11,
+  "since": 11,
+  "title": "제11과 수수표현 (やり·もらい) & 자·타동사 (~ている · ~てある) · ~までに 마스터",
+  "badge": "수수표현 · 자/타동사",
+  "theme": "from-emerald-500 to-teal-600",
+  "accent": "emerald",
+  "subtitle": "やり·もらい (あげる/くれる/もらう · さしあげる/くださる/いただく) • ~て あげる/くれる/もらう • が+자동사+ている vs が+타동사+てある • ~までに (기한)",
+  "sample": "これは 彼氏が 買って くれた ゆびわです。",
+  "card": {
+   "summary": "이것은 남자 친구가 사 준 반지입니다.",
+   "points": [
+    "やり·もらい: あげる · くれる · もらう / ~て あげる·くれる·もらう",
+    "상태 구분: が+자동사+ている ↔ が+타동사+てある",
+    "기한 표현: ~までに (7時までに 来なければ なりません)"
+   ]
+  },
+  "practiceLinks": [
+   {
+    "key": "verb",
+    "fam": "수수표현"
+   }
+  ],
+  "stub": true,
+  "file": "data/lessons/h11.js",
+  "sentenceCount": 36,
+  "wordCount": 66,
+  "hasAudio": true
+ },
+ "h12": {
+  "id": "h12",
+  "label": "12(하)",
+  "book": "하",
+  "lessonNo": 12,
+  "since": 11,
+  "title": "제12과 동사의 수동형 (일반 · 피해 수동) & ほとんど ~ない · ~ことに する/なる 마스터",
+  "badge": "수동형 · ~ことにする/なる",
+  "theme": "from-indigo-500 to-violet-600",
+  "accent": "indigo",
+  "subtitle": "수동형 (u단➔a단+れる / る➔られる / 来られる / される) • 피해 수동 • ほとんど ~ない • ~に 夢中だ • ~た(だ)んですか • ~ことに する / なる",
+  "sample": "隣の 人に 足を 踏まれました。",
+  "card": {
+   "summary": "옆 사람에게 발을 밟혔습니다.",
+   "points": [
+    "수동형: 踏まれる · 叱られる · ほめられる · 来られる · される",
+    "피해 수동: 雨に 降られて · 赤ちゃんに 泣かれて · 友達に 来られて",
+    "~ことに する(주관 결정) ↔ ~ことに なる(결정됨) · ほとんど ~ない"
+   ]
+  },
+  "practiceLinks": [
+   {
+    "key": "verb",
+    "fam": "수동형"
+   }
+  ],
+  "stub": true,
+  "file": "data/lessons/h12.js",
+  "sentenceCount": 36,
+  "wordCount": 59,
+  "hasAudio": true
+ },
  "verb": {
   "id": "verb",
   "isSpecial": true,
   "icon": "⚡",
   "shortLabel": "동사 활용",
-  "title": "일본어 동사 활용 (1·2·3그룹 & ます·て·た·가능·ない·의지·ようだ·가정형) 마스터",
+  "title": "일본어 동사 활용 (1·2·3그룹 & ます·て·た·가능·ない·의지·가정·수수·수동형) 마스터",
   "badge": "동사 그룹 & 전 활용형 마스터",
   "theme": "from-amber-500 to-orange-600",
   "accent": "amber",
-  "subtitle": "3그룹 • 2그룹 • 1그룹 구분 · ます형 + て형/て형Ⅱ + た형/たり형 + 가능형 + ない형 + 의지형 + そうだ + ようだ·みたいだ·らしい + 가정형(と·ば·たら·なら)",
-  "sample": "待つ ➔ 待ちます / 待って / 待った / 待てる / 待たない / 待とう / 待てば",
-  "updatedIn": 10,
+  "subtitle": "3그룹 • 2그룹 • 1그룹 구분 · ます형 + て형/て형Ⅱ + た형/たり형 + 가능형 + ない형 + 의지형 + そうだ/ようだ + 가정형 + 수수표현 + 수동형",
+  "sample": "待つ ➔ 待ちます / 待って / 待った / 待てる / 待たない / 待とう / 待てば / 待たれる",
+  "updatedIn": 11,
   "card": {
    "badge": "ます형 8대 + て형 4대 응용",
    "title": "일본어 동사 활용 익히기",
@@ -875,8 +939,8 @@ window.LESSONS_DB = {
   },
   "stub": true,
   "file": "data/special/verb.js",
-  "sentenceCount": 83,
-  "wordCount": 140,
+  "sentenceCount": 95,
+  "wordCount": 175,
   "hasAudio": false
  },
  "iadj": {

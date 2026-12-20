@@ -34,12 +34,16 @@ V7 = 7  # 상권 1~11과 + 문자 + 특강 보강
 V8 = 8  # 하 6과: 가능형
 V9 = 9  # 하 7·8과: ない형 · 의지형 · そうだ + 상 5·8과 음성
 V10 = 10  # 하 9·10과: ようだ·みたいだ·らしい · 가정형 (と·ば·たら·なら)
+V11 = 11  # 하 11·12과: 수수표현 · 자/타동사 · 수동형
 from content_h7 import build_h7, FURIGANA as H7_FURIGANA, PART1 as H7_P1, PART2 as H7_P2, GRAMMAR_HTML as H7_GRAMMAR  # noqa: E402
 from content_h8 import build_h8, FURIGANA as H8_FURIGANA, PART1 as H8_P1, PART2 as H8_P2, GRAMMAR_HTML as H8_GRAMMAR  # noqa: E402
 from content_h9 import build_h9, FURIGANA as H9_FURIGANA, PART1 as H9_P1, PART2 as H9_P2, GRAMMAR_HTML as H9_GRAMMAR  # noqa: E402
 from content_h10 import build_h10, FURIGANA as H10_FURIGANA, PART1 as H10_P1, PART2 as H10_P2, GRAMMAR_HTML as H10_GRAMMAR  # noqa: E402
+from content_h11 import build_h11, FURIGANA as H11_FURIGANA, PART1 as H11_P1, PART2 as H11_P2, GRAMMAR_HTML as H11_GRAMMAR  # noqa: E402
+from content_h12 import build_h12, FURIGANA as H12_FURIGANA, PART1 as H12_P1, PART2 as H12_P2, GRAMMAR_HTML as H12_GRAMMAR  # noqa: E402
 from nai import nai_forms, ikou_sou_forms, NAI_LABELS, IKOU_LABELS, SOU_LABELS  # noqa: E402
 from ba import you_rashii_forms, katei_forms, YOU_RASHII_LABELS, KATEI_LABELS, ko_myeon  # noqa: E402
+from ukemi import juju_forms, ukemi_forms, JUJU_LABELS, UKEMI_LABELS  # noqa: E402
 from content_h6 import build_h6, FURIGANA as H6_FURIGANA, PART1 as H6_P1, PART2 as H6_P2, GRAMMAR_HTML as H6_GRAMMAR  # noqa: E402
 from kanou import kanou_forms, KANOU_LABELS  # noqa: E402
 from content_h5 import build_h5, FURIGANA as H5_FURIGANA, PART1 as H5_P1, PART2 as H5_P2, GRAMMAR_HTML as H5_GRAMMAR  # noqa: E402
@@ -119,7 +123,7 @@ def ko_te_forms(d):
 
 
 NATURE = {'降る', '吹く', '晴れる', '曇る'}  # 자연현상 동사: 희망·목적·청유·권유·요청형은 부자연스러워 제외
-NO_KUDASAI = {'終わる', '知る', '死ぬ', 'やせる', '太る'} | NATURE  # 부자연스러운 요청형은 제외
+NO_KUDASAI = {'終わる', '知る', '死ぬ', 'やせる', '太る', '開く', '閉まる', '止まる', '困る', '濡れる'} | NATURE  # 부자연스러운 요청형은 제외
 TEIRU_RESULT = {'終わる': '끝나 있습니다 (결과 상태)', '入る': '들어가 있습니다 (결과 상태)', '死ぬ': '죽어 있습니다 (결과 상태)',
                 '太る': '살쪘습니다 (살찐 상태)', 'やせる': '말랐습니다 (마른 상태)'}
 
@@ -229,7 +233,38 @@ NEW_VERBS = [  # dict, hira, kr(표시), 한국어 기본형(활용용), cat
     ('替える', 'かえる', '바꾸다, 교환하다', '바꾸다', '2그룹 (1단 동사)'),
     ('見える', 'みえる', '보이다', '보이다', '2그룹 (1단 동사)'),
     ('連絡する', 'れんらくする', '연락하다', '연락하다', '3그룹 (불규칙)'),
+    # 하 11과
+    ('開く', 'あく', '열리다 (자동사)', '열리다', '1그룹 (5단 동사)'),
+    ('閉まる', 'しまる', '닫히다 (자동사)', '닫히다', '1그룹 (5단 동사)'),
+    ('止まる', 'とまる', '서다, 멈추다 (자동사)', '멈추다', '1그룹 (5단 동사)'),
+    ('返す', 'かえす', '반납하다, 돌려주다', '돌려주다', '1그룹 (5단 동사)'),
+    ('困る', 'こまる', '곤란하다', '곤란하다', '1그룹 (5단 동사)'),
+    ('並ぶ', 'ならぶ', '늘어서다, 진열되다', '늘어서다', '1그룹 (5단 동사)'),
+    ('手伝う', 'てつだう', '돕다', '돕다', '1그룹 (5단 동사)'),
+    ('貸す', 'かす', '빌려주다', '빌려주다', '1그룹 (5단 동사)'),
+    ('もらう', 'もらう', '받다', '받다', '1그룹 (5단 동사)'),
+    ('入れる', 'いれる', '넣다 (타동사)', '넣다', '2그룹 (1단 동사)'),
+    ('見せる', 'みせる', '(남에게) 보이다', '보여주다', '2그룹 (1단 동사)'),
+    ('あげる', 'あげる', '주다 (나→상대)', '주다', '2그룹 (1단 동사)'),
+    ('くれる', 'くれる', '주다 (상대→나)', '주다', '2그룹 (1단 동사)'),
+    ('提出する', 'ていしゅつする', '제출하다', '제출하다', '3그룹 (불규칙)'),
+    # 하 12과
+    ('踏む', 'ふむ', '밟다', '밟다', '1그룹 (5단 동사)'),
+    ('叱る', 'しかる', '혼내다, 꾸짖다', '혼내다', '1그룹 (5단 동사)'),
+    ('行う', 'おこなう', '행하다, 실시하다', '실시하다', '1그룹 (5단 동사)'),
+    ('盗む', 'ぬすむ', '훔치다', '훔치다', '1그룹 (5단 동사)'),
+    ('噛む', 'かむ', '물다', '물다', '1그룹 (5단 동사)'),
+    ('頼む', 'たのむ', '부탁하다', '부탁하다', '1그룹 (5단 동사)'),
+    ('誘う', 'さそう', '권유하다, 초대하다', '권유하다', '1그룹 (5단 동사)'),
+    ('褒める', 'ほめる', '칭찬하다', '칭찬하다', '2그룹 (1단 동사)'),
+    ('建てる', 'たてる', '세우다, 짓다', '세우다', '2그룹 (1단 동사)'),
+    ('濡れる', 'ぬれる', '젖다', '젖다', '2그룹 (1단 동사)'),
+    ('発表する', 'はっぴょうする', '발표하다', '발표하다', '3그룹 (불규칙)'),
 ]
+H1112_NEW = {
+    '開く', '閉まる', '止まる', '返す', '困る', '並ぶ', '手伝う', '貸す', 'もらう', '入れる', '見せる', 'あげる', 'くれる', '提出する',
+    '踏む', '叱る', '行う', '盗む', '噛む', '頼む', '誘う', '褒める', '建てる', '濡れる', '発表する',
+}
 H910_NEW = {'引く', '続ける', '卒業する', '留学する', '曲がる', '足す', '押す', 'かかる', '借りる', '過ぎる', '替える', '見える', '連絡する'}
 H78_NEW = {'吸う', '払う', '触る', '急ぐ', '走る', '受ける', '登る', '混む', '覚える', '落ちる', '結婚する', '出発する'}
 H6_NEW = {'使う', '言う', '歌う', '運転する'}
@@ -307,6 +342,16 @@ for item in verb['conjugationItems']:
     item['forms'] += katei_forms(item['dict'], item['dictHira'], _kb, group_of(item['cat']), since=V10)
     if item['dict'] in H910_NEW:
         item['since'] = V10
+    # 하 11과 수수표현 (~て あげる/くれる/もらう/くださる) · 하 12과 수동형 (~れる/~られる)
+    item['forms'] = [f for f in item['forms'] if f['label'] not in JUJU_LABELS | UKEMI_LABELS]
+    item['forms'] += juju_forms(item['dict'], item['dictHira'], _kb, group_of(item['cat']), since=V11)
+    item['forms'] += ukemi_forms(item['dict'], item['dictHira'], _kb, group_of(item['cat']), since=V11)
+    if item['dict'] in H1112_NEW:
+        item['since'] = V11
+    if '수동형:' not in item['rule']:
+        item['rule'] += ' | 수동형: 1그룹 u단➔a단+れる(う➔わ) · 2그룹 る➔られる · 来られる · される'
+    if '수수표현:' not in item['rule']:
+        item['rule'] += ' | 수수표현: て형 + あげる/くれる/もらう/くださる'
     if '가정형:' not in item['rule']:
         item['rule'] += ' | 가정형: 1그룹 u단➔e단+ば · 2그룹 る➔れば · 来れば · すれば'
     if 'ない형:' not in item['rule']:
@@ -438,11 +483,33 @@ for kr, hira, cat in [('~하는 것 같습니다 (주관 추측)', '기본체 + 
                       ('~하면 ~할수록', '～ば ～ほど', '가정형 (하 10과)')]:
     if hira not in word_keys:
         verb['words'].append({'kr': kr, 'hira': hira, 'kanji': hira, 'category': cat})
-verb['updatedIn'] = V10
-verb['title'] = '일본어 동사 활용 (1·2·3그룹 & ます·て·た·가능·ない·의지·ようだ·가정형) 마스터'
+verb['updatedIn'] = V11
+for _tag, _html in (('data-juju-section', H11_GRAMMAR), ('data-ukemi-section', H12_GRAMMAR)):
+    if _tag not in verb['grammarHtml']:
+        verb['grammarHtml'] = verb['grammarHtml'].rstrip() + f'\n<div {_tag} class="mt-6">' + _html + '</div>'
+have_ja = {x['ja'] for x in verb['sentences']}
+for s11, _ in [H11_P1[9], H11_P1[11], H11_P1[12], H11_P1[13], H11_P1[16], H11_P2[15],
+               H12_P1[0], H12_P1[3], H12_P1[4], H12_P1[5], H12_P1[6], H12_P1[7]]:
+    if s11['ja'] in have_ja:
+        continue
+    verb['sentences'].append({'id': next_id, 'part': 2, **s11, 'since': V11})
+    next_id += 1
+for kr, hira, cat in [('내가 ~해 주다', '～て あげる', '수수표현 (하 11과)'),
+                      ('상대가 나에게 ~해 주다', '～て くれる', '수수표현 (하 11과)'),
+                      ('~해 받다', '～て もらう', '수수표현 (하 11과)'),
+                      ('윗사람이 ~해 주시다', '～て くださる', '수수표현 (하 11과)'),
+                      ('상태 1 (자동사)', 'が + 자동사 + ている', '자·타동사 (하 11과)'),
+                      ('상태 2 (타동사·의도)', 'が + 타동사 + てある', '자·타동사 (하 11과)'),
+                      ('수동형 (1그룹)', 'u단 ➔ a단 + れる', '수동형 (하 12과)'),
+                      ('수동형 (2그룹)', 'る ➔ られる', '수동형 (하 12과)'),
+                      ('수동형 (3그룹)', 'こられる / される', '수동형 (하 12과)'),
+                      ('~하기로 하다 / ~하게 되다', 'ことに する / なる', '수동형·문형 (하 12과)')]:
+    if hira not in word_keys:
+        verb['words'].append({'kr': kr, 'hira': hira, 'kanji': hira, 'category': cat})
+verb['title'] = '일본어 동사 활용 (1·2·3그룹 & ます·て·た·가능·ない·의지·가정·수수·수동형) 마스터'
 verb['badge'] = '동사 그룹 & 전 활용형 마스터'
-verb['subtitle'] = '3그룹 • 2그룹 • 1그룹 구분 · ます형 + て형/て형Ⅱ + た형/たり형 + 가능형 + ない형 + 의지형 + そうだ + ようだ·みたいだ·らしい + 가정형(と·ば·たら·なら)'
-verb['sample'] = '待つ ➔ 待ちます / 待って / 待った / 待てる / 待たない / 待とう / 待てば'
+verb['subtitle'] = '3그룹 • 2그룹 • 1그룹 구분 · ます형 + て형/て형Ⅱ + た형/たり형 + 가능형 + ない형 + 의지형 + そうだ/ようだ + 가정형 + 수수표현 + 수동형'
+verb['sample'] = '待つ ➔ 待ちます / 待って / 待った / 待てる / 待たない / 待とう / 待てば / 待たれる'
 save_data(verb_p, 'LESSONS_DB', 'verb', verb)
 
 # ------------------------------------------------------------------ adjectives
@@ -715,6 +782,8 @@ save_data(D / 'lessons' / 'h07.js', 'LESSONS_DB', 'h7', build_h7())
 save_data(D / 'lessons' / 'h08.js', 'LESSONS_DB', 'h8', build_h8())
 save_data(D / 'lessons' / 'h09.js', 'LESSONS_DB', 'h9', build_h9())
 save_data(D / 'lessons' / 'h10.js', 'LESSONS_DB', 'h10', build_h10())
+save_data(D / 'lessons' / 'h11.js', 'LESSONS_DB', 'h11', build_h11())
+save_data(D / 'lessons' / 'h12.js', 'LESSONS_DB', 'h12', build_h12())
 
 # ------------------------------------------------------------------ 다이스키 (상) 1~11과
 SPEC = {m: load_data(D / 'special' / f'{m}.js') for m in ('noun', 'kosoado', 'number', 'date', 'iadj', 'naadj', 'location', 'family', 'counter')}
@@ -788,7 +857,7 @@ FURIGANA_FIXES = [  # 기존 맵이 잘못 읽던 경우를 더 긴 키로 바�
     ('何歳', 'なんさい'), ('後は', 'あとは'), ('後に', 'あとに'), ('一日です', 'ついたちです'), ('一日、', 'ついたち、'),
     ('日本', 'にほん'), ('今度', 'こんど'), ('場所', 'ばしょ'),
 ]
-for k, r in FURIGANA_FIXES + KANA_FURIGANA + SANG_FURIGANA + H1_FURIGANA + H2_FURIGANA + H3_FURIGANA + H4_FURIGANA + H5_FURIGANA + H6_FURIGANA + H7_FURIGANA + H8_FURIGANA + H9_FURIGANA + H10_FURIGANA + SPECIAL_FURIGANA:
+for k, r in FURIGANA_FIXES + KANA_FURIGANA + SANG_FURIGANA + H1_FURIGANA + H2_FURIGANA + H3_FURIGANA + H4_FURIGANA + H5_FURIGANA + H6_FURIGANA + H7_FURIGANA + H8_FURIGANA + H9_FURIGANA + H10_FURIGANA + H11_FURIGANA + H12_FURIGANA + SPECIAL_FURIGANA:
     if k not in keys:
         furi.append([k, r])
         keys.add(k)
@@ -811,6 +880,8 @@ PRACTICE_LINKS = {
     'h7': [(V, 'ない형')], 'h8': [(V, '의지형'), (V, 'そうだ'), (I, None), (N, None), (NO, None)],
     'h9': [(V, 'ようだ·らしい'), (I, None), (N, None), (NO, None)],
     'h10': [(V, '가정형'), (I, None), (N, None), (NO, None)],
+    'h11': [(V, '수수표현')],
+    'h12': [(V, '수동형')],
 }
 for _p in sorted((D / 'lessons').glob('*.js')):
     _d = load_data(_p)
@@ -825,7 +896,7 @@ for _p in sorted((D / 'lessons').glob('*.js')):
 # 동사 특강의 "배운 범위" 선택에 쓴다. 동사·활용형마다 처음 배우는 단원 키를 자동으로 붙인다.
 #   동사: 단원 단어장·활용 항목에 처음 나오는 단원과, 특강에 추가된 버전(since)의 단원 중 빠른 쪽. 동사 학습이 시작되는 상 12과보다 앞이면 12과.
 #   활용형: 단원 활용 연습에 같은 이름의 활용형이 처음 나오는 단원 (최소 상 12과).
-LESSON_ORDER = [str(n) for n in range(1, 16)] + [f'h{n}' for n in range(1, 11)]
+LESSON_ORDER = [str(n) for n in range(1, 16)] + [f'h{n}' for n in range(1, 13)]
 SINCE_LESSON = {4: 'h3', 5: 'h4', 6: 'h5', 8: 'h6'}  # 9 는 하 7·8과를 함께 올려 단원 구분 불가 → 단어장 기준
 VERB_START = '12'
 _ls = {str(load_data(p)['id']): load_data(p) for p in (D / 'lessons').glob('*.js')}
